@@ -1,0 +1,251 @@
+Birth country and signifier endorsement
+
+Snapshot
+Data source is Ipseity Daily, released under CC BY 4.0.
+First observation date	2025-07-08
+Last observation date	2026-11-28
+Observation dates	491
+Signifiers in snapshot	707
+Residence countries among classified respondent-days	1
+Residence country when all classified respondent-days share one	United States
+
+Sample counts
+Sample	Answers	Respondent-days	Unique respondents
+Full snapshot	807560	10344	5532
+Missing at least one country	615	8	5
+Both countries reported	806945	10336	5529
+Birth country, all classified answers	739236	9465	5084
+Elsewhere, all classified answers	67709	871	446
+Eligible signifiers on shared dates	334800	8722	4923
+Birth country, eligible signifiers on shared dates	288806	7851	4478
+Elsewhere, eligible signifiers on shared dates	45994	871	446
+
+Analysis design and coverage
+A shared date for a signifier has a completed answer in both groups.
+Reported Yes rates use the same date weights in each group.
+Date weight is the product of the two answer counts divided by their sum.
+The gap is the elsewhere Yes rate minus the birth-country Yes rate in percentage points.
+The jackknife deletes one respondent across all dates and refits the gap.
+Intervals use jackknife standard errors and Bonferroni-adjusted t cutoffs.
+Degrees of freedom equal the smaller group respondent count minus one.
+Signifier answer counts also count distinct respondent-days for that signifier.
+Required unique respondents per group and signifier	50
+Signifiers compared	200
+Family confidence level (percent)	95
+Minimum shared dates per eligible signifier	80
+Maximum shared dates per eligible signifier	414
+Minimum unique birth-country respondents per eligible signifier	183
+Minimum unique elsewhere respondents per eligible signifier	70
+Positive gap estimates	90
+Negative gap estimates	110
+Zero gap estimates	0
+Intervals entirely above zero	0
+Intervals entirely below zero	1
+Intervals including zero	199
+Signifiers displayed from each end of the point estimates	5
+All signifiers whose interval excludes zero are displayed.
+Total signifiers displayed	11
+Displayed signifiers from top to bottom	educator, professional, patriot, gig worker, brother, American, fun, Christian, The Twilight Zone fan, compassionate, thrifty
+
+Signifier estimates in ascending order of the estimated gap
+signifier	shared_dates	n_answers_birth	n_people_birth	n_answers_elsewhere	n_people_elsewhere	birth_yes_pct	elsewhere_yes_pct	gap_pp	lower_pp	upper_pp	se_pp	df	interval_excludes_zero
+thrifty	95	258	245	105	90	75.5	54.3	-21.2	-51.5	9.1	7.94	89	FALSE
+compassionate	89	266	249	99	76	90.4	71.4	-19.0	-57.3	19.3	9.96	75	FALSE
+The Twilight Zone fan	105	278	260	119	93	36.0	19.0	-17.0	-43.9	10.0	7.07	92	FALSE
+Christian	103	296	286	121	95	47.4	33.6	-13.7	-41.0	13.5	7.16	94	FALSE
+fun	98	264	248	115	95	74.9	61.4	-13.5	-46.2	19.2	8.59	94	FALSE
+funny	93	256	249	104	82	74.6	61.4	-13.2	-42.5	16.0	7.64	81	FALSE
+voter	392	7266	4228	813	415	82.0	71.0	-11.1	-27.0	4.8	4.31	414	FALSE
+unemployed	96	278	259	106	92	21.7	11.6	-10.1	-28.9	8.6	4.92	91	FALSE
+poor	103	282	272	116	92	30.8	21.1	-9.8	-35.5	16.0	6.75	91	FALSE
+tv junkie	102	301	292	115	94	37.7	28.3	-9.4	-35.6	16.7	6.87	93	FALSE
+girl	111	298	283	127	103	50.4	41.2	-9.1	-36.0	17.7	7.06	102	FALSE
+anxious	413	7746	4436	865	442	48.4	39.4	-9.0	-24.0	6.0	4.06	441	FALSE
+protestor	87	256	241	98	79	16.7	8.1	-8.5	-28.3	11.2	5.14	78	FALSE
+athlete	98	270	260	106	89	17.6	9.4	-8.2	-26.8	10.5	4.89	88	FALSE
+adventurous	98	279	265	113	91	57.2	49.1	-8.1	-39.3	23.0	8.17	90	FALSE
+nervous	92	245	227	104	93	37.1	29.0	-8.1	-35.6	19.4	7.22	92	FALSE
+smoker	96	266	247	108	84	14.2	6.6	-7.6	-23.7	8.5	4.21	83	FALSE
+insomniac	101	292	279	114	97	27.9	20.4	-7.5	-28.9	13.9	5.63	96	FALSE
+friendly	97	279	262	106	86	91.8	84.4	-7.4	-36.2	21.4	7.53	85	FALSE
+geek	120	359	343	131	107	34.8	27.5	-7.3	-29.2	14.7	5.79	106	FALSE
+careless	108	310	283	122	96	12.7	5.6	-7.1	-21.7	7.5	3.84	95	FALSE
+social	104	305	290	116	95	53.1	46.3	-6.7	-36.0	22.6	7.69	94	FALSE
+dreamer	408	7589	4387	851	441	69.7	63.0	-6.6	-23.2	10.0	4.50	440	FALSE
+frugal	94	275	255	104	87	68.5	62.1	-6.4	-34.3	21.5	7.30	86	FALSE
+gamer	394	7338	4255	824	422	49.1	42.8	-6.4	-21.7	9.0	4.16	421	FALSE
+daughter	90	258	247	104	85	53.5	47.4	-6.1	-37.9	25.6	8.30	84	FALSE
+empathetic	99	273	259	109	93	89.3	83.4	-5.9	-28.9	17.1	6.04	92	FALSE
+hopeful	88	246	239	97	86	81.4	75.6	-5.8	-33.2	21.6	7.16	85	FALSE
+American	413	7735	4431	855	436	97.8	92.3	-5.6	-10.5	-0.6	1.35	435	TRUE
+Chicago Bears fan	98	258	245	108	84	8.0	2.6	-5.5	-17.5	6.6	3.15	83	FALSE
+content	85	231	224	93	75	68.5	63.5	-5.0	-40.4	30.4	9.20	74	FALSE
+sad	411	7596	4407	861	440	23.6	18.7	-4.8	-19.6	9.9	4.00	439	FALSE
+night owl	107	283	269	122	99	49.8	45.1	-4.7	-31.4	22.0	7.02	98	FALSE
+gay	106	307	286	118	99	8.1	3.4	-4.7	-16.8	7.5	3.21	98	FALSE
+Pittsburgh Steelers fan	100	275	253	111	85	6.9	2.3	-4.6	-15.2	6.0	2.77	84	FALSE
+early adopter	90	244	233	97	80	30.6	26.0	-4.5	-31.8	22.8	7.12	79	FALSE
+Chicago Cubs fan	87	270	254	99	87	8.5	4.0	-4.5	-17.1	8.2	3.31	86	FALSE
+curious	411	7739	4435	860	443	88.5	84.1	-4.4	-21.6	12.7	4.64	442	FALSE
+friend	414	7765	4442	867	445	92.0	87.7	-4.3	-21.8	13.2	4.75	444	FALSE
+Dallas Cowboys fan	82	233	220	96	81	7.3	3.1	-4.2	-16.2	7.8	3.14	80	FALSE
+family-oriented	111	309	288	119	98	79.8	75.6	-4.2	-31.2	22.8	7.11	97	FALSE
+🫠	85	191	183	92	70	44.5	40.3	-4.2	-35.8	27.4	8.18	69	FALSE
+mama	94	266	245	105	83	26.1	22.0	-4.1	-29.8	21.6	6.72	82	FALSE
+happy	410	7467	4346	851	433	77.5	73.4	-4.0	-23.7	15.6	5.32	432	FALSE
+artist	397	7392	4296	828	426	30.6	26.5	-4.0	-15.8	7.8	3.20	425	FALSE
+factory worker	99	294	283	109	92	6.0	2.1	-4.0	-14.9	7.0	2.87	91	FALSE
+boyfriend	122	332	307	135	109	11.0	7.1	-3.9	-18.4	10.5	3.82	108	FALSE
+Protestant	91	259	240	110	84	21.4	17.4	-3.9	-27.0	19.1	6.02	83	FALSE
+risk-averse	98	247	232	109	84	57.4	53.5	-3.9	-32.4	24.6	7.44	83	FALSE
+board game enthusiast	100	270	260	114	89	34.3	30.5	-3.8	-32.0	24.4	7.39	88	FALSE
+TikTok user	85	233	218	100	91	47.5	43.8	-3.8	-33.6	26.0	7.82	90	FALSE
+heartbroken	90	257	244	100	87	15.6	11.8	-3.8	-20.9	13.4	4.49	86	FALSE
+divorced	99	274	252	106	85	15.9	12.5	-3.5	-23.9	17.0	5.34	84	FALSE
+extroverted	110	296	269	120	96	25.6	22.2	-3.4	-26.1	19.3	5.97	95	FALSE
+young	92	243	232	101	81	29.6	26.2	-3.4	-31.4	24.5	7.29	80	FALSE
+careful	84	225	211	97	77	97.2	93.8	-3.4	-15.5	8.7	3.16	76	FALSE
+Windows user	104	296	281	119	89	80.1	76.7	-3.4	-30.7	23.9	7.15	88	FALSE
+charismatic	104	307	288	116	95	46.0	42.7	-3.3	-34.0	27.4	8.05	94	FALSE
+cautious	102	275	257	115	95	87.7	84.5	-3.2	-26.5	20.1	6.11	94	FALSE
+Green Bay Packers fan	113	319	306	128	94	4.6	1.5	-3.1	-11.0	4.8	2.07	93	FALSE
+Facebook user	109	296	281	122	94	67.3	64.2	-3.1	-35.8	29.6	8.58	93	FALSE
+piano player	103	276	260	117	97	14.2	11.2	-3.1	-22.1	16.0	5.01	96	FALSE
+Philadelphia Eagles fan	109	325	294	115	93	6.7	3.7	-3.0	-14.4	8.4	2.98	92	FALSE
+Kansas City Chiefs fan	106	304	278	111	93	5.4	2.4	-3.0	-12.7	6.8	2.57	92	FALSE
+Libertarian	103	266	254	111	85	9.8	6.9	-2.9	-17.4	11.7	3.80	84	FALSE
+horse rider	102	298	278	114	91	6.9	4.2	-2.8	-13.9	8.4	2.92	90	FALSE
+boy	107	291	270	120	97	30.9	28.1	-2.8	-30.7	25.2	7.36	96	FALSE
+Cleveland Cavaliers fan	112	317	297	125	101	4.0	1.6	-2.4	-11.0	6.1	2.25	100	FALSE
+Tampa Bay Buccaneers fan	91	246	234	103	86	5.4	3.0	-2.4	-13.1	8.4	2.80	85	FALSE
+stressed	97	254	240	112	90	51.6	49.3	-2.3	-32.3	27.7	7.87	89	FALSE
+Cleveland Browns fan	410	7706	4414	842	434	4.2	1.9	-2.3	-4.9	0.2	0.69	433	FALSE
+Republican	403	7477	4300	807	419	24.8	22.5	-2.3	-15.7	11.1	3.63	418	FALSE
+Detroit Lions fan	102	291	278	117	99	7.3	5.0	-2.3	-15.3	10.7	3.43	98	FALSE
+Tennessee Titans fan	110	317	293	118	95	3.1	0.8	-2.3	-8.7	4.1	1.68	94	FALSE
+lesbian	95	251	240	109	84	2.2	0.0	-2.2	-7.7	3.2	1.42	83	FALSE
+Milwaukee Bucks fan	118	349	327	144	115	2.7	0.7	-2.1	-7.7	3.5	1.48	114	FALSE
+blessed	92	232	218	98	76	71.2	69.2	-2.0	-41.0	36.9	10.13	75	FALSE
+autistic	101	282	268	109	88	7.8	5.9	-2.0	-16.2	12.2	3.71	87	FALSE
+success	98	267	249	106	84	65.6	63.7	-1.9	-30.7	26.8	7.52	83	FALSE
+Evangelical	113	327	304	121	97	11.6	9.7	-1.8	-18.7	15.1	4.45	96	FALSE
+New Orleans Saints fan	97	284	263	110	97	4.1	2.3	-1.8	-11.5	7.8	2.54	96	FALSE
+healthy	409	7435	4351	851	436	78.5	76.7	-1.8	-22.1	18.5	5.50	435	FALSE
+Cincinnati Reds fan	96	248	234	114	95	4.9	3.1	-1.8	-12.1	8.6	2.72	94	FALSE
+New England Patriots fan	104	302	279	119	95	9.0	7.3	-1.8	-15.4	11.9	3.58	94	FALSE
+honest	116	319	301	124	100	96.6	94.9	-1.7	-11.9	8.4	2.67	99	FALSE
+neurodivergent	104	263	252	118	88	25.0	23.4	-1.6	-39.4	36.3	9.91	87	FALSE
+Carolina Panthers fan	97	256	239	113	93	6.2	4.7	-1.5	-14.9	11.9	3.51	92	FALSE
+Cleveland Guardians fan	108	280	264	122	96	3.2	1.8	-1.4	-8.9	6.1	1.97	95	FALSE
+drone operator	96	284	265	107	90	2.1	0.8	-1.3	-7.1	4.5	1.53	89	FALSE
+student	412	7755	4432	857	439	10.7	9.5	-1.2	-6.6	4.1	1.45	438	FALSE
+Arizona Cardinals fan	108	297	279	114	95	2.6	1.5	-1.1	-7.7	5.5	1.73	94	FALSE
+niece	94	265	250	106	83	37.6	36.5	-1.1	-32.3	30.1	8.15	82	FALSE
+retired	99	272	260	111	87	12.9	11.8	-1.0	-23.1	21.0	5.76	86	FALSE
+conservative	100	258	231	117	91	29.1	28.1	-1.0	-28.8	26.9	7.30	90	FALSE
+Los Angeles Chargers fan	107	289	277	122	96	4.0	3.2	-0.8	-11.7	10.1	2.86	95	FALSE
+restaurant server	399	7478	4289	836	428	2.5	1.7	-0.7	-2.8	1.3	0.55	427	FALSE
+Buffalo Bills fan	398	7422	4264	826	420	6.1	5.4	-0.7	-6.3	4.9	1.51	419	FALSE
+professor	102	269	252	111	89	3.8	3.1	-0.7	-9.9	8.5	2.41	88	FALSE
+movie lover	411	7674	4410	855	441	77.2	76.5	-0.6	-17.4	16.1	4.53	440	FALSE
+freshman	112	310	295	127	91	3.8	3.2	-0.6	-10.1	8.9	2.49	90	FALSE
+Scientologist	114	310	287	131	106	1.7	1.2	-0.5	-6.2	5.2	1.51	105	FALSE
+Minnesota Vikings fan	102	292	268	116	95	2.0	1.5	-0.5	-8.8	7.8	2.18	94	FALSE
+assistant	103	284	272	112	90	15.9	15.4	-0.4	-19.9	19.0	5.10	89	FALSE
+Cincinnati Bengals fan	100	292	275	107	87	3.7	3.3	-0.4	-9.9	9.0	2.48	86	FALSE
+widowed	96	279	260	108	83	3.3	3.0	-0.3	-10.2	9.5	2.57	82	FALSE
+creative	114	316	300	129	106	71.0	70.7	-0.3	-27.0	26.3	7.02	105	FALSE
+homeowner	412	7678	4422	854	439	49.7	49.4	-0.3	-17.2	16.6	4.57	438	FALSE
+independent	100	295	276	119	93	82.7	82.4	-0.3	-23.4	22.9	6.08	92	FALSE
+military personnel	105	303	287	114	85	1.2	1.0	-0.3	-5.6	5.1	1.40	84	FALSE
+Miami Dolphins fan	101	291	281	115	98	6.2	6.0	-0.3	-13.1	12.6	3.39	97	FALSE
+WWE fan	103	305	278	112	86	12.7	12.7	0.0	-17.9	18.0	4.69	85	FALSE
+Socialist	106	270	257	117	99	18.0	18.1	0.1	-21.7	21.9	5.73	98	FALSE
+vegetarian	99	285	263	107	89	7.3	7.4	0.1	-14.3	14.6	3.79	88	FALSE
+sophomore	107	308	294	117	96	1.5	1.9	0.3	-6.3	6.9	1.74	95	FALSE
+Washington Commanders fan	95	268	253	109	84	2.1	2.5	0.4	-8.4	9.1	2.29	83	FALSE
+barber	101	272	255	110	84	0.7	1.1	0.5	-4.7	5.6	1.36	83	FALSE
+Baltimore Ravens fan	102	306	290	109	88	4.8	5.3	0.5	-11.8	12.7	3.21	87	FALSE
+marathoner	103	277	266	116	101	3.8	4.3	0.5	-9.9	10.9	2.74	100	FALSE
+control freak	96	271	255	104	83	21.4	21.9	0.5	-32.1	33.0	8.50	82	FALSE
+Jacksonville Jaguars fan	107	290	280	120	97	3.0	3.6	0.5	-9.3	10.4	2.59	96	FALSE
+judge	101	263	252	109	87	3.5	4.1	0.6	-10.7	11.8	2.94	86	FALSE
+New York Giants fan	105	306	293	118	90	6.9	7.6	0.7	-12.4	13.8	3.43	89	FALSE
+senior	97	284	271	111	90	19.9	20.7	0.8	-22.0	23.6	5.97	89	FALSE
+undecided voter	103	284	271	112	91	14.6	15.5	0.9	-20.3	22.1	5.55	90	FALSE
+San Francisco 49ers fan	106	276	258	114	91	5.3	6.2	0.9	-12.2	14.0	3.44	90	FALSE
+energetic	411	7688	4418	858	438	52.9	53.9	0.9	-16.0	17.8	4.58	437	FALSE
+basketball fan	94	262	246	108	95	40.5	41.4	1.0	-28.4	30.3	7.71	94	FALSE
+Progressive	80	217	209	93	70	54.0	54.9	1.0	-37.6	39.5	9.97	69	FALSE
+Philadelphia 76ers fan	109	318	301	123	101	2.4	3.4	1.0	-7.6	9.5	2.26	100	FALSE
+New York Jets fan	112	292	275	129	101	5.3	6.2	1.0	-10.4	12.3	2.99	100	FALSE
+personal assistant	112	311	298	126	108	6.9	7.9	1.0	-11.2	13.2	3.22	107	FALSE
+introverted	414	7678	4421	861	443	67.4	68.5	1.1	-11.9	14.1	3.53	442	FALSE
+podcaster	101	286	269	115	87	3.0	4.1	1.1	-8.5	10.7	2.52	86	FALSE
+tailor	107	303	284	116	100	0.7	1.9	1.1	-4.9	7.2	1.60	99	FALSE
+confident	410	7616	4391	861	441	69.2	70.4	1.2	-13.3	15.8	3.94	440	FALSE
+old	104	288	273	119	94	25.5	26.7	1.3	-26.3	28.8	7.23	93	FALSE
+married	101	244	230	110	83	41.1	42.5	1.4	-30.0	32.8	8.21	82	FALSE
+beer lover	397	7400	4256	830	424	30.1	31.5	1.4	-11.8	14.5	3.56	423	FALSE
+Spiritual but not religious	83	246	237	91	73	39.1	40.5	1.4	-29.6	32.4	8.04	72	FALSE
+nerd	108	290	257	120	98	39.3	40.7	1.4	-24.7	27.5	6.86	97	FALSE
+Mac user	107	307	287	114	97	31.3	33.0	1.7	-21.5	24.8	6.09	96	FALSE
+active	94	261	245	103	82	73.3	75.0	1.7	-25.1	28.5	6.99	81	FALSE
+human	103	287	277	120	90	98.3	100.0	1.7	-3.0	6.4	1.24	89	FALSE
+artistic	101	274	258	116	97	42.3	44.0	1.7	-27.8	31.3	7.76	96	FALSE
+spiritual	104	278	265	116	86	57.0	58.8	1.8	-32.6	36.2	8.99	85	FALSE
+Indianapolis Colts fan	105	298	285	110	86	1.3	3.1	1.8	-6.2	9.9	2.11	85	FALSE
+Atlanta Falcons fan	90	236	225	98	76	1.5	3.4	1.9	-7.0	10.7	2.30	75	FALSE
+Seattle Seahawks fan	109	304	292	124	105	5.2	7.1	1.9	-9.9	13.8	3.13	104	FALSE
+Los Angeles Rams fan	95	277	264	112	95	4.2	6.2	1.9	-10.7	14.6	3.32	94	FALSE
+hopeless	97	324	308	108	84	11.1	13.1	1.9	-17.5	21.4	5.08	83	FALSE
+junior	105	281	261	121	102	1.5	3.4	2.0	-6.1	10.0	2.13	101	FALSE
+churchgoer	411	7655	4383	848	432	22.5	24.6	2.1	-10.3	14.6	3.37	431	FALSE
+golf enthusiast	89	236	226	99	81	8.6	10.9	2.2	-16.2	20.6	4.80	80	FALSE
+Dallas Mavericks fan	105	285	263	116	89	4.0	6.3	2.3	-10.9	15.5	3.46	88	FALSE
+Zen Buddhist	103	295	272	117	103	3.2	5.5	2.3	-9.9	14.5	3.21	102	FALSE
+Denver Broncos fan	104	293	281	117	86	3.2	5.7	2.5	-9.7	14.6	3.17	85	FALSE
+optimistic	101	287	270	109	95	69.6	72.2	2.5	-24.3	29.3	7.04	94	FALSE
+Las Vegas Raiders fan	107	300	286	117	96	2.0	4.7	2.7	-6.3	11.7	2.36	95	FALSE
+girlfriend	104	280	265	115	96	13.6	16.6	2.9	-16.4	22.3	5.09	95	FALSE
+assertive	96	287	259	115	97	49.5	52.6	3.1	-23.5	29.8	7.00	96	FALSE
+The Office fan	97	268	249	110	89	36.2	39.4	3.2	-24.0	30.3	7.11	88	FALSE
+anti-Trump	93	250	240	101	87	58.8	62.1	3.2	-26.5	33.0	7.79	86	FALSE
+calm	414	7711	4444	867	444	85.4	88.8	3.4	-3.1	10.0	1.77	443	FALSE
+science nerd	412	7647	4416	849	440	34.5	38.1	3.7	-9.8	17.1	3.65	439	FALSE
+aunt	111	303	282	128	104	32.1	36.1	4.0	-21.7	29.6	6.75	103	FALSE
+Golden State Warriors fan	105	285	271	122	99	7.9	11.9	4.0	-11.7	19.7	4.12	98	FALSE
+employed	105	291	271	118	97	73.9	78.0	4.1	-17.0	25.2	5.54	96	FALSE
+Houston Texans fan	104	308	289	117	104	1.7	6.1	4.4	-5.2	13.9	2.52	103	FALSE
+creator	101	280	267	110	85	36.8	41.5	4.6	-27.9	37.2	8.50	84	FALSE
+trusting	410	7550	4379	842	440	68.4	73.1	4.7	-15.1	24.4	5.35	439	FALSE
+extravagant	116	313	293	132	107	10.3	15.0	4.7	-13.8	23.2	4.88	106	FALSE
+father	97	293	274	110	92	17.7	22.6	4.9	-18.3	28.1	6.09	91	FALSE
+apolitical	402	7101	4152	806	419	15.2	20.3	5.1	-3.8	14.1	2.42	418	FALSE
+husband	91	230	212	103	86	17.1	22.5	5.4	-20.1	30.9	6.66	85	FALSE
+Democrat	401	7371	4254	804	420	47.9	53.3	5.5	-10.4	21.3	4.28	419	FALSE
+stay-at-home parent	100	280	259	110	81	9.5	15.1	5.6	-14.2	25.3	5.15	80	FALSE
+MAGA (Make America Great Again)	399	7326	4242	786	410	16.1	21.7	5.6	-6.2	17.4	3.20	409	FALSE
+😍	96	246	238	113	92	43.1	48.8	5.7	-30.3	41.7	9.44	91	FALSE
+failure	108	298	280	118	91	13.7	19.5	5.8	-22.4	34.1	7.41	90	FALSE
+mom	117	327	302	132	104	28.7	35.5	6.8	-19.2	32.7	6.84	103	FALSE
+fit	103	266	247	125	98	45.8	52.6	6.9	-22.2	35.9	7.64	97	FALSE
+decisive	103	263	246	112	94	64.2	71.1	6.9	-21.0	34.8	7.32	93	FALSE
+atheist	103	295	280	119	94	26.8	33.9	7.1	-25.5	39.7	8.56	93	FALSE
+cool	105	265	256	120	98	58.8	66.0	7.2	-20.2	34.6	7.20	97	FALSE
+AI creator	396	7381	4271	830	424	10.9	18.2	7.3	-1.5	16.0	2.37	423	FALSE
+vegan	106	343	323	117	94	2.5	9.9	7.4	-12.6	27.4	5.24	93	FALSE
+dad	123	317	284	136	108	15.3	23.0	7.6	-14.1	29.4	5.75	107	FALSE
+man	108	312	296	122	97	46.1	53.7	7.7	-25.9	41.2	8.82	96	FALSE
+male	414	7782	4455	868	444	45.9	53.8	7.9	-9.3	25.1	4.66	443	FALSE
+manager	100	287	276	117	97	27.4	35.5	8.1	-16.7	32.9	6.52	96	FALSE
+investor	396	7336	4266	831	428	44.8	53.2	8.4	-7.6	24.3	4.32	427	FALSE
+wealthy	86	234	217	99	80	7.2	17.4	10.3	-10.3	30.9	5.37	79	FALSE
+app developer	106	328	302	125	100	3.3	13.7	10.4	-4.7	25.4	3.96	99	FALSE
+liberal	101	273	250	111	87	48.3	59.7	11.4	-22.9	45.6	8.95	86	FALSE
+busy	100	285	271	115	90	65.9	77.3	11.4	-13.5	36.4	6.54	89	FALSE
+brother	109	313	296	126	104	38.4	50.1	11.7	-14.0	37.4	6.78	103	FALSE
+gig worker	107	314	295	119	92	48.8	62.3	13.4	-16.2	43.1	7.77	91	FALSE
+patriot	93	236	229	98	79	40.9	58.3	17.4	-15.4	50.2	8.55	78	FALSE
+professional	108	300	285	115	90	62.3	80.2	18.0	-8.4	44.3	6.91	89	FALSE
+educator	98	260	247	112	93	15.8	34.4	18.6	-9.9	47.1	7.49	92	FALSE

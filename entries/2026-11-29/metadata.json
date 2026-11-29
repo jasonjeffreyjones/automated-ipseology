@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-11-28",
+  "dataset_manifest": "data/manifests/2026-11-29.json",
+  "dataset_rows": 807560,
+  "dataset_sha256": "127d28255aba8addf9edccc473e140e796d160ea27023fb0890fb149a7a59be6",
+  "date": "2026-11-29",
+  "figure_alt": "Horizontal dot-and-interval chart of differences in Yes rates for U.S. residents born elsewhere minus those born in the U.S. The largest estimated gaps point in both directions and their intervals cross zero. Only American has an adjusted interval entirely below zero, indicating higher endorsement among U.S.-born respondents.",
+  "generated_at_utc": "2026-11-29T07:22:49.524847+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "How do endorsement patterns differ between participants who report living in their birth country and those who report living elsewhere, using only groups and signifiers with adequate sample sizes?",
+  "prompt_id": "4f2f887b46d95ae5",
+  "prompt_line_number": 19,
+  "title": "Birthplace and self-description among surveyed U.S. residents"
+}
