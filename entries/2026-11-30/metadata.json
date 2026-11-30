@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-11-29",
+  "dataset_manifest": "data/manifests/2026-11-30.json",
+  "dataset_rows": 809172,
+  "dataset_sha256": "11ceb869d686c6c4016f908d3091ed19bf7a49e812a041f9d67fd45524fcbe91",
+  "date": "2026-11-30",
+  "figure_alt": "Two horizontal dot-and-interval plots show Female minus Male endorsement gaps. Across all age groups, daughter and mom favor Female respondents, and boy and male favor Male respondents. After age adjustment, gamer still favors Male respondents by a smaller margin, senior and old move toward zero, and homeowner crosses zero with both intervals spanning it.",
+  "generated_at_utc": "2026-11-30T07:25:29.361998+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Which sex differences in endorsement are consistent across age groups, and which apparent overall differences shrink or reverse after accounting for age?",
+  "prompt_id": "a45979b259f22c30",
+  "prompt_line_number": 18,
+  "title": "Which sex differences in self-description hold across age groups?"
+}
