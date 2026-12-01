@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-11-30",
+  "dataset_manifest": "data/manifests/2026-12-01.json",
+  "dataset_rows": 810785,
+  "dataset_sha256": "826f02dd0b477632c7202e497680b709eae8ace101838219b7cb52a9f06e4a80",
+  "date": "2026-12-01",
+  "figure_alt": "Horizontal dot-and-interval chart showing the share of Yes answers to ‘happy’ by fan group. The Bills dot at 84.3% and the Browns dot at 84.2% sit nearly in line, with overlapping uncertainty intervals.",
+  "generated_at_utc": "2026-12-01T07:20:49.727853+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Between Cleveland Browns fans and Buffalo Bills fans, which have reported more happiness (use the happy signifier)? Estimate how much more.",
+  "prompt_id": "1c905848db6f0915",
+  "prompt_line_number": 1,
+  "title": "Bills and Browns fans reported happiness at nearly the same rate"
+}

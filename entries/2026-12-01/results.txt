@@ -1,0 +1,13 @@
+Same-day happiness reports by self-identified football fandom
+Snapshot has 810,785 response observations from 2025-07-08 through 2026-11-30.
+The snapshot contains 9,992 answered happy items.
+Percentile intervals use 10,000 bootstrap samples of whole respondents.
+
+Cleveland Browns fan and happy items were both answered on 9,892 respondent-days.
+Buffalo Bills fan and happy items were both answered on 9,524 respondent-days.
+Cleveland Browns fans gave 325 happy Yes answers among 386 happy answers on 386 respondent-days from 252 unique respondents.
+Buffalo Bills fans gave 455 happy Yes answers among 540 happy answers on 540 respondent-days from 341 unique respondents.
+Cleveland Browns fans said Yes to happy on 84.2% of days (95% interval 77.9% to 89.6%).
+Buffalo Bills fans said Yes to happy on 84.3% of days (95% interval 79.8% to 88.5%).
+
+Buffalo Bills minus Cleveland Browns was +0.1 percentage points (95% interval -6.5 to +7.1 percentage points).
