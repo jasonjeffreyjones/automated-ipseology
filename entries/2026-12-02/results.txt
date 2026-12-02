@@ -1,0 +1,40 @@
+Ipseity Daily age-group endorsement comparison
+Data source: Ipseity Daily, Creative Commons Attribution 4.0 International.
+
+Observation date range (UTC): 2025-07-08 to 2026-12-01
+Observation dates represented: 494
+Sample	Response observations	Respondent-days	Unique respondents
+Full snapshot	812493	10408	5556
+Known age	812024	10402	5554
+Older	434359	5540	2660
+Younger	377665	4862	2916
+Missing age	469	6	6
+Known-age respondents with answers on multiple dates: 1730
+Respondents counted in both age groups: 22
+
+Older: age > 40. Younger: age <= 40.
+Rate: Yes answers divided by all answered observations for the same signifier and age group.
+Eligibility per age group: at least 50 answers from at least 20 respondents.
+Signifiers in full snapshot: 707
+Eligible signifiers: 704
+Ineligible signifiers: 3
+Eligible signifiers with positive estimated gaps: 349
+Reported signifiers: 10
+Ranking: largest signed Older minus Younger rate difference first.
+Intervals: approximate 95% simultaneous confidence intervals across eligible signifiers.
+Intervals use respondent-clustered standard errors and Bonferroni-adjusted t critical values.
+Reported signifiers with a lower interval bound above zero: 10
+Within each signifier and age group, the respondent-day count equals the answer count.
+Respondent counts can overlap across signifiers and age groups.
+
+Rank	Signifier	Older answers	Older Yes	Older respondents	Older rate (%)	Younger answers	Younger Yes	Younger respondents	Younger rate (%)	Gap (percentage points)	Lower bound (percentage points)	Upper bound (percentage points)
+1	parent	226	154	206	68.1	218	47	198	21.6	46.6	28.4	64.8
+2	old	756	334	608	44.2	673	56	576	8.3	35.9	26.1	45.7
+3	homeowner	5498	3423	2643	62.3	4729	1660	2886	35.1	27.2	18.5	35.9
+4	owner	253	164	234	64.8	209	80	198	38.3	26.5	7.9	45.2
+5	senior	814	244	652	30.0	675	32	571	4.7	25.2	16.3	34.2
+6	The Beatles fan	269	138	237	51.3	244	67	225	27.5	23.8	5.5	42.2
+7	diplomatic	258	163	232	63.2	216	85	201	39.4	23.8	5.1	42.6
+8	mom	782	330	621	42.2	696	136	563	19.5	22.7	11.3	34.0
+9	aunt	767	361	615	47.1	723	180	604	24.9	22.2	10.5	33.9
+10	mother	264	104	247	39.4	221	39	194	17.6	21.7	4.3	39.2

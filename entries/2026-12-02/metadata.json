@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-01",
+  "dataset_manifest": "data/manifests/2026-12-02.json",
+  "dataset_rows": 812493,
+  "dataset_sha256": "bb589d755033b04a65cf4022da38408b078bb9a54ebb8a825b3e9ff26beaf203",
+  "date": "2026-12-02",
+  "figure_alt": "Horizontal dot-and-interval plot of Older minus Younger Yes rates for ten signifiers. Parent has the largest estimated gap, followed by old and homeowner. All ten confidence intervals lie to the right of the dashed zero-gap line.",
+  "generated_at_utc": "2026-12-02T07:23:16.720475+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Report the 10 signifiers with the largest Older-Younger endorsement rate difference; use over 40 years old as Older.",
+  "prompt_id": "fc647a2ae87ca543",
+  "prompt_line_number": 6,
+  "title": "Where adults over 40 were more likely to say Yes"
+}
