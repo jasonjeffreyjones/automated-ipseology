@@ -5,7 +5,7 @@ Examine weekday versus weekend difference for tired.
 Report the 10 signifiers with the largest Male-Female endorsement rate difference.
 Report the 10 signifiers with the largest Older-Younger endorsement rate difference; use over 40 years old as Older.
 Choose one signifier at random. Plot a daily prevalence series as best as can be estimated. Discuss.
-Report the 10 signifiers with the largest Male-Female endorsement rate difference after excluding these: male, woman, man, guy, she/her, he/him, daughter, son, girl, sister. Discuss the potential meaning more than methodology.
+Report the 15 signifiers with the largest Male-Female endorsement rate difference after excluding these: male, female, woman, man, guy, she/her, he/him, daughter, son, girl, boy, sister. Discuss the potential meaning more than methodology.
 Report the 20 signifiers that are most diagnostic of a Republican Yes versus No. Discuss the potential meaning more than methodology.
 Report the 20 signifiers that are most diagnostic of a Democrat Yes versus No. Discuss the potential meaning more than methodology.
 Report the 20 signifiers that are most diagnostic of a dad Yes versus No. Discuss the potential meaning more than methodology.
@@ -33,4 +33,9 @@ Report the 20 signifiers that are most diagnostic of a movie lover Yes versus No
 Report the 20 signifiers that are most diagnostic of a science nerd Yes versus No endorsement. Discuss the potential meaning more than methodology.
 Determine what effects if any the November 3, 2026 election had on voter endorsement rate. Acknowledge that some days are completely missing data. These are due to code errors within Ipseity Daily that were subsequently fixed.
 Choose the 100 signifiers with highest observation_count. Contrast 2025 estimated endorsement rate with 2026. Create a treemap where size is relative to prevalence. Color shows change intensity. Include signifier labels and numeric change estimates.
+Compare the rate of astrological sign signifier endorsement across age and sex.
+Address the question: Has the rate of endorsement for Bitcoin trader decreased over time?
+Address the question: Has the rate of endorsement for app developer increased over time?
+Summarize the co-endorsement probabilities of diet-related signifiers. Explain the results.
+Address the question: How does identity vary by employment status?
 
