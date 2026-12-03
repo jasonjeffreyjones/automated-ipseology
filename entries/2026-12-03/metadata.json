@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-02",
+  "dataset_manifest": "data/manifests/2026-12-03.json",
+  "dataset_rows": 814116,
+  "dataset_sha256": "0103e201d406b59335e59ff1d65bece89a8043b7b06e33023a245cf30346c42e",
+  "date": "2026-12-03",
+  "figure_alt": "Four horizontal dot-and-interval panels compare weekday endorsement with Monday for churchgoer, Carolina Panthers fan, hopeful, and unemployed. The Sunday estimate for churchgoer is below Monday's. Every plotted estimate for hopeful and unemployed is above Monday's. All intervals cross zero.",
+  "generated_at_utc": "2026-12-03T07:24:03.078746+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Are any common signifiers endorsed differently across days of the week, after controlling for calendar trends and ensuring that differences in question availability are not mistaken for non-endorsement?",
+  "prompt_id": "9acf1f1072543b76",
+  "prompt_line_number": 16,
+  "title": "Do self-descriptions vary by weekday?"
+}

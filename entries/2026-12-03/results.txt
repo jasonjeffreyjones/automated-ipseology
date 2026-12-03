@@ -1,0 +1,1649 @@
+Ipseity Daily weekday endorsement analysis
+Source = canonical Ipseity Daily snapshot (CC BY 4.0)
+Snapshot response observations = 814116
+Snapshot respondent-days = 10429
+Snapshot unique respondents = 5568
+Snapshot respondents on multiple dates = 1735
+Snapshot observation dates = 495
+Snapshot calendar weeks = 74
+Snapshot signifiers = 707
+Snapshot date range = 2025-07-08 through 2026-12-02
+Snapshot answers with demographics_status of available = 594374
+Snapshot answers with demographics_status of consent_revoked = 391
+Snapshot answers with demographics_status of data_expired = 219351
+
+Analysis coverage
+Unit = one completed answer to one item on one respondent-day
+Comparison weeks = Monday through Sunday with answers to the same signifier on all 7 days
+Minimum complete weeks per signifier = 26
+Minimum answers per weekday per signifier = 100
+Minimum unique respondents per weekday per signifier = 50
+Observed complete weeks per included signifier = 37 to 63
+Observed answers per included signifier and weekday = 103 to 1333
+Observed unique respondents per included signifier and weekday = 100 to 1101
+Analyzed response observations = 456831
+Analyzed respondent-days = 9292
+Analyzed unique respondents = 5104
+Analyzed respondents on multiple dates = 1534
+Analyzed observation dates = 441
+Analyzed calendar weeks = 63
+Analyzed signifiers = 199
+Analyzed date range = 2025-07-14 through 2026-11-29
+
+Inference summary
+Primary = separate linear probability models with calendar-week fixed effects and weekday effects
+Sensitivity = same answers with a natural cubic spline for date (16 degrees of freedom)
+Uncertainty = two-way clustered by respondent and calendar week with finite-sample corrections
+Tests = Wald F tests of equal weekday rates with 6 numerator degrees of freedom, Holm adjustment across signifiers
+Tested signifiers in each model = 199
+Significance cutoff = 0.05
+Primary unadjusted p-values below cutoff = 24
+Primary Holm-adjusted p-values below cutoff = 0
+Smallest primary Holm-adjusted p-value = 0.233
+Sensitivity unadjusted p-values below cutoff = 29
+Sensitivity Holm-adjusted p-values below cutoff = 0
+Smallest sensitivity Holm-adjusted p-value = 0.136
+Signifiers below cutoff in both Holm-adjusted analyses = 0
+Primary Tuesday-through-Sunday contrasts against Monday = 1194
+Bonferroni simultaneous confidence level = 95%
+Simultaneous intervals excluding zero = 0
+Plotted signifiers = 4
+Figure order (ascending primary unadjusted p-value) = churchgoer, Carolina Panthers fan, hopeful, unemployed
+
+Tests by signifier
+signifier	complete_weeks	answers	unique_respondents	yes_answers	primary_F	denominator_df	primary_p	primary_Holm_p	spline_F	spline_p	spline_Holm_p
+churchgoer	63	9122	5019	2070	4.2644	62	0.0011689609	0.23262322	4.3314	0.001034378	0.20377247
+Carolina Panthers fan	46	976	832	48	4.2690	45	0.0017384149	0.34420615	4.8439	0.00068363707	0.13604378
+hopeful	50	1057	917	849	4.1992	49	0.0017462076	0.34420615	4.2337	0.0016465409	0.32272201
+unemployed	46	966	818	210	4.2254	45	0.0018681803	0.36616334	4.7143	0.00084164825	0.16664635
+Philadelphia Eagles fan	51	1087	892	85	3.4030	50	0.0068122993	1	3.2953	0.0082421374	1
+Zen Buddhist	41	848	742	22	3.4952	40	0.0071370666	1	3.5672	0.0063423092	1
+apolitical	63	8676	4845	1347	3.1920	62	0.0085404068	1	3.1266	0.009654816	1
+busy	51	1137	984	758	3.2449	50	0.0090142299	1	3.4551	0.0062128355	1
+creator	47	1016	854	374	3.2611	46	0.0093507529	1	3.6814	0.0045381204	0.88493348
+Green Bay Packers fan	40	914	790	58	3.1255	39	0.013441399	1	3.0516	0.015195728	1
+vegetarian	45	950	825	75	3.0224	44	0.014609563	1	3.0155	0.014783355	1
+Libertarian	44	928	828	76	2.9431	43	0.017012518	1	3.1251	0.01245768	1
+freshman	43	912	780	14	2.8902	42	0.018919829	1	2.8597	0.019931802	1
+insomniac	52	1135	964	280	2.7440	51	0.021808395	1	2.5167	0.032829098	1
+military personnel	55	1198	1032	18	2.5943	54	0.027819892	1	3.1836	0.0095132861	1
+anxious	63	9191	5067	4343	2.5505	62	0.028476299	1	2.5583	0.028066233	1
+compassionate	47	1072	904	945	2.5709	46	0.031255757	1	2.3508	0.046018918	1
+husband	49	1014	847	177	2.5519	48	0.031674513	1	2.7370	0.022806583	1
+lesbian	54	1121	943	24	2.5111	53	0.032626081	1	3.3405	0.0072645231	1
+Cleveland Browns fan	63	9187	5054	343	2.4682	62	0.033220134	1	2.5124	0.030583114	1
+Miami Dolphins fan	47	989	854	44	2.4977	46	0.035547378	1	2.3577	0.045463992	1
+Indianapolis Colts fan	48	1008	865	29	2.3934	47	0.042327967	1	2.7102	0.024185473	1
+junior	49	1092	937	31	2.3606	48	0.044482207	1	2.5297	0.032951431	1
+stressed	48	1004	869	513	2.3157	47	0.048547829	1	2.6668	0.02611117	1
+cautious	47	1021	851	866	2.2945	46	0.050793927	1	2.2198	0.057907868	1
+Mac user	47	1002	858	274	2.2928	46	0.050952657	1	2.3977	0.042378734	1
+patriot	41	859	738	358	2.2943	40	0.053662433	1	2.0547	0.080586324	1
+assistant	50	1118	954	153	2.2366	49	0.055025081	1	2.3492	0.045035504	1
+investor	60	8684	4878	3959	2.2018	59	0.055323516	1	2.2430	0.051283245	1
+drone operator	45	1015	864	24	2.2083	44	0.059994096	1	1.8022	0.1207588	1
+spiritual	51	1056	897	580	2.1684	50	0.061714363	1	2.6764	0.024874501	1
+Tampa Bay Buccaneers fan	46	990	850	44	2.1870	45	0.06178863	1	2.4471	0.039229521	1
+Cincinnati Bengals fan	49	1076	911	50	2.1438	48	0.065273479	1	1.8746	0.1046352	1
+Scientologist	45	968	836	13	2.1594	44	0.065307966	1	2.3613	0.045994088	1
+Democrat	63	8981	4958	4320	2.0616	62	0.070669748	1	2.0883	0.067283573	1
+confident	63	9103	5049	6290	2.0346	62	0.074260203	1	2.0145	0.077049815	1
+personal assistant	49	1077	942	59	2.0333	48	0.079290531	1	2.0504	0.07694264	1
+golf enthusiast	45	939	803	83	1.9794	44	0.08913307	1	1.7684	0.12791706	1
+voter	60	8662	4851	7016	1.8936	59	0.096968624	1	1.8935	0.09697243	1
+marathoner	44	940	812	36	1.9205	43	0.099212477	1	1.8843	0.10553847	1
+Houston Texans fan	41	922	804	42	1.9121	40	0.10252322	1	1.8451	0.11473132	1
+niece	42	912	798	368	1.8800	41	0.10753934	1	1.7603	0.1315476	1
+app developer	53	1214	1011	56	1.8438	52	0.10859903	1	2.1735	0.060426808	1
+nerd	48	1043	889	475	1.8521	47	0.10930352	1	1.8909	0.10219846	1
+TikTok user	50	1006	853	416	1.8201	49	0.11454804	1	1.6934	0.14257274	1
+barber	51	1113	942	12	1.8125	50	0.11560413	1	1.7771	0.12296092	1
+creative	43	954	822	712	1.8319	42	0.11599825	1	1.9083	0.10189762	1
+MAGA (Make America Great Again)	63	8971	4944	1524	1.7693	62	0.12019915	1	1.7585	0.12254197	1
+father	51	1114	952	202	1.7647	50	0.12562295	1	1.6966	0.14131895	1
+sad	63	9066	5055	2108	1.7271	62	0.12961781	1	1.7171	0.13192947	1
+divorced	43	946	820	150	1.7449	42	0.13432405	1	1.4345	0.22444708	1
+extravagant	49	1079	919	106	1.7298	48	0.13440051	1	1.9439	0.092733551	1
+athlete	46	990	870	165	1.6887	45	0.14581427	1	1.8348	0.11366489	1
+stay-at-home parent	46	994	853	92	1.6722	45	0.14992401	1	1.8194	0.11671867	1
+Cincinnati Reds fan	46	981	841	39	1.6534	45	0.15478014	1	1.7202	0.13822212	1
+😍	47	978	819	457	1.6221	46	0.16260008	1	1.4995	0.19961609	1
+mama	44	944	783	275	1.6202	43	0.1648444	1	1.6631	0.15342211	1
+gay	50	1111	929	77	1.6040	49	0.16610655	1	1.4981	0.19858087	1
+happy	63	8944	5003	6859	1.5758	62	0.16928898	1	1.5922	0.164504	1
+Cleveland Cavaliers fan	51	1096	922	38	1.5236	50	0.18981672	1	1.7209	0.13552537	1
+Golden State Warriors fan	42	913	771	67	1.5390	41	0.1898731	1	1.5926	0.17388443	1
+Protestant	42	863	759	187	1.5175	41	0.19669852	1	1.5350	0.19114344	1
+poor	49	1068	928	348	1.4968	48	0.19947031	1	1.3206	0.26637923	1
+brother	44	1015	866	402	1.4958	43	0.20252481	1	1.7072	0.14247418	1
+success	44	946	797	583	1.4644	43	0.21321165	1	1.3399	0.26066863	1
+early adopter	40	858	743	251	1.4714	39	0.21337435	1	1.7378	0.13800408	1
+optimistic	43	913	781	669	1.4326	42	0.22511506	1	1.2939	0.28098665	1
+Kansas City Chiefs fan	50	1077	912	74	1.4001	49	0.23361601	1	1.7336	0.13305103	1
+assertive	37	839	726	403	1.4195	36	0.2341589	1	1.4061	0.23914832	1
+Christian	44	953	820	470	1.3857	43	0.24224371	1	1.3143	0.27152136	1
+independent	52	1159	980	943	1.3623	51	0.24769635	1	1.2812	0.28257358	1
+Spiritual but not religious	44	931	809	361	1.3716	43	0.24778557	1	1.2904	0.2819839	1
+Evangelical	44	963	846	107	1.3705	43	0.2482219	1	1.4003	0.23657847	1
+calm	63	9139	5072	7814	1.3377	62	0.25419323	1	1.3415	0.25259985	1
+Progressive	48	1008	849	519	1.3314	47	0.26223257	1	1.4720	0.20836848	1
+male	63	9209	5074	4295	1.2943	62	0.27314759	1	1.3037	0.2689362	1
+Republican	63	9070	4988	2257	1.2901	62	0.27504766	1	1.2816	0.27891538	1
+honest	47	1005	872	965	1.3016	46	0.27552964	1	1.5903	0.17151939	1
+Dallas Cowboys fan	48	1107	908	80	1.2849	47	0.28250433	1	1.2136	0.31622432	1
+fit	45	979	842	455	1.2629	44	0.29396192	1	1.2753	0.2882605	1
+undecided voter	42	845	753	101	1.2543	41	0.29950302	1	1.4523	0.21866794	1
+night owl	47	975	857	439	1.2455	46	0.30120001	1	1.0246	0.42154899	1
+Philadelphia 76ers fan	46	1052	923	40	1.2165	45	0.31565216	1	1.2814	0.28504298	1
+trusting	63	9032	5032	6137	1.2001	62	0.31827628	1	1.2094	0.31359912	1
+Las Vegas Raiders fan	46	1015	886	31	1.2056	45	0.3210032	1	1.4969	0.2010199	1
+atheist	49	1043	896	257	1.1854	48	0.33002935	1	1.3270	0.26364226	1
+risk-averse	46	921	801	518	1.1781	45	0.33496398	1	1.1960	0.32582119	1
+friendly	48	1009	863	929	1.1749	47	0.33581912	1	1.0575	0.40126805	1
+judge	51	1058	886	33	1.1533	50	0.34616056	1	0.9245	0.48552865	1
+girlfriend	44	949	818	153	1.1517	43	0.34965372	1	1.2721	0.29024941	1
+nervous	53	1135	954	433	1.1113	52	0.36861468	1	1.6497	0.15230078	1
+Baltimore Ravens fan	50	1065	909	41	1.1057	49	0.37266091	1	1.1073	0.37175253	1
+retired	48	1073	917	103	1.0921	47	0.38106345	1	1.1357	0.35667976	1
+young	44	892	789	250	1.0831	43	0.38765138	1	1.1866	0.33151666	1
+senior	45	1009	869	185	1.0610	44	0.40020233	1	1.0206	0.42458966	1
+protestor	45	944	821	139	1.0498	44	0.40686074	1	1.0595	0.40111662	1
+charismatic	47	1039	876	482	1.0478	46	0.40738399	1	1.1727	0.33734145	1
+The Twilight Zone fan	46	1007	838	365	1.0313	45	0.41769437	1	0.9080	0.49784339	1
+dad	41	912	770	168	1.0323	40	0.41889714	1	1.1046	0.37675687	1
+friend	63	9190	5066	8432	1.0102	62	0.42703065	1	1.0158	0.42347222	1
+student	63	9223	5080	1003	1.0101	62	0.42707328	1	1.0364	0.41061154	1
+basketball fan	52	1096	964	411	1.0113	51	0.42845816	1	0.8506	0.53726944	1
+family-oriented	49	1054	896	809	1.0044	48	0.43353919	1	1.1552	0.3458344	1
+board game enthusiast	47	978	847	345	1.0003	46	0.43670891	1	1.1126	0.36980352	1
+AI creator	60	8722	4878	989	0.9921	59	0.43911203	1	1.0055	0.43049417	1
+tailor	46	991	872	20	0.9944	45	0.4406886	1	1.0529	0.40468677	1
+San Francisco 49ers fan	51	1101	924	72	0.9764	50	0.4510385	1	1.0773	0.38869681	1
+hopeless	46	1044	900	143	0.9654	45	0.45938096	1	0.8334	0.55057242	1
+artistic	47	1032	888	458	0.9534	46	0.46700728	1	0.8726	0.52229477	1
+heartbroken	45	1016	887	150	0.9422	44	0.47492268	1	0.9937	0.44142888	1
+New Orleans Saints fan	45	983	846	48	0.9287	44	0.48394856	1	1.0420	0.41156667	1
+Cleveland Guardians fan	51	1088	921	26	0.9257	50	0.48471838	1	0.8746	0.52028881	1
+The Office fan	53	1172	988	479	0.9235	52	0.48585948	1	0.8860	0.51189631	1
+Facebook user	50	1092	926	760	0.9222	49	0.4873015	1	0.9836	0.44660703	1
+adventurous	47	1066	918	600	0.9041	46	0.50029903	1	0.9901	0.44313757	1
+active	42	939	807	661	0.9001	41	0.50415446	1	0.7898	0.58313428	1
+Los Angeles Rams fan	43	904	778	36	0.8969	42	0.50613482	1	1.1904	0.33007305	1
+liberal	51	1103	917	555	0.8914	50	0.50838247	1	0.8781	0.51776522	1
+careless	48	1035	892	78	0.8779	47	0.51837781	1	0.8024	0.57309487	1
+blessed	45	925	776	662	0.8771	44	0.51948642	1	0.8275	0.55502891	1
+Chicago Bears fan	48	1043	888	83	0.8684	47	0.52509516	1	1.0691	0.39443606	1
+Atlanta Falcons fan	47	981	849	33	0.8654	46	0.52740152	1	0.9930	0.44132583	1
+smoker	53	1155	985	186	0.8594	52	0.53082858	1	0.6556	0.68546023	1
+mom	44	976	818	300	0.8599	43	0.53185123	1	0.8951	0.50717566	1
+Windows user	48	1038	873	792	0.8569	47	0.53334979	1	0.9113	0.49516086	1
+WWE fan	46	1015	883	142	0.8431	45	0.54353764	1	1.1202	0.36597234	1
+factory worker	51	1137	963	37	0.8349	50	0.54880719	1	0.8745	0.52033523	1
+conservative	48	1010	869	303	0.8176	47	0.56186376	1	0.7669	0.59966665	1
+Minnesota Vikings fan	50	1147	963	39	0.8114	49	0.56622784	1	0.8243	0.55668369	1
+boyfriend	46	1015	876	101	0.8087	45	0.56865568	1	0.7647	0.60151544	1
+failure	42	935	788	124	0.8043	41	0.57240504	1	0.7589	0.60621147	1
+neurodivergent	49	994	835	230	0.7968	48	0.57711889	1	1.0082	0.43115319	1
+widowed	49	1030	862	41	0.7749	48	0.59357204	1	0.5610	0.75906485	1
+daughter	46	989	845	484	0.7697	45	0.59774593	1	0.8954	0.50655719	1
+geek	46	984	838	352	0.7670	45	0.59978746	1	0.9387	0.47701413	1
+New York Jets fan	47	1024	852	48	0.7624	46	0.6031861	1	0.7520	0.6110182	1
+extroverted	50	1099	927	301	0.7618	49	0.60340556	1	0.9619	0.46070406	1
+careful	39	794	699	731	0.7624	38	0.60390545	1	1.0274	0.42268732	1
+anti-Trump	46	975	847	624	0.7492	45	0.6132291	1	0.6740	0.67115588	1
+beer lover	60	8745	4873	2661	0.7184	59	0.63626533	1	0.7226	0.63302076	1
+gamer	60	8708	4881	4250	0.7055	59	0.64636072	1	0.6451	0.693703	1
+aunt	52	1137	969	414	0.6975	51	0.65271944	1	0.7546	0.60873904	1
+boy	47	1041	915	319	0.6909	46	0.6579796	1	0.7515	0.6114124	1
+human	41	885	747	881	0.6909	40	0.65813157	1	0.9805	0.4511513	1
+homeowner	63	9140	5062	4545	0.6889	62	0.65928573	1	0.7144	0.6393269	1
+educator	43	936	785	158	0.6848	42	0.66281755	1	0.9368	0.47906938	1
+Buffalo Bills fan	61	8791	4875	510	0.6811	60	0.66542509	1	0.6678	0.67586667	1
+energetic	63	9151	5064	4825	0.6731	62	0.67168938	1	0.6824	0.66442699	1
+Seattle Seahawks fan	44	957	836	55	0.6666	43	0.67690292	1	0.7883	0.58400348	1
+artist	60	8707	4889	2652	0.6416	59	0.69651329	1	0.6766	0.66897347	1
+Washington Commanders fan	51	1095	917	25	0.6259	50	0.70867938	1	0.6021	0.72726543	1
+fun	53	1097	932	815	0.6193	52	0.71391212	1	0.6928	0.65642022	1
+cool	50	1035	882	643	0.6049	49	0.72505768	1	0.5599	0.75996295	1
+decisive	48	1017	852	680	0.6015	47	0.72765841	1	0.5209	0.78949517	1
+thrifty	49	1052	910	757	0.6006	48	0.72837188	1	0.7456	0.6157654	1
+frugal	47	1005	830	687	0.5972	46	0.73098555	1	0.4008	0.87469665	1
+New England Patriots fan	54	1200	997	102	0.5926	53	0.73478924	1	0.6680	0.67579008	1
+professor	42	945	821	31	0.5914	41	0.7352692	1	0.6675	0.6762543	1
+girl	50	1070	920	516	0.5799	49	0.74447498	1	0.6439	0.69459154	1
+introverted	63	9102	5045	6101	0.5722	62	0.75090198	1	0.5829	0.74254908	1
+tv junkie	47	1035	874	395	0.5480	46	0.76893257	1	0.5696	0.75235423	1
+New York Giants fan	47	1039	891	65	0.5460	46	0.77045949	1	0.4956	0.80830634	1
+wealthy	43	930	818	75	0.5454	42	0.77059082	1	0.5517	0.7658512	1
+curious	63	9226	5089	8113	0.5392	62	0.7764141	1	0.5328	0.78126644	1
+podcaster	48	1070	917	16	0.5381	47	0.77649842	1	0.5801	0.7442344	1
+gig worker	40	836	740	392	0.5373	39	0.77651577	1	0.4822	0.81744424	1
+science nerd	63	9096	5047	3157	0.5368	62	0.77823793	1	0.5754	0.74841999	1
+Jacksonville Jaguars fan	43	931	816	23	0.5344	42	0.77898799	1	0.5434	0.77213097	1
+control freak	44	925	799	182	0.5315	43	0.78121349	1	0.4399	0.84801258	1
+Pittsburgh Steelers fan	49	1022	860	68	0.5196	48	0.7905305	1	0.6376	0.69952774	1
+married	45	955	810	356	0.5171	44	0.79218083	1	0.7894	0.58305215	1
+dreamer	63	9115	5057	6264	0.5133	62	0.79605231	1	0.5165	0.79360131	1
+Milwaukee Bucks fan	52	1132	968	28	0.5123	51	0.79624057	1	0.5609	0.75923009	1
+Dallas Mavericks fan	46	962	797	38	0.4899	45	0.81239308	1	0.5637	0.75681999	1
+healthy	63	8932	5017	6953	0.4851	62	0.81698781	1	0.4867	0.81582934	1
+content	44	934	802	665	0.4823	43	0.81781088	1	0.5268	0.78481837	1
+Los Angeles Chargers fan	49	1071	918	44	0.4751	48	0.82343841	1	0.4004	0.87511489	1
+employed	46	1001	857	744	0.4724	45	0.8251582	1	0.3679	0.89545792	1
+horse rider	55	1272	1081	78	0.4682	54	0.82881279	1	0.5011	0.80476336	1
+Socialist	41	845	747	165	0.4617	40	0.83233774	1	0.4178	0.86275324	1
+man	47	1003	855	490	0.4514	46	0.84020032	1	0.5161	0.7930162	1
+old	49	1030	887	285	0.4108	48	0.86822119	1	0.3368	0.91404622	1
+social	43	900	771	453	0.4092	42	0.86878104	1	0.5716	0.75054872	1
+Detroit Lions fan	49	1102	930	47	0.4073	48	0.87059123	1	0.4485	0.84241175	1
+movie lover	63	9149	5060	7051	0.3902	62	0.88258726	1	0.3699	0.89535191	1
+Arizona Cardinals fan	41	933	812	22	0.3645	40	0.89697897	1	0.4362	0.85024715	1
+professional	49	1043	901	667	0.3573	48	0.90212292	1	0.5410	0.77437868	1
+autistic	43	915	799	86	0.3358	42	0.914095	1	0.4447	0.84456544	1
+funny	46	1019	870	773	0.3227	45	0.921654	1	0.2841	0.94148239	1
+American	63	9170	5058	8944	0.2969	62	0.93612789	1	0.2957	0.93670765	1
+empathetic	42	931	796	815	0.2933	41	0.93667384	1	0.3533	0.90387762	1
+Chicago Cubs fan	45	1000	856	85	0.2438	44	0.95925841	1	0.2918	0.93767929	1
+Tennessee Titans fan	42	941	793	27	0.2234	41	0.96693928	1	0.3120	0.92708693	1
+sophomore	48	1061	913	13	0.2083	47	0.97248672	1	0.2777	0.94466117	1
+piano player	49	1074	912	127	0.1634	48	0.985214	1	0.1364	0.99081556	1
+restaurant server	60	8811	4892	209	0.1546	59	0.98738649	1	0.1496	0.98844282	1
+Denver Broncos fan	51	1105	928	42	0.1411	50	0.98998838	1	0.2081	0.97263405	1
+vegan	47	1055	895	38	0.0778	46	0.99802673	1	0.0938	0.99667298	1
+manager	38	890	774	258	0.0325	37	0.99983443	1	0.0510	0.99938775	1
+
+Weekday coverage and primary-model contrasts with Monday in percentage points
+signifier	weekday	answers	unique_respondents	estimate_pp	simultaneous_lower_pp	simultaneous_upper_pp
+AI creator	Monday	1262	1038	NA	NA	NA
+AI creator	Tuesday	1241	1046	-2.09	-7.53	3.36
+AI creator	Wednesday	1242	1008	-1.12	-6.82	4.59
+AI creator	Thursday	1252	1020	-1.44	-7.17	4.28
+AI creator	Friday	1252	1036	-1.36	-6.20	3.47
+AI creator	Saturday	1231	994	0.13	-6.04	6.29
+AI creator	Sunday	1242	1038	0.25	-5.52	6.02
+American	Monday	1322	1083	NA	NA	NA
+American	Tuesday	1311	1089	-0.15	-2.77	2.48
+American	Wednesday	1303	1050	-0.08	-2.32	2.15
+American	Thursday	1304	1061	-0.54	-3.10	2.01
+American	Friday	1312	1081	-0.30	-2.21	1.61
+American	Saturday	1310	1043	0.08	-2.24	2.40
+American	Sunday	1308	1084	-0.23	-3.20	2.74
+Arizona Cardinals fan	Monday	147	138	NA	NA	NA
+Arizona Cardinals fan	Tuesday	116	115	0.77	-5.81	7.34
+Arizona Cardinals fan	Wednesday	139	135	0.01	-7.25	7.28
+Arizona Cardinals fan	Thursday	143	139	0.02	-6.85	6.89
+Arizona Cardinals fan	Friday	122	121	1.85	-7.87	11.57
+Arizona Cardinals fan	Saturday	133	132	-0.43	-8.23	7.37
+Arizona Cardinals fan	Sunday	133	128	0.66	-9.11	10.44
+Atlanta Falcons fan	Monday	138	132	NA	NA	NA
+Atlanta Falcons fan	Tuesday	125	122	0.06	-10.87	10.98
+Atlanta Falcons fan	Wednesday	131	127	0.26	-7.78	8.30
+Atlanta Falcons fan	Thursday	139	138	2.63	-9.31	14.58
+Atlanta Falcons fan	Friday	142	137	2.35	-9.65	14.35
+Atlanta Falcons fan	Saturday	166	161	-1.61	-10.41	7.18
+Atlanta Falcons fan	Sunday	140	133	0.15	-9.60	9.90
+Baltimore Ravens fan	Monday	158	149	NA	NA	NA
+Baltimore Ravens fan	Tuesday	138	136	0.25	-10.80	11.30
+Baltimore Ravens fan	Wednesday	159	147	2.63	-7.77	13.02
+Baltimore Ravens fan	Thursday	142	140	1.90	-6.15	9.94
+Baltimore Ravens fan	Friday	180	175	-0.77	-10.81	9.27
+Baltimore Ravens fan	Saturday	158	153	1.13	-9.84	12.10
+Baltimore Ravens fan	Sunday	130	127	0.02	-10.67	10.71
+Buffalo Bills fan	Monday	1266	1035	NA	NA	NA
+Buffalo Bills fan	Tuesday	1254	1049	0.94	-3.56	5.44
+Buffalo Bills fan	Wednesday	1253	1009	0.95	-2.34	4.24
+Buffalo Bills fan	Thursday	1256	1020	0.07	-3.07	3.20
+Buffalo Bills fan	Friday	1254	1036	1.18	-2.16	4.53
+Buffalo Bills fan	Saturday	1253	1000	0.72	-3.71	5.15
+Buffalo Bills fan	Sunday	1255	1043	0.94	-4.18	6.07
+Carolina Panthers fan	Monday	137	133	NA	NA	NA
+Carolina Panthers fan	Tuesday	142	139	-4.17	-14.25	5.90
+Carolina Panthers fan	Wednesday	139	134	3.07	-10.71	16.85
+Carolina Panthers fan	Thursday	152	146	4.12	-10.69	18.93
+Carolina Panthers fan	Friday	131	129	-1.09	-13.09	10.91
+Carolina Panthers fan	Saturday	140	135	-1.83	-11.13	7.47
+Carolina Panthers fan	Sunday	135	127	-0.63	-15.28	14.02
+Chicago Bears fan	Monday	167	162	NA	NA	NA
+Chicago Bears fan	Tuesday	151	148	-1.87	-16.33	12.59
+Chicago Bears fan	Wednesday	143	140	1.07	-14.27	16.42
+Chicago Bears fan	Thursday	129	124	1.51	-13.90	16.92
+Chicago Bears fan	Friday	143	139	-0.28	-14.27	13.72
+Chicago Bears fan	Saturday	162	157	-1.59	-14.07	10.89
+Chicago Bears fan	Sunday	148	144	1.91	-13.14	16.96
+Chicago Cubs fan	Monday	158	149	NA	NA	NA
+Chicago Cubs fan	Tuesday	140	134	-0.11	-15.16	14.95
+Chicago Cubs fan	Wednesday	156	145	2.22	-12.66	17.10
+Chicago Cubs fan	Thursday	128	125	3.43	-11.09	17.96
+Chicago Cubs fan	Friday	145	139	0.85	-15.29	17.00
+Chicago Cubs fan	Saturday	134	131	0.45	-14.95	15.86
+Chicago Cubs fan	Sunday	139	138	1.70	-14.22	17.63
+Christian	Monday	154	152	NA	NA	NA
+Christian	Tuesday	127	124	-14.22	-43.01	14.57
+Christian	Wednesday	139	130	-3.69	-29.10	21.72
+Christian	Thursday	130	127	-7.39	-37.65	22.86
+Christian	Friday	141	137	-5.66	-33.75	22.42
+Christian	Saturday	125	120	-9.04	-35.13	17.06
+Christian	Sunday	137	132	-9.64	-31.05	11.78
+Cincinnati Bengals fan	Monday	141	134	NA	NA	NA
+Cincinnati Bengals fan	Tuesday	139	131	3.77	-8.34	15.87
+Cincinnati Bengals fan	Wednesday	177	164	4.07	-5.76	13.91
+Cincinnati Bengals fan	Thursday	165	161	4.57	-5.60	14.75
+Cincinnati Bengals fan	Friday	142	139	1.41	-8.47	11.29
+Cincinnati Bengals fan	Saturday	162	155	1.35	-7.39	10.08
+Cincinnati Bengals fan	Sunday	150	144	-0.94	-9.66	7.77
+Cincinnati Reds fan	Monday	130	127	NA	NA	NA
+Cincinnati Reds fan	Tuesday	156	146	0.55	-9.23	10.34
+Cincinnati Reds fan	Wednesday	144	137	3.65	-7.99	15.29
+Cincinnati Reds fan	Thursday	126	121	3.04	-10.01	16.10
+Cincinnati Reds fan	Friday	166	160	-1.10	-10.74	8.54
+Cincinnati Reds fan	Saturday	124	120	-0.57	-7.79	6.65
+Cincinnati Reds fan	Sunday	135	132	3.11	-6.38	12.61
+Cleveland Browns fan	Monday	1321	1082	NA	NA	NA
+Cleveland Browns fan	Tuesday	1306	1085	0.41	-2.45	3.26
+Cleveland Browns fan	Wednesday	1308	1049	-0.37	-3.09	2.35
+Cleveland Browns fan	Thursday	1316	1067	-0.69	-3.24	1.86
+Cleveland Browns fan	Friday	1311	1080	1.46	-1.87	4.79
+Cleveland Browns fan	Saturday	1312	1043	0.09	-2.58	2.76
+Cleveland Browns fan	Sunday	1313	1087	1.30	-2.21	4.81
+Cleveland Cavaliers fan	Monday	163	157	NA	NA	NA
+Cleveland Cavaliers fan	Tuesday	178	173	1.50	-5.42	8.41
+Cleveland Cavaliers fan	Wednesday	149	143	2.58	-7.08	12.24
+Cleveland Cavaliers fan	Thursday	156	151	2.18	-5.98	10.34
+Cleveland Cavaliers fan	Friday	153	149	3.73	-6.16	13.63
+Cleveland Cavaliers fan	Saturday	158	153	2.75	-4.72	10.23
+Cleveland Cavaliers fan	Sunday	139	134	1.02	-7.38	9.42
+Cleveland Guardians fan	Monday	141	136	NA	NA	NA
+Cleveland Guardians fan	Tuesday	163	158	2.88	-5.02	10.78
+Cleveland Guardians fan	Wednesday	184	180	2.36	-4.00	8.72
+Cleveland Guardians fan	Thursday	141	136	2.23	-6.11	10.58
+Cleveland Guardians fan	Friday	161	154	4.38	-5.84	14.60
+Cleveland Guardians fan	Saturday	146	143	1.21	-4.94	7.37
+Cleveland Guardians fan	Sunday	152	146	2.50	-5.68	10.68
+Dallas Cowboys fan	Monday	155	149	NA	NA	NA
+Dallas Cowboys fan	Tuesday	159	154	7.21	-7.29	21.71
+Dallas Cowboys fan	Wednesday	167	161	2.44	-8.90	13.78
+Dallas Cowboys fan	Thursday	152	147	2.83	-7.68	13.34
+Dallas Cowboys fan	Friday	164	157	4.58	-8.30	17.46
+Dallas Cowboys fan	Saturday	152	145	5.62	-8.99	20.23
+Dallas Cowboys fan	Sunday	158	151	4.17	-6.42	14.75
+Dallas Mavericks fan	Monday	132	127	NA	NA	NA
+Dallas Mavericks fan	Tuesday	128	121	-2.58	-11.14	5.98
+Dallas Mavericks fan	Wednesday	136	132	-0.75	-13.26	11.76
+Dallas Mavericks fan	Thursday	152	141	-1.65	-11.28	7.98
+Dallas Mavericks fan	Friday	137	133	0.57	-10.30	11.45
+Dallas Mavericks fan	Saturday	148	143	-2.26	-12.86	8.33
+Dallas Mavericks fan	Sunday	129	123	-1.44	-13.05	10.18
+Democrat	Monday	1292	1060	NA	NA	NA
+Democrat	Tuesday	1282	1070	-0.18	-8.51	8.16
+Democrat	Wednesday	1288	1034	-0.97	-9.12	7.17
+Democrat	Thursday	1274	1036	-3.80	-12.62	5.01
+Democrat	Friday	1283	1058	1.09	-6.63	8.81
+Democrat	Saturday	1281	1022	-1.24	-11.62	9.14
+Democrat	Sunday	1281	1064	2.67	-5.72	11.07
+Denver Broncos fan	Monday	169	162	NA	NA	NA
+Denver Broncos fan	Tuesday	167	162	-0.83	-10.08	8.42
+Denver Broncos fan	Wednesday	154	147	-0.14	-10.46	10.18
+Denver Broncos fan	Thursday	149	146	0.73	-8.87	10.33
+Denver Broncos fan	Friday	150	145	0.90	-8.70	10.49
+Denver Broncos fan	Saturday	146	141	0.28	-9.09	9.65
+Denver Broncos fan	Sunday	170	164	-0.24	-9.38	8.89
+Detroit Lions fan	Monday	144	141	NA	NA	NA
+Detroit Lions fan	Tuesday	136	131	1.34	-10.54	13.22
+Detroit Lions fan	Wednesday	172	164	1.80	-8.78	12.37
+Detroit Lions fan	Thursday	172	165	0.64	-10.58	11.85
+Detroit Lions fan	Friday	163	159	0.48	-9.60	10.55
+Detroit Lions fan	Saturday	162	158	-0.78	-10.43	8.88
+Detroit Lions fan	Sunday	153	146	-0.89	-11.23	9.46
+Evangelical	Monday	128	124	NA	NA	NA
+Evangelical	Tuesday	150	147	-4.36	-25.77	17.05
+Evangelical	Wednesday	107	103	-6.62	-29.12	15.87
+Evangelical	Thursday	129	124	-2.59	-21.02	15.83
+Evangelical	Friday	162	158	-6.24	-24.97	12.49
+Evangelical	Saturday	141	136	-6.75	-24.11	10.61
+Evangelical	Sunday	146	144	-8.89	-28.35	10.56
+Facebook user	Monday	179	174	NA	NA	NA
+Facebook user	Tuesday	142	137	-4.59	-27.19	18.01
+Facebook user	Wednesday	159	153	-0.47	-20.15	19.21
+Facebook user	Thursday	156	150	5.92	-15.94	27.77
+Facebook user	Friday	154	151	-1.40	-23.20	20.40
+Facebook user	Saturday	148	138	-0.56	-24.49	23.37
+Facebook user	Sunday	154	148	-2.99	-27.79	21.81
+Golden State Warriors fan	Monday	119	119	NA	NA	NA
+Golden State Warriors fan	Tuesday	130	124	1.21	-12.89	15.30
+Golden State Warriors fan	Wednesday	130	124	-1.02	-16.16	14.13
+Golden State Warriors fan	Thursday	124	122	-4.02	-18.59	10.56
+Golden State Warriors fan	Friday	133	128	1.22	-13.07	15.51
+Golden State Warriors fan	Saturday	140	137	-2.34	-18.82	14.13
+Golden State Warriors fan	Sunday	137	134	0.68	-14.30	15.67
+Green Bay Packers fan	Monday	117	117	NA	NA	NA
+Green Bay Packers fan	Tuesday	140	137	-7.99	-22.18	6.20
+Green Bay Packers fan	Wednesday	120	118	-0.11	-20.37	20.14
+Green Bay Packers fan	Thursday	130	129	-4.42	-21.81	12.96
+Green Bay Packers fan	Friday	132	128	-7.62	-21.93	6.68
+Green Bay Packers fan	Saturday	149	140	-7.14	-22.05	7.78
+Green Bay Packers fan	Sunday	126	121	-7.38	-24.08	9.32
+Houston Texans fan	Monday	145	142	NA	NA	NA
+Houston Texans fan	Tuesday	142	137	-6.00	-16.61	4.61
+Houston Texans fan	Wednesday	140	135	-0.02	-11.77	11.72
+Houston Texans fan	Thursday	135	132	0.31	-9.74	10.37
+Houston Texans fan	Friday	113	106	-0.31	-14.60	13.97
+Houston Texans fan	Saturday	135	135	-3.88	-14.42	6.65
+Houston Texans fan	Sunday	112	111	-3.91	-15.80	7.99
+Indianapolis Colts fan	Monday	144	136	NA	NA	NA
+Indianapolis Colts fan	Tuesday	152	150	-0.27	-5.08	4.55
+Indianapolis Colts fan	Wednesday	136	133	2.86	-6.43	12.15
+Indianapolis Colts fan	Thursday	135	129	6.03	-5.35	17.41
+Indianapolis Colts fan	Friday	142	135	2.91	-4.50	10.33
+Indianapolis Colts fan	Saturday	148	137	3.10	-9.31	15.51
+Indianapolis Colts fan	Sunday	151	146	-0.01	-5.39	5.37
+Jacksonville Jaguars fan	Monday	150	147	NA	NA	NA
+Jacksonville Jaguars fan	Tuesday	134	133	-1.80	-9.99	6.39
+Jacksonville Jaguars fan	Wednesday	127	123	0.32	-12.33	12.98
+Jacksonville Jaguars fan	Thursday	132	126	-1.98	-11.43	7.46
+Jacksonville Jaguars fan	Friday	132	130	-1.08	-11.51	9.35
+Jacksonville Jaguars fan	Saturday	137	133	-0.67	-11.67	10.33
+Jacksonville Jaguars fan	Sunday	119	114	-2.36	-12.09	7.38
+Kansas City Chiefs fan	Monday	152	146	NA	NA	NA
+Kansas City Chiefs fan	Tuesday	147	146	3.64	-11.26	18.55
+Kansas City Chiefs fan	Wednesday	153	146	4.96	-10.06	19.99
+Kansas City Chiefs fan	Thursday	155	149	-2.00	-12.70	8.69
+Kansas City Chiefs fan	Friday	138	136	-0.14	-11.49	11.21
+Kansas City Chiefs fan	Saturday	155	151	2.36	-11.21	15.93
+Kansas City Chiefs fan	Sunday	177	174	1.85	-11.04	14.74
+Las Vegas Raiders fan	Monday	161	158	NA	NA	NA
+Las Vegas Raiders fan	Tuesday	145	142	0.89	-6.94	8.72
+Las Vegas Raiders fan	Wednesday	153	146	4.38	-5.04	13.81
+Las Vegas Raiders fan	Thursday	128	124	1.30	-7.53	10.14
+Las Vegas Raiders fan	Friday	139	135	0.70	-6.46	7.85
+Las Vegas Raiders fan	Saturday	119	117	1.97	-6.67	10.62
+Las Vegas Raiders fan	Sunday	170	165	1.93	-5.07	8.92
+Libertarian	Monday	139	135	NA	NA	NA
+Libertarian	Tuesday	128	128	-3.10	-13.83	7.63
+Libertarian	Wednesday	137	135	3.31	-12.00	18.61
+Libertarian	Thursday	126	125	4.59	-11.40	20.57
+Libertarian	Friday	128	126	0.85	-15.90	17.60
+Libertarian	Saturday	137	133	5.12	-8.79	19.02
+Libertarian	Sunday	133	129	5.54	-10.56	21.63
+Los Angeles Chargers fan	Monday	151	148	NA	NA	NA
+Los Angeles Chargers fan	Tuesday	148	144	2.64	-9.90	15.19
+Los Angeles Chargers fan	Wednesday	168	164	1.71	-8.63	12.05
+Los Angeles Chargers fan	Thursday	163	161	-0.10	-10.33	10.14
+Los Angeles Chargers fan	Friday	150	144	1.09	-9.02	11.19
+Los Angeles Chargers fan	Saturday	150	140	2.06	-7.79	11.91
+Los Angeles Chargers fan	Sunday	141	138	1.80	-8.17	11.77
+Los Angeles Rams fan	Monday	134	129	NA	NA	NA
+Los Angeles Rams fan	Tuesday	144	141	1.97	-7.07	11.02
+Los Angeles Rams fan	Wednesday	117	112	2.28	-7.06	11.63
+Los Angeles Rams fan	Thursday	144	141	4.69	-7.70	17.08
+Los Angeles Rams fan	Friday	122	117	0.58	-7.86	9.02
+Los Angeles Rams fan	Saturday	133	129	2.41	-8.14	12.97
+Los Angeles Rams fan	Sunday	110	109	2.19	-9.08	13.46
+MAGA (Make America Great Again)	Monday	1288	1054	NA	NA	NA
+MAGA (Make America Great Again)	Tuesday	1279	1066	1.71	-2.98	6.41
+MAGA (Make America Great Again)	Wednesday	1282	1032	2.14	-4.68	8.97
+MAGA (Make America Great Again)	Thursday	1277	1034	3.30	-3.14	9.74
+MAGA (Make America Great Again)	Friday	1276	1052	2.65	-2.63	7.92
+MAGA (Make America Great Again)	Saturday	1282	1019	2.16	-4.06	8.38
+MAGA (Make America Great Again)	Sunday	1287	1067	0.22	-5.86	6.29
+Mac user	Monday	151	146	NA	NA	NA
+Mac user	Tuesday	138	132	3.95	-18.42	26.32
+Mac user	Wednesday	160	151	4.06	-19.47	27.59
+Mac user	Thursday	129	124	8.86	-11.47	29.19
+Mac user	Friday	146	140	-5.43	-24.97	14.11
+Mac user	Saturday	135	131	1.62	-23.30	26.54
+Mac user	Sunday	143	143	7.38	-18.20	32.95
+Miami Dolphins fan	Monday	129	125	NA	NA	NA
+Miami Dolphins fan	Tuesday	129	128	-3.57	-12.85	5.71
+Miami Dolphins fan	Wednesday	162	155	-2.31	-13.45	8.83
+Miami Dolphins fan	Thursday	134	129	-0.62	-13.05	11.80
+Miami Dolphins fan	Friday	140	139	-0.45	-13.56	12.66
+Miami Dolphins fan	Saturday	160	152	0.36	-11.46	12.17
+Miami Dolphins fan	Sunday	135	132	0.08	-11.80	11.97
+Milwaukee Bucks fan	Monday	167	160	NA	NA	NA
+Milwaukee Bucks fan	Tuesday	151	151	-0.04	-6.88	6.80
+Milwaukee Bucks fan	Wednesday	158	152	0.77	-7.11	8.64
+Milwaukee Bucks fan	Thursday	170	164	-0.53	-7.90	6.83
+Milwaukee Bucks fan	Friday	140	137	1.19	-7.86	10.23
+Milwaukee Bucks fan	Saturday	177	170	-0.96	-7.08	5.16
+Milwaukee Bucks fan	Sunday	169	166	-0.18	-8.03	7.67
+Minnesota Vikings fan	Monday	163	156	NA	NA	NA
+Minnesota Vikings fan	Tuesday	161	161	1.73	-6.00	9.47
+Minnesota Vikings fan	Wednesday	174	170	4.14	-5.53	13.80
+Minnesota Vikings fan	Thursday	159	147	1.22	-7.58	10.01
+Minnesota Vikings fan	Friday	165	159	2.15	-6.83	11.13
+Minnesota Vikings fan	Saturday	157	147	0.89	-6.15	7.94
+Minnesota Vikings fan	Sunday	168	166	1.32	-6.34	8.97
+New England Patriots fan	Monday	180	173	NA	NA	NA
+New England Patriots fan	Tuesday	161	156	-4.30	-17.27	8.68
+New England Patriots fan	Wednesday	173	167	-0.75	-17.34	15.83
+New England Patriots fan	Thursday	157	150	-2.43	-17.35	12.48
+New England Patriots fan	Friday	170	164	0.29	-16.11	16.70
+New England Patriots fan	Saturday	169	165	-1.80	-16.21	12.62
+New England Patriots fan	Sunday	190	181	-1.87	-15.91	12.17
+New Orleans Saints fan	Monday	141	134	NA	NA	NA
+New Orleans Saints fan	Tuesday	134	133	1.12	-7.44	9.68
+New Orleans Saints fan	Wednesday	127	126	4.02	-7.84	15.88
+New Orleans Saints fan	Thursday	145	143	3.21	-10.13	16.54
+New Orleans Saints fan	Friday	145	141	4.06	-6.75	14.88
+New Orleans Saints fan	Saturday	140	137	2.28	-8.72	13.27
+New Orleans Saints fan	Sunday	151	144	4.23	-6.88	15.35
+New York Giants fan	Monday	147	139	NA	NA	NA
+New York Giants fan	Tuesday	159	157	0.97	-11.59	13.54
+New York Giants fan	Wednesday	153	149	0.12	-11.85	12.09
+New York Giants fan	Thursday	140	132	-1.61	-14.40	11.18
+New York Giants fan	Friday	153	146	0.91	-13.63	15.45
+New York Giants fan	Saturday	137	134	0.20	-13.39	13.78
+New York Giants fan	Sunday	150	144	2.32	-11.14	15.78
+New York Jets fan	Monday	140	138	NA	NA	NA
+New York Jets fan	Tuesday	150	142	3.28	-5.63	12.19
+New York Jets fan	Wednesday	144	139	2.41	-9.35	14.17
+New York Jets fan	Thursday	148	143	2.06	-9.55	13.67
+New York Jets fan	Friday	131	130	1.26	-8.68	11.21
+New York Jets fan	Saturday	166	159	2.42	-7.78	12.62
+New York Jets fan	Sunday	145	141	0.75	-9.89	11.39
+Philadelphia 76ers fan	Monday	157	153	NA	NA	NA
+Philadelphia 76ers fan	Tuesday	152	147	-3.01	-11.85	5.84
+Philadelphia 76ers fan	Wednesday	150	143	-0.30	-9.87	9.27
+Philadelphia 76ers fan	Thursday	140	138	1.38	-10.09	12.85
+Philadelphia 76ers fan	Friday	164	157	-0.95	-10.57	8.66
+Philadelphia 76ers fan	Saturday	151	148	-2.70	-12.52	7.13
+Philadelphia 76ers fan	Sunday	138	136	-1.33	-11.85	9.19
+Philadelphia Eagles fan	Monday	152	145	NA	NA	NA
+Philadelphia Eagles fan	Tuesday	157	156	1.41	-15.52	18.34
+Philadelphia Eagles fan	Wednesday	159	153	-6.89	-19.23	5.44
+Philadelphia Eagles fan	Thursday	166	156	-0.76	-14.31	12.79
+Philadelphia Eagles fan	Friday	158	151	2.44	-12.01	16.90
+Philadelphia Eagles fan	Saturday	151	138	-3.15	-17.58	11.28
+Philadelphia Eagles fan	Sunday	144	138	-0.49	-14.68	13.70
+Pittsburgh Steelers fan	Monday	168	159	NA	NA	NA
+Pittsburgh Steelers fan	Tuesday	165	162	3.22	-10.58	17.01
+Pittsburgh Steelers fan	Wednesday	121	117	1.65	-11.69	15.00
+Pittsburgh Steelers fan	Thursday	148	142	4.61	-8.90	18.13
+Pittsburgh Steelers fan	Friday	146	142	4.43	-9.79	18.64
+Pittsburgh Steelers fan	Saturday	136	126	2.09	-10.58	14.76
+Pittsburgh Steelers fan	Sunday	138	135	2.54	-10.60	15.68
+Progressive	Monday	133	131	NA	NA	NA
+Progressive	Tuesday	157	154	-5.33	-32.03	21.37
+Progressive	Wednesday	133	127	5.83	-29.00	40.67
+Progressive	Thursday	148	142	-1.59	-31.20	28.02
+Progressive	Friday	156	146	0.47	-31.76	32.69
+Progressive	Saturday	132	128	4.78	-29.37	38.93
+Progressive	Sunday	149	142	8.66	-19.73	37.04
+Protestant	Monday	129	126	NA	NA	NA
+Protestant	Tuesday	117	114	-2.28	-27.56	23.01
+Protestant	Wednesday	133	129	6.98	-13.06	27.02
+Protestant	Thursday	120	119	-4.54	-30.26	21.19
+Protestant	Friday	118	116	8.30	-21.89	38.49
+Protestant	Saturday	128	126	-1.09	-23.87	21.69
+Protestant	Sunday	118	115	-3.60	-29.72	22.51
+Republican	Monday	1312	1073	NA	NA	NA
+Republican	Tuesday	1299	1079	1.26	-5.64	8.16
+Republican	Wednesday	1290	1036	0.99	-6.60	8.59
+Republican	Thursday	1291	1045	2.78	-4.87	10.42
+Republican	Friday	1290	1062	1.00	-5.50	7.51
+Republican	Saturday	1296	1033	2.03	-5.16	9.23
+Republican	Sunday	1292	1071	-1.16	-8.27	5.95
+San Francisco 49ers fan	Monday	157	155	NA	NA	NA
+San Francisco 49ers fan	Tuesday	158	157	4.34	-8.72	17.41
+San Francisco 49ers fan	Wednesday	161	156	4.68	-7.76	17.13
+San Francisco 49ers fan	Thursday	158	155	1.81	-10.25	13.87
+San Francisco 49ers fan	Friday	153	147	3.49	-9.10	16.08
+San Francisco 49ers fan	Saturday	153	148	0.05	-9.95	10.05
+San Francisco 49ers fan	Sunday	161	153	1.18	-10.03	12.39
+Scientologist	Monday	128	125	NA	NA	NA
+Scientologist	Tuesday	125	121	1.27	-7.79	10.32
+Scientologist	Wednesday	149	146	-0.55	-7.06	5.95
+Scientologist	Thursday	143	140	-1.14	-7.34	5.06
+Scientologist	Friday	137	128	0.48	-7.83	8.79
+Scientologist	Saturday	141	138	-0.98	-7.65	5.69
+Scientologist	Sunday	145	139	-1.73	-7.08	3.62
+Seattle Seahawks fan	Monday	135	133	NA	NA	NA
+Seattle Seahawks fan	Tuesday	140	138	-0.49	-13.05	12.08
+Seattle Seahawks fan	Wednesday	128	123	-1.74	-11.99	8.50
+Seattle Seahawks fan	Thursday	142	137	0.62	-11.75	12.99
+Seattle Seahawks fan	Friday	129	126	4.75	-12.03	21.53
+Seattle Seahawks fan	Saturday	141	137	1.28	-12.93	15.49
+Seattle Seahawks fan	Sunday	142	138	0.99	-11.87	13.86
+Socialist	Monday	125	124	NA	NA	NA
+Socialist	Tuesday	135	131	3.22	-18.75	25.18
+Socialist	Wednesday	107	105	-3.24	-27.24	20.75
+Socialist	Thursday	121	117	2.15	-18.23	22.53
+Socialist	Friday	127	123	-3.71	-28.35	20.93
+Socialist	Saturday	124	123	2.06	-23.74	27.86
+Socialist	Sunday	106	106	2.29	-25.84	30.41
+Spiritual but not religious	Monday	134	126	NA	NA	NA
+Spiritual but not religious	Tuesday	144	139	-0.68	-32.79	31.42
+Spiritual but not religious	Wednesday	147	140	3.44	-24.49	31.37
+Spiritual but not religious	Thursday	119	118	2.73	-28.77	34.24
+Spiritual but not religious	Friday	137	135	-2.57	-31.11	25.97
+Spiritual but not religious	Saturday	119	118	-3.71	-31.12	23.70
+Spiritual but not religious	Sunday	131	127	10.83	-17.87	39.53
+Tampa Bay Buccaneers fan	Monday	141	138	NA	NA	NA
+Tampa Bay Buccaneers fan	Tuesday	140	133	-0.93	-13.80	11.93
+Tampa Bay Buccaneers fan	Wednesday	143	136	-3.84	-13.47	5.79
+Tampa Bay Buccaneers fan	Thursday	154	149	-1.43	-12.84	9.99
+Tampa Bay Buccaneers fan	Friday	135	129	1.43	-12.91	15.76
+Tampa Bay Buccaneers fan	Saturday	147	142	-1.22	-13.20	10.76
+Tampa Bay Buccaneers fan	Sunday	130	126	2.09	-11.82	16.01
+Tennessee Titans fan	Monday	133	128	NA	NA	NA
+Tennessee Titans fan	Tuesday	128	126	2.53	-9.82	14.87
+Tennessee Titans fan	Wednesday	142	138	0.18	-8.30	8.65
+Tennessee Titans fan	Thursday	146	141	0.40	-8.99	9.80
+Tennessee Titans fan	Friday	130	129	0.38	-8.58	9.34
+Tennessee Titans fan	Saturday	136	130	0.26	-9.09	9.62
+Tennessee Titans fan	Sunday	126	126	1.36	-8.53	11.25
+The Office fan	Monday	160	150	NA	NA	NA
+The Office fan	Tuesday	170	170	9.97	-14.69	34.63
+The Office fan	Wednesday	167	161	6.00	-19.81	31.82
+The Office fan	Thursday	170	162	1.87	-22.32	26.07
+The Office fan	Friday	173	168	5.16	-22.96	33.27
+The Office fan	Saturday	169	166	9.71	-14.72	34.15
+The Office fan	Sunday	163	156	9.85	-17.88	37.57
+The Twilight Zone fan	Monday	150	146	NA	NA	NA
+The Twilight Zone fan	Tuesday	132	130	-3.78	-34.84	27.29
+The Twilight Zone fan	Wednesday	136	127	2.75	-25.48	30.99
+The Twilight Zone fan	Thursday	136	131	-4.73	-32.45	22.99
+The Twilight Zone fan	Friday	152	146	0.34	-27.34	28.03
+The Twilight Zone fan	Saturday	149	137	-5.16	-34.96	24.65
+The Twilight Zone fan	Sunday	152	144	7.88	-18.25	34.02
+TikTok user	Monday	145	137	NA	NA	NA
+TikTok user	Tuesday	128	125	-2.48	-30.53	25.56
+TikTok user	Wednesday	150	145	-5.74	-24.31	12.82
+TikTok user	Thursday	133	128	1.61	-21.81	25.02
+TikTok user	Friday	152	149	-9.69	-37.50	18.13
+TikTok user	Saturday	148	143	3.47	-24.96	31.91
+TikTok user	Sunday	150	147	-4.96	-28.54	18.62
+WWE fan	Monday	154	148	NA	NA	NA
+WWE fan	Tuesday	155	150	1.08	-14.79	16.95
+WWE fan	Wednesday	136	135	6.28	-12.70	25.26
+WWE fan	Thursday	146	137	4.07	-17.09	25.23
+WWE fan	Friday	134	132	8.10	-12.33	28.53
+WWE fan	Saturday	153	147	1.57	-14.21	17.34
+WWE fan	Sunday	137	134	0.02	-18.24	18.28
+Washington Commanders fan	Monday	143	136	NA	NA	NA
+Washington Commanders fan	Tuesday	156	154	-0.27	-10.16	9.61
+Washington Commanders fan	Wednesday	172	165	-1.00	-8.13	6.14
+Washington Commanders fan	Thursday	165	161	-0.44	-9.69	8.81
+Washington Commanders fan	Friday	154	150	1.45	-9.53	12.44
+Washington Commanders fan	Saturday	142	134	-1.47	-10.58	7.64
+Washington Commanders fan	Sunday	163	157	-1.35	-7.93	5.22
+Windows user	Monday	161	154	NA	NA	NA
+Windows user	Tuesday	145	139	-4.34	-32.57	23.88
+Windows user	Wednesday	144	141	0.85	-20.75	22.44
+Windows user	Thursday	143	137	0.68	-23.13	24.48
+Windows user	Friday	143	141	6.31	-16.70	29.31
+Windows user	Saturday	147	141	3.12	-19.84	26.08
+Windows user	Sunday	155	150	3.96	-17.48	25.41
+Zen Buddhist	Monday	120	116	NA	NA	NA
+Zen Buddhist	Tuesday	121	116	-0.55	-6.92	5.83
+Zen Buddhist	Wednesday	126	123	1.86	-3.96	7.67
+Zen Buddhist	Thursday	119	116	3.19	-6.78	13.16
+Zen Buddhist	Friday	124	121	3.69	-6.53	13.91
+Zen Buddhist	Saturday	114	113	2.24	-5.63	10.11
+Zen Buddhist	Sunday	124	122	-0.65	-6.35	5.06
+active	Monday	149	143	NA	NA	NA
+active	Tuesday	114	111	-2.87	-31.70	25.95
+active	Wednesday	130	125	1.31	-28.46	31.08
+active	Thursday	142	133	5.27	-18.94	29.48
+active	Friday	149	147	2.13	-21.31	25.58
+active	Saturday	129	124	-1.37	-27.21	24.47
+active	Sunday	126	124	-6.74	-36.26	22.79
+adventurous	Monday	155	149	NA	NA	NA
+adventurous	Tuesday	143	138	-3.43	-29.18	22.32
+adventurous	Wednesday	157	154	4.84	-17.80	27.49
+adventurous	Thursday	163	153	5.59	-20.26	31.45
+adventurous	Friday	142	141	-1.70	-28.29	24.89
+adventurous	Saturday	143	139	5.91	-19.86	31.68
+adventurous	Sunday	163	156	-0.77	-27.08	25.54
+anti-Trump	Monday	146	144	NA	NA	NA
+anti-Trump	Tuesday	132	129	-6.54	-31.54	18.47
+anti-Trump	Wednesday	149	146	-6.89	-30.06	16.27
+anti-Trump	Thursday	136	132	-4.40	-30.29	21.50
+anti-Trump	Friday	141	137	-7.09	-34.32	20.15
+anti-Trump	Saturday	135	131	-6.13	-30.72	18.45
+anti-Trump	Sunday	136	134	1.50	-22.50	25.50
+anxious	Monday	1325	1087	NA	NA	NA
+anxious	Tuesday	1304	1089	3.08	-5.78	11.95
+anxious	Wednesday	1313	1058	-2.82	-10.70	5.07
+anxious	Thursday	1313	1069	0.82	-6.82	8.46
+anxious	Friday	1315	1083	-0.37	-8.48	7.74
+anxious	Saturday	1307	1040	-2.78	-11.89	6.33
+anxious	Sunday	1314	1089	-1.63	-11.19	7.93
+apolitical	Monday	1228	1018	NA	NA	NA
+apolitical	Tuesday	1252	1046	-2.80	-8.24	2.63
+apolitical	Wednesday	1217	995	-2.68	-8.89	3.52
+apolitical	Thursday	1245	1013	-0.33	-6.96	6.31
+apolitical	Friday	1244	1031	-2.33	-8.60	3.95
+apolitical	Saturday	1239	996	-3.91	-9.17	1.36
+apolitical	Sunday	1251	1039	-1.13	-7.99	5.73
+app developer	Monday	162	156	NA	NA	NA
+app developer	Tuesday	184	181	0.78	-10.54	12.10
+app developer	Wednesday	169	160	0.46	-10.24	11.15
+app developer	Thursday	172	169	3.06	-8.47	14.58
+app developer	Friday	177	171	-2.99	-10.81	4.83
+app developer	Saturday	176	169	-0.01	-9.40	9.39
+app developer	Sunday	174	169	1.04	-9.82	11.90
+artist	Monday	1256	1037	NA	NA	NA
+artist	Tuesday	1242	1051	2.31	-5.61	10.23
+artist	Wednesday	1233	1006	1.84	-7.33	11.01
+artist	Thursday	1249	1024	3.05	-5.34	11.43
+artist	Friday	1245	1036	1.14	-6.59	8.87
+artist	Saturday	1234	999	1.26	-7.97	10.50
+artist	Sunday	1248	1045	2.53	-5.93	10.99
+artistic	Monday	156	151	NA	NA	NA
+artistic	Tuesday	143	138	0.82	-30.75	32.39
+artistic	Wednesday	158	151	7.76	-19.98	35.51
+artistic	Thursday	127	124	-1.67	-32.11	28.77
+artistic	Friday	156	150	6.22	-25.16	37.60
+artistic	Saturday	132	129	2.92	-31.54	37.37
+artistic	Sunday	160	156	0.96	-25.78	27.70
+assertive	Monday	119	114	NA	NA	NA
+assertive	Tuesday	114	113	0.73	-26.45	27.90
+assertive	Wednesday	111	108	-2.35	-38.13	33.42
+assertive	Thursday	128	123	-0.74	-25.12	23.64
+assertive	Friday	127	120	-10.48	-42.65	21.69
+assertive	Saturday	119	115	-2.24	-32.33	27.84
+assertive	Sunday	121	118	3.80	-26.32	33.93
+assistant	Monday	169	161	NA	NA	NA
+assistant	Tuesday	162	159	-4.90	-19.57	9.76
+assistant	Wednesday	154	149	-1.69	-20.42	17.04
+assistant	Thursday	165	162	0.75	-18.24	19.75
+assistant	Friday	136	132	-5.39	-22.50	11.73
+assistant	Saturday	163	160	-7.32	-24.24	9.61
+assistant	Sunday	169	162	-1.18	-22.40	20.04
+atheist	Monday	141	138	NA	NA	NA
+atheist	Tuesday	158	153	6.23	-16.84	29.29
+atheist	Wednesday	145	137	2.56	-17.34	22.47
+atheist	Thursday	132	129	1.12	-21.96	24.21
+atheist	Friday	151	144	11.05	-11.95	34.06
+atheist	Saturday	155	150	4.14	-18.92	27.20
+atheist	Sunday	161	156	3.39	-23.54	30.32
+athlete	Monday	147	142	NA	NA	NA
+athlete	Tuesday	138	134	1.02	-17.98	20.02
+athlete	Wednesday	126	125	9.92	-8.07	27.91
+athlete	Thursday	142	135	6.39	-13.84	26.62
+athlete	Friday	134	131	6.41	-13.56	26.39
+athlete	Saturday	154	151	3.73	-14.32	21.79
+athlete	Sunday	149	141	4.23	-15.44	23.90
+aunt	Monday	181	173	NA	NA	NA
+aunt	Tuesday	157	154	-4.15	-27.58	19.28
+aunt	Wednesday	166	158	1.85	-21.40	25.10
+aunt	Thursday	172	166	3.72	-21.24	28.68
+aunt	Friday	158	155	-2.35	-28.47	23.76
+aunt	Saturday	158	151	2.02	-22.60	26.65
+aunt	Sunday	145	141	-0.13	-25.50	25.24
+autistic	Monday	116	114	NA	NA	NA
+autistic	Tuesday	129	126	1.65	-17.65	20.94
+autistic	Wednesday	130	125	0.77	-14.60	16.13
+autistic	Thursday	134	130	3.92	-18.52	26.37
+autistic	Friday	139	136	0.90	-16.54	18.35
+autistic	Saturday	140	138	-1.39	-16.83	14.05
+autistic	Sunday	127	123	0.03	-15.19	15.24
+barber	Monday	160	152	NA	NA	NA
+barber	Tuesday	153	150	-1.38	-5.40	2.64
+barber	Wednesday	153	147	1.25	-6.30	8.79
+barber	Thursday	174	170	-1.49	-5.98	3.01
+barber	Friday	165	157	-0.16	-6.34	6.03
+barber	Saturday	156	151	-0.31	-6.52	5.90
+barber	Sunday	152	145	-0.25	-5.96	5.46
+basketball fan	Monday	136	130	NA	NA	NA
+basketball fan	Tuesday	160	157	2.89	-26.08	31.87
+basketball fan	Wednesday	154	149	7.16	-21.03	35.35
+basketball fan	Thursday	176	170	1.05	-24.85	26.95
+basketball fan	Friday	149	148	1.52	-24.29	27.34
+basketball fan	Saturday	159	156	1.00	-22.56	24.56
+basketball fan	Sunday	162	156	11.09	-18.14	40.33
+beer lover	Monday	1263	1037	NA	NA	NA
+beer lover	Tuesday	1246	1047	-1.52	-10.49	7.46
+beer lover	Wednesday	1246	1003	-0.39	-8.00	7.22
+beer lover	Thursday	1250	1017	-1.78	-10.25	6.69
+beer lover	Friday	1246	1029	-0.54	-8.24	7.17
+beer lover	Saturday	1252	1001	-2.92	-11.44	5.59
+beer lover	Sunday	1242	1038	-0.51	-9.21	8.18
+blessed	Monday	140	135	NA	NA	NA
+blessed	Tuesday	138	136	3.43	-20.91	27.77
+blessed	Wednesday	105	103	-5.91	-32.73	20.91
+blessed	Thursday	138	127	-4.59	-32.25	23.07
+blessed	Friday	114	111	-3.07	-31.52	25.39
+blessed	Saturday	150	146	-5.15	-29.99	19.69
+blessed	Sunday	140	136	-1.96	-25.50	21.58
+board game enthusiast	Monday	143	139	NA	NA	NA
+board game enthusiast	Tuesday	123	119	-6.33	-38.18	25.53
+board game enthusiast	Wednesday	134	127	-4.04	-33.55	25.47
+board game enthusiast	Thursday	141	139	-0.54	-30.24	29.17
+board game enthusiast	Friday	156	148	-0.39	-26.50	25.72
+board game enthusiast	Saturday	145	138	-9.89	-35.90	16.13
+board game enthusiast	Sunday	136	130	-1.36	-30.74	28.01
+boy	Monday	146	141	NA	NA	NA
+boy	Tuesday	129	127	-4.45	-32.02	23.11
+boy	Wednesday	147	144	-6.18	-32.50	20.14
+boy	Thursday	147	144	-2.97	-29.43	23.49
+boy	Friday	159	155	-6.41	-30.12	17.29
+boy	Saturday	155	151	-9.23	-31.87	13.42
+boy	Sunday	158	154	-3.51	-33.17	26.16
+boyfriend	Monday	141	138	NA	NA	NA
+boyfriend	Tuesday	160	157	-2.13	-18.93	14.67
+boyfriend	Wednesday	147	143	2.40	-18.84	23.65
+boyfriend	Thursday	155	150	-4.87	-19.48	9.73
+boyfriend	Friday	123	122	-1.83	-21.21	17.55
+boyfriend	Saturday	142	136	-1.19	-19.54	17.16
+boyfriend	Sunday	147	141	-2.09	-16.94	12.77
+brother	Monday	150	139	NA	NA	NA
+brother	Tuesday	154	150	-6.43	-30.10	17.24
+brother	Wednesday	139	135	0.78	-28.00	29.56
+brother	Thursday	166	160	7.62	-15.67	30.92
+brother	Friday	133	130	10.04	-13.33	33.40
+brother	Saturday	144	141	1.79	-25.74	29.31
+brother	Sunday	129	127	-0.70	-32.70	31.31
+busy	Monday	176	174	NA	NA	NA
+busy	Tuesday	178	172	5.69	-13.72	25.10
+busy	Wednesday	164	160	6.12	-13.19	25.44
+busy	Thursday	149	146	-6.53	-29.99	16.92
+busy	Friday	154	148	4.84	-17.14	26.82
+busy	Saturday	163	158	-2.69	-28.18	22.79
+busy	Sunday	153	149	-9.28	-29.84	11.29
+calm	Monday	1318	1085	NA	NA	NA
+calm	Tuesday	1300	1093	-1.98	-8.27	4.31
+calm	Wednesday	1298	1047	1.38	-4.38	7.15
+calm	Thursday	1308	1066	-0.19	-6.80	6.43
+calm	Friday	1302	1078	-0.25	-6.40	5.89
+calm	Saturday	1302	1040	-0.71	-7.49	6.06
+calm	Sunday	1311	1090	0.09	-6.66	6.85
+careful	Monday	104	102	NA	NA	NA
+careful	Tuesday	103	102	-2.63	-19.33	14.06
+careful	Wednesday	117	113	0.69	-15.46	16.85
+careful	Thursday	130	127	-4.49	-21.48	12.49
+careful	Friday	117	115	1.87	-14.93	18.68
+careful	Saturday	115	111	-1.22	-21.20	18.76
+careful	Sunday	108	108	1.12	-15.13	17.37
+careless	Monday	170	168	NA	NA	NA
+careless	Tuesday	141	137	-0.18	-13.45	13.08
+careless	Wednesday	144	142	3.26	-11.38	17.90
+careless	Thursday	140	134	-0.50	-12.88	11.89
+careless	Friday	142	137	-0.56	-14.12	12.99
+careless	Saturday	148	143	0.65	-12.65	13.96
+careless	Sunday	150	140	4.86	-9.95	19.66
+cautious	Monday	156	145	NA	NA	NA
+cautious	Tuesday	154	147	10.87	-12.05	33.79
+cautious	Wednesday	142	139	4.05	-16.10	24.19
+cautious	Thursday	149	143	2.99	-17.58	23.57
+cautious	Friday	142	139	7.97	-12.26	28.19
+cautious	Saturday	142	136	0.48	-21.03	21.99
+cautious	Sunday	136	131	2.34	-19.79	24.47
+charismatic	Monday	147	142	NA	NA	NA
+charismatic	Tuesday	149	141	-0.70	-32.10	30.69
+charismatic	Wednesday	141	128	-1.03	-26.20	24.13
+charismatic	Thursday	136	132	-7.54	-31.16	16.07
+charismatic	Friday	164	160	-7.07	-28.68	14.54
+charismatic	Saturday	152	147	-5.61	-29.65	18.42
+charismatic	Sunday	150	145	-7.61	-39.17	23.95
+churchgoer	Monday	1310	1071	NA	NA	NA
+churchgoer	Tuesday	1302	1084	-1.96	-8.31	4.40
+churchgoer	Wednesday	1303	1047	0.57	-5.78	6.93
+churchgoer	Thursday	1297	1050	-0.94	-7.57	5.68
+churchgoer	Friday	1304	1073	1.74	-4.63	8.11
+churchgoer	Saturday	1309	1041	-1.24	-8.53	6.05
+churchgoer	Sunday	1297	1077	-5.25	-13.05	2.56
+compassionate	Monday	168	161	NA	NA	NA
+compassionate	Tuesday	152	148	4.20	-12.82	21.21
+compassionate	Wednesday	143	141	-1.43	-20.11	17.26
+compassionate	Thursday	163	160	6.08	-11.37	23.53
+compassionate	Friday	151	147	-3.89	-20.96	13.18
+compassionate	Saturday	159	150	-0.31	-19.55	18.92
+compassionate	Sunday	136	132	6.89	-11.46	25.25
+confident	Monday	1314	1078	NA	NA	NA
+confident	Tuesday	1297	1086	0.72	-7.52	8.96
+confident	Wednesday	1301	1049	4.65	-2.29	11.59
+confident	Thursday	1295	1055	2.97	-4.32	10.27
+confident	Friday	1299	1073	1.29	-5.33	7.91
+confident	Saturday	1304	1041	3.40	-5.77	12.56
+confident	Sunday	1293	1076	3.42	-5.62	12.45
+conservative	Monday	144	137	NA	NA	NA
+conservative	Tuesday	150	144	-2.34	-29.44	24.76
+conservative	Wednesday	149	145	7.79	-18.07	33.65
+conservative	Thursday	149	144	4.20	-22.75	31.15
+conservative	Friday	145	137	-2.47	-31.00	26.05
+conservative	Saturday	126	124	-0.46	-27.53	26.61
+conservative	Sunday	147	142	-1.46	-27.16	24.24
+content	Monday	127	124	NA	NA	NA
+content	Tuesday	132	125	2.81	-23.26	28.88
+content	Wednesday	140	137	4.88	-27.09	36.85
+content	Thursday	134	133	0.05	-24.85	24.95
+content	Friday	141	141	-0.71	-24.48	23.07
+content	Saturday	123	122	0.14	-24.23	24.51
+content	Sunday	137	131	-1.62	-29.28	26.04
+control freak	Monday	141	135	NA	NA	NA
+control freak	Tuesday	137	132	-2.06	-25.75	21.62
+control freak	Wednesday	130	126	1.02	-24.87	26.90
+control freak	Thursday	127	123	4.60	-20.50	29.71
+control freak	Friday	134	133	-2.26	-24.57	20.04
+control freak	Saturday	133	127	0.20	-24.85	25.25
+control freak	Sunday	123	117	-3.42	-27.83	20.99
+cool	Monday	167	162	NA	NA	NA
+cool	Tuesday	146	141	5.69	-20.74	32.12
+cool	Wednesday	131	129	2.32	-26.86	31.51
+cool	Thursday	142	137	8.65	-16.70	33.99
+cool	Friday	140	139	2.20	-26.53	30.94
+cool	Saturday	162	152	2.56	-19.03	24.15
+cool	Sunday	147	142	6.72	-19.14	32.59
+creative	Monday	135	133	NA	NA	NA
+creative	Tuesday	147	143	-0.44	-25.66	24.77
+creative	Wednesday	137	132	10.30	-12.46	33.06
+creative	Thursday	133	130	6.49	-15.53	28.51
+creative	Friday	135	133	3.34	-22.71	29.39
+creative	Saturday	135	131	4.68	-21.59	30.95
+creative	Sunday	132	126	1.32	-27.49	30.14
+creator	Monday	157	153	NA	NA	NA
+creator	Tuesday	153	148	-1.23	-24.64	22.19
+creator	Wednesday	129	122	8.32	-16.51	33.16
+creator	Thursday	136	130	13.04	-18.23	44.32
+creator	Friday	148	143	9.92	-18.10	37.94
+creator	Saturday	132	130	-4.52	-30.63	21.59
+creator	Sunday	161	154	11.09	-9.88	32.05
+curious	Monday	1330	1090	NA	NA	NA
+curious	Tuesday	1320	1101	0.84	-4.43	6.12
+curious	Wednesday	1316	1057	0.36	-5.22	5.93
+curious	Thursday	1316	1071	-0.64	-6.43	5.15
+curious	Friday	1314	1086	0.33	-5.48	6.14
+curious	Saturday	1315	1049	1.80	-4.54	8.13
+curious	Sunday	1315	1093	0.42	-5.43	6.27
+dad	Monday	141	136	NA	NA	NA
+dad	Tuesday	119	118	5.77	-21.58	33.13
+dad	Wednesday	124	122	-3.23	-22.99	16.52
+dad	Thursday	148	142	-2.30	-27.03	22.43
+dad	Friday	130	127	3.45	-19.47	26.37
+dad	Saturday	126	122	3.76	-19.44	26.96
+dad	Sunday	124	120	-0.22	-19.09	18.66
+daughter	Monday	155	152	NA	NA	NA
+daughter	Tuesday	146	142	-7.18	-33.05	18.68
+daughter	Wednesday	125	117	-7.25	-31.97	17.47
+daughter	Thursday	129	126	-2.27	-26.82	22.27
+daughter	Friday	140	138	-1.52	-27.39	24.35
+daughter	Saturday	151	147	-0.84	-30.91	29.22
+daughter	Sunday	143	137	-5.80	-29.26	17.66
+decisive	Monday	157	150	NA	NA	NA
+decisive	Tuesday	143	137	3.95	-26.50	34.39
+decisive	Wednesday	166	161	7.98	-16.58	32.54
+decisive	Thursday	123	115	4.88	-20.98	30.74
+decisive	Friday	137	137	7.11	-19.27	33.48
+decisive	Saturday	150	142	3.15	-23.00	29.31
+decisive	Sunday	141	137	6.78	-19.52	33.08
+divorced	Monday	139	137	NA	NA	NA
+divorced	Tuesday	144	142	-0.30	-22.07	21.47
+divorced	Wednesday	149	139	-1.95	-24.54	20.64
+divorced	Thursday	129	125	-5.01	-23.43	13.41
+divorced	Friday	131	130	-0.95	-19.37	17.46
+divorced	Saturday	131	130	5.80	-20.07	31.67
+divorced	Sunday	123	121	4.18	-15.20	23.55
+dreamer	Monday	1312	1081	NA	NA	NA
+dreamer	Tuesday	1296	1086	-0.84	-8.61	6.94
+dreamer	Wednesday	1297	1049	0.08	-7.70	7.86
+dreamer	Thursday	1301	1063	0.82	-7.59	9.24
+dreamer	Friday	1299	1079	0.55	-6.87	7.96
+dreamer	Saturday	1301	1039	1.66	-6.19	9.51
+dreamer	Sunday	1309	1085	0.71	-7.11	8.53
+drone operator	Monday	131	128	NA	NA	NA
+drone operator	Tuesday	138	135	-0.62	-5.24	4.01
+drone operator	Wednesday	157	149	2.24	-4.76	9.24
+drone operator	Thursday	164	154	0.83	-5.16	6.82
+drone operator	Friday	139	134	1.14	-5.01	7.30
+drone operator	Saturday	145	142	4.69	-3.99	13.37
+drone operator	Sunday	141	137	1.03	-5.26	7.32
+early adopter	Monday	123	121	NA	NA	NA
+early adopter	Tuesday	107	104	-13.06	-39.44	13.32
+early adopter	Wednesday	117	115	-9.12	-42.00	23.76
+early adopter	Thursday	134	130	-3.38	-34.68	27.92
+early adopter	Friday	122	118	-9.73	-41.88	22.41
+early adopter	Saturday	135	132	-8.52	-34.74	17.71
+early adopter	Sunday	120	117	-7.20	-36.33	21.93
+educator	Monday	129	123	NA	NA	NA
+educator	Tuesday	129	125	-4.50	-25.12	16.11
+educator	Wednesday	134	127	-0.31	-21.93	21.31
+educator	Thursday	140	136	3.95	-16.14	24.05
+educator	Friday	132	130	-1.17	-25.16	22.83
+educator	Saturday	130	122	2.71	-15.71	21.13
+educator	Sunday	142	137	-0.87	-24.06	22.31
+empathetic	Monday	131	126	NA	NA	NA
+empathetic	Tuesday	140	139	1.68	-14.42	17.77
+empathetic	Wednesday	131	126	1.59	-17.97	21.15
+empathetic	Thursday	132	132	-0.72	-18.09	16.66
+empathetic	Friday	138	137	0.79	-18.02	19.60
+empathetic	Saturday	126	122	-0.68	-20.68	19.31
+empathetic	Sunday	133	131	-2.94	-24.03	18.16
+employed	Monday	138	132	NA	NA	NA
+employed	Tuesday	155	150	2.56	-19.81	24.92
+employed	Wednesday	130	126	-1.94	-28.65	24.78
+employed	Thursday	139	135	-3.41	-28.96	22.15
+employed	Friday	154	151	-3.41	-31.80	24.99
+employed	Saturday	147	142	-4.45	-32.15	23.24
+employed	Sunday	138	137	-3.33	-29.20	22.54
+energetic	Monday	1312	1075	NA	NA	NA
+energetic	Tuesday	1298	1084	-0.56	-10.02	8.90
+energetic	Wednesday	1309	1057	2.21	-5.67	10.09
+energetic	Thursday	1312	1067	2.19	-5.41	9.79
+energetic	Friday	1308	1079	0.34	-8.13	8.82
+energetic	Saturday	1304	1039	0.82	-8.38	10.03
+energetic	Sunday	1308	1089	1.56	-8.34	11.47
+extravagant	Monday	146	140	NA	NA	NA
+extravagant	Tuesday	159	157	-3.44	-17.98	11.11
+extravagant	Wednesday	163	158	0.38	-16.28	17.04
+extravagant	Thursday	163	152	-0.33	-14.94	14.28
+extravagant	Friday	149	143	-4.88	-20.62	10.86
+extravagant	Saturday	152	148	-1.01	-16.27	14.25
+extravagant	Sunday	147	141	4.23	-12.57	21.03
+extroverted	Monday	164	155	NA	NA	NA
+extroverted	Tuesday	160	157	0.58	-25.88	27.04
+extroverted	Wednesday	162	156	-3.71	-27.65	20.23
+extroverted	Thursday	150	144	-0.22	-27.71	27.26
+extroverted	Friday	165	159	-2.54	-23.71	18.62
+extroverted	Saturday	141	135	7.88	-17.44	33.19
+extroverted	Sunday	157	151	-2.71	-25.32	19.91
+factory worker	Monday	163	160	NA	NA	NA
+factory worker	Tuesday	166	162	-2.78	-9.92	4.36
+factory worker	Wednesday	163	157	-0.74	-10.47	8.98
+factory worker	Thursday	156	148	-1.66	-10.27	6.96
+factory worker	Friday	151	149	-2.29	-13.04	8.46
+factory worker	Saturday	169	161	-0.98	-12.28	10.33
+factory worker	Sunday	169	166	-0.18	-8.76	8.40
+failure	Monday	135	131	NA	NA	NA
+failure	Tuesday	135	133	-5.67	-27.72	16.38
+failure	Wednesday	134	126	-2.19	-20.80	16.42
+failure	Thursday	133	128	-6.61	-25.08	11.86
+failure	Friday	132	126	-4.28	-22.48	13.91
+failure	Saturday	133	129	-6.98	-28.66	14.69
+failure	Sunday	133	130	-2.51	-23.96	18.93
+family-oriented	Monday	146	142	NA	NA	NA
+family-oriented	Tuesday	153	150	7.87	-12.68	28.42
+family-oriented	Wednesday	144	137	8.36	-12.37	29.10
+family-oriented	Thursday	146	140	2.67	-22.13	27.46
+family-oriented	Friday	151	148	-1.52	-24.97	21.93
+family-oriented	Saturday	145	142	2.70	-20.77	26.17
+family-oriented	Sunday	169	161	5.89	-15.95	27.74
+father	Monday	161	156	NA	NA	NA
+father	Tuesday	157	152	8.06	-10.52	26.64
+father	Wednesday	150	146	3.93	-15.69	23.56
+father	Thursday	158	150	-1.20	-19.48	17.07
+father	Friday	154	151	-4.88	-19.96	10.19
+father	Saturday	180	170	-0.40	-18.79	17.99
+father	Sunday	154	152	-3.70	-21.16	13.76
+fit	Monday	131	127	NA	NA	NA
+fit	Tuesday	141	137	5.08	-23.08	33.24
+fit	Wednesday	145	140	11.58	-13.94	37.10
+fit	Thursday	143	135	14.23	-13.35	41.81
+fit	Friday	158	150	5.56	-20.51	31.63
+fit	Saturday	125	124	9.11	-18.11	36.32
+fit	Sunday	136	133	10.26	-18.52	39.04
+freshman	Monday	140	133	NA	NA	NA
+freshman	Tuesday	137	133	2.73	-5.33	10.79
+freshman	Wednesday	120	119	0.00	-6.00	6.01
+freshman	Thursday	117	113	-0.16	-5.85	5.54
+freshman	Friday	131	125	0.53	-5.76	6.82
+freshman	Saturday	135	134	1.89	-5.99	9.77
+freshman	Sunday	132	128	-1.00	-4.92	2.91
+friend	Monday	1328	1088	NA	NA	NA
+friend	Tuesday	1312	1095	-0.38	-5.49	4.74
+friend	Wednesday	1313	1053	0.97	-3.68	5.63
+friend	Thursday	1309	1065	1.20	-3.03	5.43
+friend	Friday	1306	1080	-0.74	-5.17	3.68
+friend	Saturday	1315	1046	-0.53	-5.51	4.44
+friend	Sunday	1307	1082	0.33	-4.93	5.60
+friendly	Monday	158	154	NA	NA	NA
+friendly	Tuesday	128	124	-3.75	-16.47	8.98
+friendly	Wednesday	155	148	0.80	-10.49	12.08
+friendly	Thursday	138	131	-2.73	-17.34	11.87
+friendly	Friday	145	139	-3.85	-17.02	9.33
+friendly	Saturday	137	134	-1.84	-14.78	11.10
+friendly	Sunday	148	143	-5.84	-20.60	8.92
+frugal	Monday	144	138	NA	NA	NA
+frugal	Tuesday	140	137	2.11	-22.89	27.11
+frugal	Wednesday	154	150	1.71	-27.79	31.21
+frugal	Thursday	148	145	-4.55	-26.94	17.83
+frugal	Friday	136	133	1.67	-24.64	27.98
+frugal	Saturday	135	128	0.64	-26.55	27.84
+frugal	Sunday	148	140	5.20	-17.16	27.55
+fun	Monday	167	161	NA	NA	NA
+fun	Tuesday	143	140	1.54	-24.27	27.34
+fun	Wednesday	156	146	2.51	-20.43	25.45
+fun	Thursday	158	150	7.69	-17.06	32.45
+fun	Friday	166	156	6.78	-16.24	29.80
+fun	Saturday	144	139	1.18	-25.53	27.90
+fun	Sunday	163	160	1.32	-23.20	25.84
+funny	Monday	155	152	NA	NA	NA
+funny	Tuesday	157	153	2.16	-20.76	25.08
+funny	Wednesday	140	134	2.72	-26.24	31.68
+funny	Thursday	173	164	0.81	-20.33	21.95
+funny	Friday	131	127	3.41	-18.28	25.10
+funny	Saturday	136	131	2.93	-24.50	30.35
+funny	Sunday	127	125	-1.49	-25.10	22.11
+gamer	Monday	1260	1039	NA	NA	NA
+gamer	Tuesday	1241	1047	-0.84	-8.80	7.12
+gamer	Wednesday	1242	1010	-1.67	-8.97	5.62
+gamer	Thursday	1246	1020	-1.81	-9.79	6.17
+gamer	Friday	1247	1037	0.23	-6.87	7.33
+gamer	Saturday	1232	996	-2.92	-11.89	6.06
+gamer	Sunday	1240	1038	-2.30	-11.32	6.72
+gay	Monday	166	157	NA	NA	NA
+gay	Tuesday	146	138	-1.84	-13.65	9.97
+gay	Wednesday	163	153	-4.54	-16.50	7.43
+gay	Thursday	181	174	-2.23	-14.14	9.68
+gay	Friday	147	142	-2.61	-14.19	8.96
+gay	Saturday	148	143	3.81	-11.61	19.22
+gay	Sunday	160	157	1.00	-12.09	14.08
+geek	Monday	126	119	NA	NA	NA
+geek	Tuesday	135	131	7.51	-21.60	36.61
+geek	Wednesday	155	146	6.90	-16.35	30.14
+geek	Thursday	131	129	1.86	-25.68	29.39
+geek	Friday	139	135	8.31	-17.48	34.09
+geek	Saturday	155	150	3.34	-21.15	27.84
+geek	Sunday	143	136	3.88	-23.32	31.07
+gig worker	Monday	133	128	NA	NA	NA
+gig worker	Tuesday	116	113	-6.82	-35.52	21.88
+gig worker	Wednesday	117	112	-1.38	-34.11	31.34
+gig worker	Thursday	117	114	-3.37	-36.20	29.45
+gig worker	Friday	118	113	-1.50	-30.19	27.20
+gig worker	Saturday	109	106	-8.85	-33.44	15.73
+gig worker	Sunday	126	124	-1.04	-27.95	25.87
+girl	Monday	153	150	NA	NA	NA
+girl	Tuesday	143	135	6.64	-24.12	37.39
+girl	Wednesday	158	151	5.23	-30.39	40.86
+girl	Thursday	150	145	4.62	-25.48	34.71
+girl	Friday	166	163	2.52	-26.01	31.05
+girl	Saturday	144	139	-2.35	-28.49	23.79
+girl	Sunday	156	151	9.04	-22.52	40.59
+girlfriend	Monday	131	128	NA	NA	NA
+girlfriend	Tuesday	131	129	-5.08	-27.63	17.47
+girlfriend	Wednesday	150	148	-7.36	-31.32	16.60
+girlfriend	Thursday	124	117	-6.32	-28.02	15.39
+girlfriend	Friday	130	128	-8.88	-30.10	12.34
+girlfriend	Saturday	142	139	-6.14	-27.34	15.05
+girlfriend	Sunday	141	135	-0.37	-28.02	27.27
+golf enthusiast	Monday	138	135	NA	NA	NA
+golf enthusiast	Tuesday	143	140	-5.08	-20.37	10.22
+golf enthusiast	Wednesday	125	122	-0.75	-17.25	15.75
+golf enthusiast	Thursday	130	126	-5.60	-21.19	9.99
+golf enthusiast	Friday	136	136	3.07	-16.55	22.68
+golf enthusiast	Saturday	148	140	-3.99	-17.34	9.37
+golf enthusiast	Sunday	119	118	-3.80	-20.77	13.18
+happy	Monday	1280	1061	NA	NA	NA
+happy	Tuesday	1275	1072	-0.47	-7.23	6.30
+happy	Wednesday	1265	1036	3.33	-3.97	10.62
+happy	Thursday	1284	1053	3.73	-4.02	11.47
+happy	Friday	1288	1071	0.70	-6.33	7.72
+happy	Saturday	1272	1022	1.64	-6.91	10.18
+happy	Sunday	1280	1068	0.70	-6.89	8.29
+healthy	Monday	1287	1065	NA	NA	NA
+healthy	Tuesday	1272	1070	1.13	-6.96	9.22
+healthy	Wednesday	1267	1035	2.04	-4.67	8.74
+healthy	Thursday	1274	1045	0.13	-7.86	8.12
+healthy	Friday	1281	1065	0.95	-6.53	8.43
+healthy	Saturday	1268	1022	1.21	-6.68	9.10
+healthy	Sunday	1283	1071	0.21	-8.15	8.57
+heartbroken	Monday	145	143	NA	NA	NA
+heartbroken	Tuesday	144	142	3.06	-17.80	23.91
+heartbroken	Wednesday	141	136	4.09	-16.98	25.17
+heartbroken	Thursday	136	129	-1.74	-18.79	15.31
+heartbroken	Friday	146	144	-5.50	-24.64	13.63
+heartbroken	Saturday	149	146	-0.89	-20.39	18.61
+heartbroken	Sunday	155	149	0.80	-15.06	16.67
+homeowner	Monday	1317	1085	NA	NA	NA
+homeowner	Tuesday	1310	1096	1.11	-7.24	9.47
+homeowner	Wednesday	1300	1054	2.87	-6.29	12.02
+homeowner	Thursday	1311	1065	1.06	-7.03	9.15
+homeowner	Friday	1305	1080	1.46	-6.04	8.96
+homeowner	Saturday	1294	1040	2.75	-5.31	10.80
+homeowner	Sunday	1303	1084	0.89	-7.44	9.21
+honest	Monday	151	147	NA	NA	NA
+honest	Tuesday	143	141	4.15	-5.33	13.63
+honest	Wednesday	150	147	3.48	-7.94	14.90
+honest	Thursday	138	134	4.15	-5.74	14.04
+honest	Friday	137	134	2.15	-9.07	13.37
+honest	Saturday	135	131	2.17	-9.99	14.32
+honest	Sunday	151	149	0.21	-12.12	12.55
+hopeful	Monday	132	131	NA	NA	NA
+hopeful	Tuesday	172	165	7.56	-13.37	28.48
+hopeful	Wednesday	157	153	14.24	-4.56	33.04
+hopeful	Thursday	162	156	11.07	-10.30	32.44
+hopeful	Friday	145	137	3.22	-19.79	26.23
+hopeful	Saturday	155	153	7.05	-16.55	30.66
+hopeful	Sunday	134	133	2.55	-21.66	26.76
+hopeless	Monday	158	152	NA	NA	NA
+hopeless	Tuesday	171	166	1.26	-20.02	22.55
+hopeless	Wednesday	165	157	-3.04	-21.98	15.90
+hopeless	Thursday	141	135	-6.72	-26.76	13.33
+hopeless	Friday	129	127	0.39	-20.48	21.27
+hopeless	Saturday	148	143	-2.46	-23.25	18.33
+hopeless	Sunday	132	126	-1.95	-24.67	20.78
+horse rider	Monday	196	185	NA	NA	NA
+horse rider	Tuesday	172	169	-2.69	-14.02	8.64
+horse rider	Wednesday	152	147	-0.89	-14.97	13.19
+horse rider	Thursday	176	174	-2.84	-15.59	9.91
+horse rider	Friday	200	192	-1.79	-14.63	11.06
+horse rider	Saturday	182	170	0.25	-14.37	14.87
+horse rider	Sunday	194	185	-2.97	-15.94	10.00
+human	Monday	117	111	NA	NA	NA
+human	Tuesday	130	127	0.85	-3.37	5.07
+human	Wednesday	126	120	0.71	-3.30	4.72
+human	Thursday	136	130	0.06	-5.08	5.20
+human	Friday	109	107	0.73	-3.05	4.51
+human	Saturday	137	131	0.70	-3.03	4.42
+human	Sunday	130	126	-0.68	-8.00	6.64
+husband	Monday	138	132	NA	NA	NA
+husband	Tuesday	149	144	3.98	-18.17	26.12
+husband	Wednesday	141	131	-8.97	-28.80	10.85
+husband	Thursday	140	135	-0.89	-21.36	19.59
+husband	Friday	162	156	2.31	-20.06	24.68
+husband	Saturday	142	135	-7.65	-27.19	11.88
+husband	Sunday	142	135	1.77	-20.61	24.14
+independent	Monday	163	158	NA	NA	NA
+independent	Tuesday	186	175	5.72	-14.45	25.90
+independent	Wednesday	169	164	-3.26	-25.22	18.69
+independent	Thursday	159	154	0.79	-18.84	20.41
+independent	Friday	170	165	-1.78	-22.26	18.71
+independent	Saturday	156	143	-0.77	-19.35	17.81
+independent	Sunday	156	146	-1.33	-19.36	16.71
+insomniac	Monday	173	166	NA	NA	NA
+insomniac	Tuesday	170	165	4.78	-16.76	26.32
+insomniac	Wednesday	147	143	5.82	-17.57	29.20
+insomniac	Thursday	157	152	7.36	-14.81	29.53
+insomniac	Friday	162	160	-4.36	-26.38	17.67
+insomniac	Saturday	165	159	6.83	-16.60	30.26
+insomniac	Sunday	161	157	6.86	-11.32	25.04
+introverted	Monday	1321	1086	NA	NA	NA
+introverted	Tuesday	1297	1085	-1.15	-9.17	6.87
+introverted	Wednesday	1290	1046	-2.26	-10.23	5.72
+introverted	Thursday	1295	1053	-2.62	-10.82	5.57
+introverted	Friday	1304	1077	-0.88	-8.39	6.64
+introverted	Saturday	1292	1037	-1.82	-10.93	7.29
+introverted	Sunday	1303	1083	-2.46	-10.56	5.63
+investor	Monday	1248	1029	NA	NA	NA
+investor	Tuesday	1242	1050	0.54	-9.30	10.37
+investor	Wednesday	1235	1005	0.85	-8.37	10.07
+investor	Thursday	1244	1017	0.10	-9.26	9.46
+investor	Friday	1244	1030	-1.07	-9.71	7.57
+investor	Saturday	1233	999	4.09	-4.99	13.18
+investor	Sunday	1238	1038	-0.54	-10.20	9.12
+judge	Monday	140	136	NA	NA	NA
+judge	Tuesday	172	167	2.31	-4.14	8.75
+judge	Wednesday	146	141	3.64	-5.90	13.18
+judge	Thursday	149	143	2.17	-7.32	11.66
+judge	Friday	157	155	0.05	-6.87	6.98
+judge	Saturday	146	140	0.91	-4.58	6.40
+judge	Sunday	148	140	3.65	-6.57	13.86
+junior	Monday	171	165	NA	NA	NA
+junior	Tuesday	152	146	-2.79	-9.91	4.34
+junior	Wednesday	146	143	-0.05	-10.69	10.59
+junior	Thursday	147	141	-3.27	-11.10	4.56
+junior	Friday	166	163	-1.76	-10.06	6.53
+junior	Saturday	158	156	-0.35	-10.28	9.57
+junior	Sunday	152	145	0.30	-11.69	12.29
+lesbian	Monday	158	157	NA	NA	NA
+lesbian	Tuesday	159	154	-0.35	-10.23	9.54
+lesbian	Wednesday	177	164	-1.45	-9.67	6.76
+lesbian	Thursday	166	159	-2.82	-11.01	5.37
+lesbian	Friday	173	167	-1.16	-9.85	7.53
+lesbian	Saturday	154	149	-3.52	-10.48	3.44
+lesbian	Sunday	134	131	-1.51	-11.98	8.96
+liberal	Monday	165	155	NA	NA	NA
+liberal	Tuesday	156	148	-8.26	-34.49	17.98
+liberal	Wednesday	174	166	-2.40	-27.83	23.02
+liberal	Thursday	164	159	-0.50	-27.83	26.83
+liberal	Friday	165	159	-2.98	-29.94	23.98
+liberal	Saturday	127	121	-1.21	-32.62	30.19
+liberal	Sunday	152	147	4.03	-22.55	30.60
+male	Monday	1329	1091	NA	NA	NA
+male	Tuesday	1316	1097	-3.34	-13.33	6.64
+male	Wednesday	1310	1053	-2.81	-11.03	5.41
+male	Thursday	1316	1071	-1.97	-11.54	7.60
+male	Friday	1308	1083	0.62	-7.93	9.17
+male	Saturday	1314	1047	-0.92	-11.07	9.22
+male	Sunday	1316	1089	-2.82	-13.63	8.00
+mama	Monday	125	121	NA	NA	NA
+mama	Tuesday	149	140	-0.56	-28.29	27.18
+mama	Wednesday	126	122	-9.23	-33.30	14.84
+mama	Thursday	130	127	2.20	-22.51	26.91
+mama	Friday	146	140	1.96	-23.11	27.02
+mama	Saturday	134	127	-5.45	-31.98	21.08
+mama	Sunday	134	126	-2.35	-25.80	21.10
+man	Monday	148	145	NA	NA	NA
+man	Tuesday	138	133	-2.86	-28.26	22.54
+man	Wednesday	161	152	-6.65	-37.70	24.40
+man	Thursday	142	136	0.12	-31.49	31.72
+man	Friday	128	123	1.64	-28.44	31.72
+man	Saturday	143	135	-5.52	-31.51	20.47
+man	Sunday	143	137	-2.21	-33.67	29.26
+manager	Monday	126	123	NA	NA	NA
+manager	Tuesday	121	120	-0.14	-36.01	35.73
+manager	Wednesday	132	127	0.05	-31.16	31.26
+manager	Thursday	125	120	0.60	-28.17	29.38
+manager	Friday	138	133	-0.69	-33.68	32.31
+manager	Saturday	119	116	0.30	-25.69	26.29
+manager	Sunday	129	127	-1.44	-32.14	29.26
+marathoner	Monday	119	116	NA	NA	NA
+marathoner	Tuesday	135	133	5.77	-7.31	18.85
+marathoner	Wednesday	157	154	1.54	-7.49	10.57
+marathoner	Thursday	131	126	1.54	-8.17	11.25
+marathoner	Friday	137	132	-0.06	-9.65	9.53
+marathoner	Saturday	131	126	-1.45	-8.33	5.42
+marathoner	Sunday	130	127	4.27	-6.86	15.40
+married	Monday	139	133	NA	NA	NA
+married	Tuesday	128	118	-6.60	-34.04	20.84
+married	Wednesday	123	120	-1.70	-30.93	27.54
+married	Thursday	132	127	2.11	-28.23	32.44
+married	Friday	143	139	-4.28	-36.07	27.50
+married	Saturday	136	133	-0.63	-31.94	30.67
+married	Sunday	154	152	-2.99	-31.71	25.73
+military personnel	Monday	164	159	NA	NA	NA
+military personnel	Tuesday	154	154	1.93	-5.03	8.88
+military personnel	Wednesday	176	173	-1.11	-4.86	2.64
+military personnel	Thursday	177	171	1.16	-4.07	6.39
+military personnel	Friday	196	191	-0.35	-5.56	4.86
+military personnel	Saturday	142	139	1.87	-5.53	9.27
+military personnel	Sunday	189	183	-0.87	-5.58	3.85
+mom	Monday	141	137	NA	NA	NA
+mom	Tuesday	144	139	0.73	-22.83	24.29
+mom	Wednesday	126	121	7.72	-15.88	31.32
+mom	Thursday	141	138	5.23	-16.83	27.28
+mom	Friday	139	135	0.33	-24.03	24.69
+mom	Saturday	144	137	4.46	-20.17	29.10
+mom	Sunday	141	136	4.62	-19.21	28.44
+movie lover	Monday	1309	1074	NA	NA	NA
+movie lover	Tuesday	1310	1089	-1.16	-8.00	5.69
+movie lover	Wednesday	1300	1049	-0.11	-8.24	8.02
+movie lover	Thursday	1310	1064	0.33	-6.34	7.01
+movie lover	Friday	1308	1079	1.28	-5.39	7.94
+movie lover	Saturday	1306	1041	0.72	-7.14	8.57
+movie lover	Sunday	1306	1085	0.84	-6.37	8.05
+nerd	Monday	158	152	NA	NA	NA
+nerd	Tuesday	162	159	1.53	-31.07	34.13
+nerd	Wednesday	152	145	3.39	-31.21	37.99
+nerd	Thursday	146	143	-2.75	-29.42	23.92
+nerd	Friday	133	125	-3.54	-37.22	30.14
+nerd	Saturday	145	142	-13.82	-46.42	18.78
+nerd	Sunday	147	144	-3.52	-35.09	28.06
+nervous	Monday	139	132	NA	NA	NA
+nervous	Tuesday	161	158	-5.60	-25.02	13.83
+nervous	Wednesday	169	161	-1.27	-29.90	27.36
+nervous	Thursday	147	143	2.46	-19.22	24.14
+nervous	Friday	179	172	3.07	-18.40	24.54
+nervous	Saturday	169	160	-5.70	-30.00	18.61
+nervous	Sunday	171	164	-3.34	-29.13	22.45
+neurodivergent	Monday	131	128	NA	NA	NA
+neurodivergent	Tuesday	142	136	5.18	-19.84	30.19
+neurodivergent	Wednesday	142	140	6.84	-19.58	33.26
+neurodivergent	Thursday	136	132	-1.57	-22.36	19.23
+neurodivergent	Friday	152	149	2.24	-16.70	21.17
+neurodivergent	Saturday	152	149	2.25	-19.77	24.27
+neurodivergent	Sunday	139	135	6.98	-16.55	30.51
+niece	Monday	116	114	NA	NA	NA
+niece	Tuesday	153	150	5.69	-24.43	35.81
+niece	Wednesday	139	136	16.14	-9.18	41.45
+niece	Thursday	117	115	9.42	-12.32	31.16
+niece	Friday	129	129	13.41	-10.32	37.14
+niece	Saturday	142	140	10.67	-19.19	40.54
+niece	Sunday	116	113	9.54	-21.41	40.48
+night owl	Monday	144	138	NA	NA	NA
+night owl	Tuesday	130	126	-8.44	-41.02	24.14
+night owl	Wednesday	146	143	-8.81	-40.28	22.67
+night owl	Thursday	140	134	-15.38	-46.07	15.31
+night owl	Friday	140	136	-9.62	-45.91	26.68
+night owl	Saturday	146	140	-10.83	-44.03	22.38
+night owl	Sunday	129	128	-4.66	-38.80	29.49
+old	Monday	134	127	NA	NA	NA
+old	Tuesday	137	136	-0.37	-24.98	24.23
+old	Wednesday	157	154	3.44	-25.24	32.11
+old	Thursday	158	147	-0.52	-26.67	25.62
+old	Friday	136	135	0.19	-24.35	24.72
+old	Saturday	152	148	-0.94	-29.21	27.33
+old	Sunday	156	151	6.76	-19.43	32.95
+optimistic	Monday	105	100	NA	NA	NA
+optimistic	Tuesday	139	138	7.61	-12.67	27.89
+optimistic	Wednesday	144	138	-3.94	-29.87	21.99
+optimistic	Thursday	139	135	0.12	-22.45	22.68
+optimistic	Friday	135	127	0.63	-26.41	27.68
+optimistic	Saturday	124	120	0.93	-25.34	27.19
+optimistic	Sunday	127	125	4.86	-17.72	27.44
+patriot	Monday	107	106	NA	NA	NA
+patriot	Tuesday	130	127	8.27	-24.55	41.08
+patriot	Wednesday	124	121	5.54	-18.63	29.71
+patriot	Thursday	130	123	14.07	-17.26	45.40
+patriot	Friday	124	120	8.09	-20.63	36.82
+patriot	Saturday	122	115	19.20	-10.87	49.27
+patriot	Sunday	122	118	15.32	-15.24	45.88
+personal assistant	Monday	141	138	NA	NA	NA
+personal assistant	Tuesday	158	154	-1.43	-11.53	8.67
+personal assistant	Wednesday	150	147	1.35	-11.74	14.44
+personal assistant	Thursday	154	150	-0.65	-14.62	13.32
+personal assistant	Friday	161	154	-4.05	-13.47	5.37
+personal assistant	Saturday	158	154	0.10	-11.67	11.87
+personal assistant	Sunday	155	150	2.18	-11.60	15.96
+piano player	Monday	150	144	NA	NA	NA
+piano player	Tuesday	146	143	-1.58	-17.99	14.84
+piano player	Wednesday	157	149	0.52	-20.03	21.07
+piano player	Thursday	156	152	2.23	-17.95	22.42
+piano player	Friday	167	160	0.52	-19.04	20.09
+piano player	Saturday	141	138	0.35	-19.96	20.66
+piano player	Sunday	157	154	0.18	-18.12	18.47
+podcaster	Monday	137	133	NA	NA	NA
+podcaster	Tuesday	152	151	0.07	-4.39	4.52
+podcaster	Wednesday	155	148	1.98	-4.34	8.30
+podcaster	Thursday	149	144	0.12	-4.34	4.58
+podcaster	Friday	165	155	1.02	-4.38	6.41
+podcaster	Saturday	139	136	1.46	-4.69	7.62
+podcaster	Sunday	173	164	0.12	-4.01	4.25
+poor	Monday	154	148	NA	NA	NA
+poor	Tuesday	152	149	-9.42	-37.70	18.85
+poor	Wednesday	131	130	-3.46	-30.97	24.06
+poor	Thursday	158	154	-11.96	-36.06	12.13
+poor	Friday	160	153	-1.97	-24.71	20.78
+poor	Saturday	156	149	-6.51	-34.19	21.16
+poor	Sunday	157	150	1.27	-22.15	24.68
+professional	Monday	141	135	NA	NA	NA
+professional	Tuesday	153	149	-0.39	-23.99	23.20
+professional	Wednesday	159	152	3.24	-19.61	26.08
+professional	Thursday	141	134	3.33	-24.56	31.22
+professional	Friday	144	139	2.21	-20.18	24.60
+professional	Saturday	150	147	5.20	-16.96	27.36
+professional	Sunday	155	153	3.45	-20.44	27.34
+professor	Monday	162	156	NA	NA	NA
+professor	Tuesday	124	121	-1.54	-10.56	7.48
+professor	Wednesday	141	137	-0.42	-9.17	8.32
+professor	Thursday	143	138	1.06	-9.16	11.28
+professor	Friday	123	120	1.43	-9.32	12.17
+professor	Saturday	130	128	0.64	-10.94	12.21
+professor	Sunday	122	116	-1.00	-10.55	8.55
+protestor	Monday	134	130	NA	NA	NA
+protestor	Tuesday	131	127	-4.66	-26.23	16.90
+protestor	Wednesday	145	139	-8.14	-25.61	9.32
+protestor	Thursday	133	129	-5.27	-27.30	16.76
+protestor	Friday	131	129	-5.19	-26.90	16.53
+protestor	Saturday	137	137	-7.47	-28.17	13.23
+protestor	Sunday	133	132	-2.18	-19.72	15.35
+restaurant server	Monday	1272	1043	NA	NA	NA
+restaurant server	Tuesday	1260	1057	0.08	-2.46	2.62
+restaurant server	Wednesday	1253	1008	-0.15	-2.71	2.41
+restaurant server	Thursday	1258	1023	0.32	-2.06	2.70
+restaurant server	Friday	1258	1039	0.08	-2.41	2.57
+restaurant server	Saturday	1254	1001	0.41	-2.88	3.70
+restaurant server	Sunday	1256	1046	0.33	-2.78	3.43
+retired	Monday	151	149	NA	NA	NA
+retired	Tuesday	164	160	-0.39	-17.89	17.10
+retired	Wednesday	140	129	-0.55	-16.19	15.08
+retired	Thursday	141	135	0.01	-13.09	13.12
+retired	Friday	160	157	-1.61	-13.95	10.73
+retired	Saturday	156	150	-1.43	-15.98	13.11
+retired	Sunday	161	159	5.50	-9.22	20.21
+risk-averse	Monday	138	135	NA	NA	NA
+risk-averse	Tuesday	131	130	6.89	-25.50	39.28
+risk-averse	Wednesday	128	125	13.77	-15.54	43.08
+risk-averse	Thursday	135	128	7.16	-22.92	37.24
+risk-averse	Friday	127	123	11.78	-21.52	45.09
+risk-averse	Saturday	132	127	12.83	-18.42	44.08
+risk-averse	Sunday	130	124	4.68	-22.11	31.47
+sad	Monday	1305	1079	NA	NA	NA
+sad	Tuesday	1293	1087	0.64	-6.77	8.05
+sad	Wednesday	1283	1047	-1.03	-7.80	5.74
+sad	Thursday	1301	1063	-3.88	-10.37	2.60
+sad	Friday	1299	1077	-1.17	-7.61	5.28
+sad	Saturday	1288	1039	-1.90	-8.27	4.47
+sad	Sunday	1297	1083	-0.28	-8.02	7.45
+science nerd	Monday	1314	1081	NA	NA	NA
+science nerd	Tuesday	1295	1087	0.12	-8.09	8.32
+science nerd	Wednesday	1285	1044	-1.21	-9.21	6.78
+science nerd	Thursday	1304	1058	1.06	-6.91	9.02
+science nerd	Friday	1300	1076	1.25	-7.42	9.92
+science nerd	Saturday	1294	1041	0.32	-8.52	9.16
+science nerd	Sunday	1304	1086	1.28	-8.39	10.96
+senior	Monday	156	151	NA	NA	NA
+senior	Tuesday	133	128	-0.58	-18.96	17.80
+senior	Wednesday	147	144	1.46	-15.43	18.35
+senior	Thursday	154	149	3.37	-19.30	26.04
+senior	Friday	139	136	7.90	-12.33	28.14
+senior	Saturday	132	132	4.66	-14.56	23.88
+senior	Sunday	148	143	7.90	-13.98	29.78
+smoker	Monday	167	159	NA	NA	NA
+smoker	Tuesday	162	158	-6.05	-24.06	11.95
+smoker	Wednesday	168	163	-3.93	-21.88	14.02
+smoker	Thursday	177	172	0.20	-18.49	18.88
+smoker	Friday	160	154	-3.61	-20.31	13.09
+smoker	Saturday	165	158	-0.10	-19.64	19.44
+smoker	Sunday	156	152	-2.90	-26.03	20.23
+social	Monday	131	127	NA	NA	NA
+social	Tuesday	126	123	-6.57	-37.80	24.66
+social	Wednesday	138	132	1.57	-24.55	27.69
+social	Thursday	130	125	-2.62	-27.67	22.43
+social	Friday	120	115	-5.55	-35.13	24.03
+social	Saturday	134	124	-2.70	-32.95	27.56
+social	Sunday	121	120	-3.30	-28.29	21.68
+sophomore	Monday	155	150	NA	NA	NA
+sophomore	Tuesday	142	136	-1.09	-6.65	4.47
+sophomore	Wednesday	169	162	-0.79	-6.72	5.15
+sophomore	Thursday	158	154	-0.45	-6.25	5.35
+sophomore	Friday	148	144	-0.59	-7.34	6.17
+sophomore	Saturday	144	142	-0.50	-5.69	4.68
+sophomore	Sunday	145	143	-1.13	-6.32	4.05
+spiritual	Monday	152	148	NA	NA	NA
+spiritual	Tuesday	172	167	0.96	-21.71	23.64
+spiritual	Wednesday	150	146	1.93	-26.07	29.93
+spiritual	Thursday	147	141	-0.38	-33.24	32.49
+spiritual	Friday	154	148	0.65	-25.17	26.46
+spiritual	Saturday	145	137	-12.16	-39.13	14.82
+spiritual	Sunday	136	132	-10.89	-37.34	15.56
+stay-at-home parent	Monday	145	140	NA	NA	NA
+stay-at-home parent	Tuesday	143	139	2.91	-10.20	16.03
+stay-at-home parent	Wednesday	140	135	5.50	-11.22	22.22
+stay-at-home parent	Thursday	131	127	1.93	-15.52	19.37
+stay-at-home parent	Friday	136	134	2.63	-12.65	17.91
+stay-at-home parent	Saturday	125	123	0.19	-12.67	13.05
+stay-at-home parent	Sunday	174	169	-1.42	-15.25	12.41
+stressed	Monday	154	150	NA	NA	NA
+stressed	Tuesday	131	128	-10.99	-37.61	15.62
+stressed	Wednesday	143	143	0.52	-25.02	26.05
+stressed	Thursday	152	147	-9.42	-34.95	16.11
+stressed	Friday	138	135	-14.60	-41.18	11.98
+stressed	Saturday	145	142	-19.28	-50.64	12.09
+stressed	Sunday	141	132	-10.92	-36.91	15.06
+student	Monday	1333	1092	NA	NA	NA
+student	Tuesday	1318	1099	1.51	-3.71	6.74
+student	Wednesday	1310	1054	-0.56	-6.08	4.96
+student	Thursday	1316	1067	0.76	-4.10	5.61
+student	Friday	1317	1087	0.14	-4.59	4.87
+student	Saturday	1314	1047	1.15	-3.99	6.28
+student	Sunday	1315	1091	1.82	-4.30	7.94
+success	Monday	141	133	NA	NA	NA
+success	Tuesday	132	128	-1.94	-33.45	29.57
+success	Wednesday	127	124	3.09	-27.50	33.68
+success	Thursday	132	128	8.01	-15.51	31.54
+success	Friday	148	145	6.03	-19.03	31.09
+success	Saturday	133	128	-4.72	-33.35	23.90
+success	Sunday	133	132	1.49	-28.71	31.69
+tailor	Monday	145	144	NA	NA	NA
+tailor	Tuesday	128	126	1.16	-5.14	7.45
+tailor	Wednesday	147	141	3.08	-5.13	11.30
+tailor	Thursday	141	134	0.25	-5.04	5.54
+tailor	Friday	125	122	2.20	-6.30	10.70
+tailor	Saturday	136	131	1.37	-5.49	8.22
+tailor	Sunday	169	165	1.63	-4.18	7.45
+thrifty	Monday	140	137	NA	NA	NA
+thrifty	Tuesday	157	155	-2.60	-29.67	24.47
+thrifty	Wednesday	159	151	5.67	-15.78	27.12
+thrifty	Thursday	172	166	-1.47	-23.76	20.82
+thrifty	Friday	146	142	4.94	-15.83	25.72
+thrifty	Saturday	133	130	-0.05	-21.69	21.60
+thrifty	Sunday	145	141	-0.37	-24.85	24.11
+trusting	Monday	1298	1073	NA	NA	NA
+trusting	Tuesday	1285	1075	-1.52	-10.42	7.37
+trusting	Wednesday	1282	1042	1.95	-5.95	9.86
+trusting	Thursday	1294	1052	-0.14	-9.27	8.99
+trusting	Friday	1297	1074	-0.21	-7.14	6.72
+trusting	Saturday	1288	1039	-0.92	-8.47	6.63
+trusting	Sunday	1288	1075	2.13	-7.41	11.67
+tv junkie	Monday	133	129	NA	NA	NA
+tv junkie	Tuesday	143	141	6.85	-20.71	34.42
+tv junkie	Wednesday	159	156	1.76	-25.23	28.76
+tv junkie	Thursday	153	147	-0.01	-27.40	27.38
+tv junkie	Friday	173	169	5.06	-18.87	29.00
+tv junkie	Saturday	124	120	0.44	-30.53	31.41
+tv junkie	Sunday	150	145	-1.19	-28.95	26.58
+undecided voter	Monday	135	134	NA	NA	NA
+undecided voter	Tuesday	120	118	3.52	-17.35	24.38
+undecided voter	Wednesday	119	117	3.55	-15.69	22.80
+undecided voter	Thursday	126	123	1.76	-16.20	19.73
+undecided voter	Friday	105	101	-3.96	-22.24	14.31
+undecided voter	Saturday	117	112	5.06	-15.80	25.92
+undecided voter	Sunday	123	120	-3.33	-22.97	16.31
+unemployed	Monday	128	128	NA	NA	NA
+unemployed	Tuesday	141	138	5.67	-16.72	28.07
+unemployed	Wednesday	125	124	12.64	-10.11	35.39
+unemployed	Thursday	158	150	11.19	-4.63	27.01
+unemployed	Friday	131	127	13.88	-6.77	34.53
+unemployed	Saturday	147	141	17.33	-6.74	41.39
+unemployed	Sunday	136	130	14.83	-6.87	36.54
+vegan	Monday	141	137	NA	NA	NA
+vegan	Tuesday	159	157	-0.87	-9.48	7.73
+vegan	Wednesday	155	148	0.08	-10.17	10.33
+vegan	Thursday	156	152	-0.06	-9.88	9.76
+vegan	Friday	144	140	0.18	-9.14	9.50
+vegan	Saturday	136	130	-0.39	-9.93	9.14
+vegan	Sunday	164	161	-0.83	-9.70	8.04
+vegetarian	Monday	145	140	NA	NA	NA
+vegetarian	Tuesday	120	118	-0.23	-15.93	15.47
+vegetarian	Wednesday	137	132	-3.10	-17.54	11.34
+vegetarian	Thursday	134	133	0.61	-18.08	19.31
+vegetarian	Friday	139	139	-0.77	-16.17	14.62
+vegetarian	Saturday	141	134	-1.67	-16.61	13.27
+vegetarian	Sunday	134	130	-6.66	-17.68	4.36
+voter	Monday	1248	1027	NA	NA	NA
+voter	Tuesday	1231	1037	-1.74	-8.98	5.50
+voter	Wednesday	1229	1000	-0.69	-6.56	5.19
+voter	Thursday	1243	1015	-4.64	-11.16	1.87
+voter	Friday	1243	1028	-1.97	-9.41	5.46
+voter	Saturday	1233	997	-1.19	-7.71	5.33
+voter	Sunday	1235	1034	-1.37	-8.95	6.20
+wealthy	Monday	129	127	NA	NA	NA
+wealthy	Tuesday	119	117	-3.98	-17.83	9.87
+wealthy	Wednesday	134	131	-3.38	-17.64	10.88
+wealthy	Thursday	130	121	0.91	-14.71	16.52
+wealthy	Friday	150	144	-1.75	-18.28	14.78
+wealthy	Saturday	122	120	0.05	-16.47	16.57
+wealthy	Sunday	146	141	-0.91	-16.56	14.74
+widowed	Monday	133	127	NA	NA	NA
+widowed	Tuesday	142	139	-0.96	-12.84	10.92
+widowed	Wednesday	141	134	-1.84	-11.14	7.46
+widowed	Thursday	146	145	-2.39	-11.49	6.72
+widowed	Friday	138	134	-0.23	-8.74	8.27
+widowed	Saturday	165	158	-0.90	-8.32	6.52
+widowed	Sunday	165	158	1.98	-8.39	12.34
+young	Monday	121	119	NA	NA	NA
+young	Tuesday	131	131	-1.39	-37.05	34.26
+young	Wednesday	136	135	-5.66	-31.81	20.50
+young	Thursday	135	133	-5.13	-36.28	26.02
+young	Friday	131	130	1.16	-24.86	27.19
+young	Saturday	117	111	5.22	-31.58	42.03
+young	Sunday	121	120	-0.66	-31.18	29.85
+😍	Monday	148	138	NA	NA	NA
+😍	Tuesday	145	138	-6.55	-29.78	16.69
+😍	Wednesday	138	132	1.26	-20.47	22.99
+😍	Thursday	123	119	-3.62	-31.77	24.53
+😍	Friday	133	128	7.18	-17.58	31.94
+😍	Saturday	145	142	5.71	-25.67	37.10
+😍	Sunday	146	141	4.18	-21.79	30.15
