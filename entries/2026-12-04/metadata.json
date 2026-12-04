@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-03",
+  "dataset_manifest": "data/manifests/2026-12-04.json",
+  "dataset_rows": 815786,
+  "dataset_sha256": "9ce7e34c8a839eed9161d0b1aeb8459b749af296acdd4a9fa5635cb0148ec0e9",
+  "date": "2026-12-04",
+  "figure_alt": "Treemap of 100 Ipseity Daily signifiers. Tile area shows the pooled Yes rate, and shading and signed labels show the 2026 minus 2025 change in percentage points. Most changes are small. Busy rises 5.00 points and brother falls 5.15 points. American has the largest tile. A lower panel enlarges the smallest tiles.",
+  "generated_at_utc": "2026-12-04T07:23:31.655499+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Choose the 100 signifiers with highest observation_count. Contrast 2025 estimated endorsement rate with 2026. Create a treemap where size is relative to prevalence. Color shows change intensity. Include signifier labels and numeric change estimates.",
+  "prompt_id": "5f22a930c3278188",
+  "prompt_line_number": 35,
+  "title": "Endorsement changes from 2025 to 2026 for the 100 most-answered signifiers"
+}

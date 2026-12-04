@@ -1,0 +1,1 @@
+Choose the 100 signifiers with highest observation_count. Contrast 2025 estimated endorsement rate with 2026. Create a treemap where size is relative to prevalence. Color shows change intensity. Include signifier labels and numeric change estimates.
