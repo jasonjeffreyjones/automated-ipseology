@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-04",
+  "dataset_manifest": "data/manifests/2026-12-05.json",
+  "dataset_rows": 817415,
+  "dataset_sha256": "c6bc3a1657bbff709541f15c07185ca2599831053fdd8ebba9beb7d5c0cb901e",
+  "date": "2026-12-05",
+  "figure_alt": "Two horizontal dot-and-interval plots show Yes shares for ‘tired’ and weekend-minus-weekday differences. The weekday share is slightly higher. The estimated differences are slightly below zero overall and within the same weeks, with both 95% confidence intervals crossing zero.",
+  "generated_at_utc": "2026-12-05T07:21:27.058965+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Examine weekday versus weekend difference for tired.",
+  "prompt_id": "ee0c787d8564917a",
+  "prompt_line_number": 4,
+  "title": "Do people say they’re tired more often on weekends?"
+}

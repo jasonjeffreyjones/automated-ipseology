@@ -1,0 +1,13 @@
+Snapshot: 817415 response observations on 497 dates; 2025-07-08 through 2026-12-04
+Tired, all answers: 514 answers, 514 respondent-days, 468 respondents, 287 Yes, 327 dates, 74 weeks; 2025-07-09 through 2026-12-04
+Weekday, Monday to Friday: 367 answers, 367 respondent-days, 338 respondents, 206 Yes, 237 dates, 73 weeks; 2025-07-09 through 2026-12-04
+Weekend, Saturday and Sunday: 147 answers, 147 respondent-days, 142 respondents, 81 Yes, 90 dates, 62 weeks; 2025-07-12 through 2026-11-29
+Respondents who answered on both day types: 12
+Yes share, Weekday: 56.1% (95% confidence interval 50.0% to 62.3%)
+Yes share, Weekend: 55.1% (95% confidence interval 45.8% to 64.4%)
+Weeks with both day types, all answers: 463 answers, 463 respondent-days, 425 respondents, 260 Yes, 289 dates, 61 weeks; 2025-07-09 through 2026-11-29
+Weeks with both day types, weekday: 319 answers, 319 respondent-days, 296 respondents, 182 Yes, 201 dates, 61 weeks; 2025-07-09 through 2026-11-26
+Weeks with both day types, weekend: 144 answers, 144 respondent-days, 140 respondents, 78 Yes, 88 dates, 61 weeks; 2025-07-12 through 2026-11-29
+Weekend minus weekday, All answers: -1.0 percentage points (95% confidence interval -12.3 to +10.2)
+Weekend minus weekday, Same weeks: -2.3 percentage points (95% confidence interval -14.6 to +10.1)
+Confidence intervals allow for clustering by respondent and Monday–Sunday week.
