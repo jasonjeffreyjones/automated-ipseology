@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-05",
+  "dataset_manifest": "data/manifests/2026-12-06.json",
+  "dataset_rows": 819070,
+  "dataset_sha256": "0efbb62dbb34213d3831e2e0770234418e988a063f5f47c20f0e85e187b71200",
+  "date": "2026-12-06",
+  "figure_alt": "Scatter plot of monthly Yes rates for ‘app developer’ from August 2025 through November 2026, with a rising fitted line and shaded confidence band. The monthly rates fluctuate, and November 2026 is the highest point.",
+  "generated_at_utc": "2026-12-06T07:21:00.084592+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Address the question: Has the rate of endorsement for app developer increased over time?",
+  "prompt_id": "05a39b95ae1a4f18",
+  "prompt_line_number": 38,
+  "title": "Did ‘app developer’ become a more common self-description?"
+}

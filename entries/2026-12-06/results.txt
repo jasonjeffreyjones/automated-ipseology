@@ -1,0 +1,35 @@
+Canonical snapshot: 819070 response observations from 2025-07-08 through 2026-12-05
+Signifier: app developer
+All app developer answers: 1589 response observations, 1589 respondent-days, 1280 unique respondents, 485 dates, 77 Yes, 4.8% Yes
+Primary window: 2025-08-01 through 2026-11-30, 16 complete calendar months
+Primary window: 1486 response observations, 1486 respondent-days, 1202 unique respondents, 456 dates, 68 Yes, 4.6% Yes
+Primary window respondents with more than one answer: 168
+Monthly chart cells: minimum 69 response observations and 66 unique respondents
+Primary linear trend: +3.86 percentage points per year (95% CI +0.95 to +6.76)
+Primary trend two-sided p-value: 0.0092
+Trend including both partial months: +2.84 percentage points per year (95% CI -0.14 to +5.81)
+First app developer answer per respondent in the primary window: 1202 response observations, 1202 respondent-days, 1202 unique respondents, 439 dates, 59 Yes, 4.9% Yes
+First-answer trend: +4.17 percentage points per year (95% CI +0.80 to +7.54)
+Earlier 8 months (2025-08-01 through 2026-03-31): 739 response observations, 739 respondent-days, 611 unique respondents, 235 dates, 26 Yes, 3.5% Yes
+Later 8 months (2026-04-01 through 2026-11-30): 747 response observations, 747 respondent-days, 649 unique respondents, 221 dates, 42 Yes, 5.6% Yes
+Later minus earlier Yes rate: +2.10 percentage points (95% CI +0.01 to +4.20)
+
+Calendar month | observations | respondent-days | respondents | dates | Yes | % Yes | primary window
+2025-07 | 91 | 91 | 89 | 24 | 7 | 7.7 | no
+2025-08 | 109 | 109 | 104 | 30 | 3 | 2.8 | yes
+2025-09 | 91 | 91 | 87 | 29 | 2 | 2.2 | yes
+2025-10 | 97 | 97 | 92 | 30 | 4 | 4.1 | yes
+2025-11 | 90 | 90 | 82 | 29 | 1 | 1.1 | yes
+2025-12 | 95 | 95 | 92 | 30 | 2 | 2.1 | yes
+2026-01 | 85 | 85 | 77 | 30 | 5 | 5.9 | yes
+2026-02 | 87 | 87 | 81 | 27 | 3 | 3.4 | yes
+2026-03 | 85 | 85 | 84 | 30 | 6 | 7.1 | yes
+2026-04 | 105 | 105 | 102 | 29 | 6 | 5.7 | yes
+2026-05 | 100 | 100 | 98 | 30 | 4 | 4.0 | yes
+2026-06 | 90 | 90 | 89 | 29 | 4 | 4.4 | yes
+2026-07 | 84 | 84 | 82 | 29 | 4 | 4.8 | yes
+2026-08 | 86 | 86 | 82 | 27 | 3 | 3.5 | yes
+2026-09 | 109 | 109 | 101 | 25 | 8 | 7.3 | yes
+2026-10 | 104 | 104 | 98 | 31 | 5 | 4.8 | yes
+2026-11 | 69 | 69 | 66 | 21 | 8 | 11.6 | yes
+2026-12 | 12 | 12 | 12 | 5 | omitted | omitted | no
