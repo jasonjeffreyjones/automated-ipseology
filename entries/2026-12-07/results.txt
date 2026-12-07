@@ -1,0 +1,28 @@
+Data source: Ipseity Daily, CC BY 4.0.
+Snapshot: 820711 response observations from 2025-07-08 to 2026-12-06.
+U.S. election day excluded: 2026-11-03.
+Before: 2026-10-01 to 2026-11-02. After: 2026-11-04 to 2026-12-06. 33 calendar days per window.
+Dates with no survey rows before (0): none.
+Dates with no survey rows after (8): 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-17, 2026-11-18, 2026-11-19.
+Before: 33 survey dates; 325 Democrat-Yes respondent-days; 1280 outcome responses on 325 respondent-days from 251 respondents.
+After: 25 survey dates; 274 Democrat-Yes respondent-days; 1062 outcome responses on 273 respondent-days from 236 respondents.
+Both windows: 2342 outcome responses on 598 respondent-days from 439 unique respondents.
+
+95% simultaneous confidence intervals per set of 4 changes (Bonferroni).
+Standard errors cluster by respondent and survey date with a one-way variance floor.
+Each signifier answer also represents one respondent-day for that signifier.
+
+Primary comparison. Same-day Democrat Yes and an answered outcome. Each answer has equal weight.
+Signifier	Answers before	Answers after	Yes before	Yes after	People before	People after	People total	People in both	Dates before	Dates after	Rate before	Rate after	Change (pp)	Simultaneous interval (pp)	SE (pp)	t df
+happy	318	264	233	208	246	230	430	46	33	25	73.3%	78.8%	+5.5	[-4.8, +15.9]	3.83	24
+sad	319	265	92	56	247	231	434	44	33	25	28.8%	21.1%	-7.7	[-18.0, +2.6]	3.81	24
+trusting	321	266	223	182	248	230	431	47	33	25	69.5%	68.4%	-1.0	[-11.8, +9.7]	3.97	24
+anxious	322	267	170	128	249	230	431	48	33	25	52.8%	47.9%	-4.9	[-16.0, +6.3]	4.14	24
+
+Paired comparison. Respondents with eligible answers before and after for the same signifier.
+Rates average each respondent's period rate with equal weight per person. Yes counts are raw.
+Signifier	Answers before	Answers after	Yes before	Yes after	People before	People after	People total	People in both	Dates before	Dates after	Rate before	Rate after	Change (pp)	Simultaneous interval (pp)	SE (pp)	t df
+happy	96	60	63	47	46	46	46	46	32	24	70.4%	76.8%	+6.4	[-9.1, +22.0]	5.74	23
+sad	94	58	31	11	44	44	44	44	32	24	26.2%	17.0%	-9.1	[-26.2, +7.9]	6.30	23
+trusting	98	62	60	37	47	47	47	47	32	24	58.2%	56.4%	-1.8	[-15.7, +12.1]	5.13	23
+anxious	99	64	50	27	48	48	48	48	32	25	46.2%	42.7%	-3.5	[-16.8, +9.8]	4.93	24

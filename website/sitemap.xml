@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://jasonjones.ninja/automated-ipseology/</loc>
-    <lastmod>2026-12-06T07:21:00.084592Z</lastmod>
+    <lastmod>2026-12-07T07:21:28.634343Z</lastmod>
   </url>
   <url>
     <loc>https://jasonjones.ninja/automated-ipseology/2026-11-18/</loc>
@@ -79,5 +79,9 @@
   <url>
     <loc>https://jasonjones.ninja/automated-ipseology/2026-12-06/</loc>
     <lastmod>2026-12-06T07:21:00.084592Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jasonjones.ninja/automated-ipseology/2026-12-07/</loc>
+    <lastmod>2026-12-07T07:21:28.634343Z</lastmod>
   </url>
 </urlset>

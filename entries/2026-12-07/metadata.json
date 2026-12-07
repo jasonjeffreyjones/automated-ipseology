@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-06",
+  "dataset_manifest": "data/manifests/2026-12-07.json",
+  "dataset_rows": 820711,
+  "dataset_sha256": "62d747a7998fec493244ac69982a3fb39efa6155370d0d04486151ecd25a01f8",
+  "date": "2026-12-07",
+  "figure_alt": "Horizontal dot-and-interval chart of changes in endorsement rates after the election among same-day Democrat endorsers. Happy has the only positive estimate. Sad has the largest estimated decline, followed by anxious and trusting. All four confidence intervals cross the zero-change line.",
+  "generated_at_utc": "2026-12-07T07:21:28.634343+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "As best as possible, answer the research question: Did endorsement rate for happy, sad, trusting, or anxious change among Democrat endorsers after the November 2026 election?",
+  "prompt_id": "d4ed60fb060cc090",
+  "prompt_line_number": 27,
+  "title": "How Democrat endorsers described themselves after the 2026 election"
+}
