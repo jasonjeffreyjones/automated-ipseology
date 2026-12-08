@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-07",
+  "dataset_manifest": "data/manifests/2026-12-08.json",
+  "dataset_rows": 822353,
+  "dataset_sha256": "3275e2f3b773f817620479eff094269d2eb7938563844234483e9ec3167b2dd9",
+  "date": "2026-12-08",
+  "figure_alt": "Horizontal dot-and-interval chart of the ten largest differences in signifier Yes rates between people who answered Yes and No to ‘happy’ on the same date. Content has the largest positive gap and sad has the largest negative gap. Pessimistic also has a large negative gap and a much wider confidence interval than sad.",
+  "generated_at_utc": "2026-12-08T07:24:46.926877+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Report the 50 signifiers that are most diagnostic of a happy endorsement (1) versus not (0).",
+  "prompt_id": "cdf21b2776372a09",
+  "prompt_line_number": 2,
+  "title": "Which 50 signifiers best distinguish a ‘happy’ Yes from a No?"
+}

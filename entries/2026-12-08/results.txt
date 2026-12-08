@@ -1,0 +1,90 @@
+IPSEITY DAILY: SIGNIFIERS DIAGNOSTIC OF A HAPPY ENDORSEMENT
+
+Snapshot dates: 2025-07-08 through 2026-12-07
+Snapshot observations: 822353
+Snapshot respondent-days: 10534
+Snapshot unique respondents: 5615
+Snapshot observed dates: 500
+Snapshot distinct signifiers: 707
+Happy answers (respondent-days): 10133
+Unique respondents answering happy: 5503
+Observed dates with happy answers: 500
+Happy Yes (1): 7778 (76.8%)
+Happy No (0): 2355
+
+Candidate signifiers excluding happy: 706
+Candidate signifiers ever coanswered with happy: 706
+Eligibility minimum paired answers in each happy group: 50
+Eligibility minimum unique respondents in each happy group: 20
+Eligibility minimum dates with both happy groups: 2
+Eligible signifiers: 601
+Comparable pairs across eligible signifiers: 495135
+Respondent-days across eligible signifiers: 10053
+Unique respondents across eligible signifiers: 5469
+Observed dates across eligible signifiers: 496
+
+Signed gap: weighted Yes rate with happy Yes minus weighted Yes rate with happy No.
+Rates use common signifier-specific date weights n_yes * n_no / (n_yes + n_no).
+Rank: descending absolute unrounded gap, with ties sorted by signifier.
+Approximate simultaneous confidence level: 95%
+Intervals use respondent-clustered standard errors and a Bonferroni correction.
+Eligible signifiers with zero score variance (bounds -100 to +100 pp): 12
+Best and worst ranks are bounds derived from the simultaneous gap intervals.
+Signifiers reported: 50
+Signifiers shown in the figure: 10
+Positive gaps among reported signifiers: 38
+Negative gaps among reported signifiers: 12
+Reported intervals excluding zero: 41
+Eligible intervals excluding zero: 78
+
+rank	signifier	dates	pairs	respondents	happy_yes_pairs	happy_no_pairs	happy_yes_respondents	happy_no_respondents	yes_pct_happy_yes	yes_pct_happy_no	gap_pp	simultaneous_lower_pp	simultaneous_upper_pp	best_rank	worst_rank
+1	content	207	770	677	472	298	426	261	86.6	24.5	+62.1	+49.0	+75.2	1	91
+2	success	212	783	667	499	284	436	239	74.6	17.5	+57.1	+44.1	+70.1	1	126
+3	optimistic	227	839	746	539	300	496	263	86.0	29.6	+56.5	+43.0	+69.9	1	132
+4	sad	496	9969	5435	7631	2338	4330	1406	9.7	65.5	-55.8	-64.3	-47.4	1	100
+5	hopeful	217	797	708	499	298	455	261	93.6	39.1	+54.4	+40.8	+68.1	1	158
+6	confident	496	9926	5428	7605	2321	4328	1400	81.8	28.4	+53.4	+46.3	+60.5	1	114
+7	😍	210	777	684	485	292	447	250	60.9	10.1	+50.8	+37.8	+63.7	1	182
+8	fun	221	811	713	512	299	468	255	87.4	37.2	+50.2	+36.3	+64.0	1	191
+9	pessimistic	49	138	135	75	63	75	60	15.8	65.9	-50.2	-81.1	-19.2	1	379
+10	stressed	224	806	694	506	300	451	253	37.6	86.3	-48.6	-61.9	-35.4	1	204
+11	energetic	496	9957	5438	7613	2344	4330	1407	64.7	16.9	+47.8	+41.3	+54.3	1	152
+12	proud	53	125	119	67	58	65	54	79.7	32.2	+47.5	+13.0	+81.9	1	470
+13	blessed	222	797	685	512	285	460	236	81.2	36.2	+45.1	+30.0	+60.1	1	254
+14	nervous	219	818	721	528	290	474	257	25.9	69.6	-43.8	-57.8	-29.8	1	260
+15	social	211	780	694	485	295	441	266	62.4	19.5	+42.9	+28.6	+57.1	1	274
+16	failure	226	852	738	557	295	494	252	4.9	45.4	-40.5	-54.4	-26.6	1	287
+17	talented	54	145	142	81	64	80	63	79.5	39.5	+40.1	+6.5	+73.7	1	570
+18	neighborly	49	108	106	57	51	57	49	72.5	32.6	+39.9	+5.1	+74.7	1	589
+19	anxious	496	9988	5439	7640	2348	4332	1412	37.2	77.0	-39.8	-47.3	-32.2	3	232
+20	outgoing	53	130	125	73	57	69	56	49.6	9.9	+39.7	+6.8	+72.6	1	565
+21	healthy	494	9813	5368	7538	2275	4281	1385	87.1	48.6	+38.5	+30.2	+46.8	3	253
+22	trusting	496	9897	5412	7564	2333	4315	1401	77.3	39.2	+38.1	+29.9	+46.4	3	255
+23	poor	241	891	780	549	342	495	297	19.9	57.3	-37.3	-51.3	-23.4	1	318
+24	active	219	856	760	538	318	496	272	80.9	43.7	+37.1	+23.0	+51.3	1	327
+25	adventurous	243	899	777	576	323	511	274	65.2	28.6	+36.6	+22.3	+51.0	1	340
+26	cool	203	734	643	457	277	419	236	66.3	30.5	+35.8	+20.8	+50.8	1	359
+27	liked	65	156	152	87	69	85	67	95.0	60.1	+34.9	+9.7	+60.1	1	517
+28	misunderstood	56	139	134	77	62	76	59	23.8	58.3	-34.5	-65.5	-3.5	1	598
+29	early riser	47	115	114	62	53	62	53	81.6	47.2	+34.4	-3.7	+72.4	1	601
+30	hopeless	201	787	677	514	273	453	228	4.6	38.9	-34.3	-48.0	-20.6	2	361
+31	critical	51	127	121	69	58	67	54	23.3	57.6	-34.3	-69.2	+0.7	1	601
+32	parent	49	120	115	69	51	69	46	59.4	26.1	+33.3	-4.1	+70.7	1	601
+33	tired	59	143	137	78	65	77	61	45.8	78.9	-33.1	-65.4	-0.8	1	601
+34	beautiful	60	151	140	84	67	82	59	50.0	17.8	+32.3	+3.2	+61.4	1	599
+35	religious	56	136	132	75	61	75	57	44.8	13.0	+31.9	+2.2	+61.5	1	600
+36	charismatic	234	865	726	550	315	477	265	53.4	21.6	+31.9	+17.0	+46.7	3	406
+37	pretty	52	130	128	73	57	72	56	53.0	22.4	+30.7	-5.4	+66.7	1	601
+38	wise	59	139	134	73	66	72	63	91.4	61.1	+30.2	+2.7	+57.8	1	600
+39	calm	495	9954	5428	7635	2319	4328	1399	92.7	62.7	+29.9	+24.1	+35.8	10	313
+40	decisive	211	760	667	464	296	427	254	74.7	44.8	+29.9	+14.5	+45.4	4	451
+41	volunteer	50	124	121	67	57	67	55	41.8	12.5	+29.3	+1.3	+57.3	1	601
+42	creative	227	881	754	580	301	523	244	79.8	50.9	+28.9	+13.5	+44.3	4	467
+43	handy	48	120	117	66	54	66	51	60.1	31.4	+28.7	-9.3	+66.7	1	601
+44	family-oriented	217	805	720	510	295	470	259	84.5	56.3	+28.2	+13.7	+42.7	6	464
+45	consistent	52	134	129	77	57	75	54	97.6	69.5	+28.0	+4.3	+51.8	1	595
+46	forgiving	47	115	114	65	50	65	49	85.7	57.8	+28.0	-4.4	+60.3	1	601
+47	Independent	62	149	143	84	65	82	61	81.6	54.1	+27.5	-0.5	+55.5	1	601
+48	funny	220	818	718	516	302	466	266	81.1	53.9	+27.2	+13.0	+41.5	6	472
+49	trauma survivor	62	163	156	91	72	88	69	28.5	55.3	-26.8	-59.7	+6.1	1	601
+50	generous	48	120	119	64	56	64	55	86.3	59.9	+26.5	-4.5	+57.4	1	601

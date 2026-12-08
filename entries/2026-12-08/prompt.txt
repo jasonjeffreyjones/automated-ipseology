@@ -1,0 +1,1 @@
+Report the 50 signifiers that are most diagnostic of a happy endorsement (1) versus not (0).
