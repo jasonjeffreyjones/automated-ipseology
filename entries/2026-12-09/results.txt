@@ -1,0 +1,65 @@
+Snapshot first date: 2025-07-08
+Snapshot last date: 2026-12-08
+Snapshot response observations: 824019
+Snapshot respondent-days: 10555
+Snapshot unique respondents: 5628
+Snapshot signifiers: 707
+Dad response observations and respondent-days: 1509
+Dad observation dates: 476
+Dad unique respondents: 1218
+Dad Yes respondent-days: 276
+Dad No respondent-days: 1233
+Dad Yes unique respondents: 227
+Dad No unique respondents: 999
+Unique respondents with dad answers in both groups: 8
+Other signifiers paired with a dad answer: 706
+Minimum pairs per dad group on a retained date: 2
+Minimum paired respondent-days per dad group per signifier: 50
+Minimum unique respondents per dad group per signifier: 20
+Signifiers eligible for ranking: 32
+Paired signifier response observations across eligible comparisons: 4917
+Distinct respondent-days across eligible comparisons: 165
+Distinct respondents across eligible comparisons: 155
+Ranked signifiers displayed: 20
+Displayed gaps favoring dad Yes: 13
+Displayed gaps favoring dad No: 7
+Displayed intervals excluding zero: 2
+Familywise confidence level (percent): 95
+
+Rates are standardized by date among paired answers with same-date support in both dad groups.
+Gaps, standard errors, and interval limits are in percentage points.
+All estimates are ranked by absolute gap. Intervals are respondent-clustered and Bonferroni-adjusted.
+
+rank	signifier	dad_yes_rate_pct	dad_no_rate_pct	gap_pp	se_pp	lower_pp	upper_pp	dad_yes_pairs	dad_no_pairs	dad_yes_people	dad_no_people	people_total	dates
+1	male	98.2	34.0	+64.2	6.3	+43.4	+85.0	69	96	64	92	155	32
+2	homeowner	75.3	39.8	+35.5	7.8	+9.7	+61.3	62	88	60	85	144	29
+3	beer lover	47.7	27.6	+20.1	8.7	-9.0	+49.2	61	87	57	84	140	29
+4	churchgoer	36.3	20.3	+16.0	7.3	-8.0	+40.1	65	91	60	87	146	30
+5	science nerd	45.3	31.5	+13.8	7.9	-12.4	+40.1	62	88	61	86	146	29
+6	Democrat	56.8	47.0	+9.8	9.1	-20.4	+40.1	64	91	60	88	147	30
+7	investor	59.4	49.6	+9.8	8.0	-16.8	+36.4	62	90	60	87	146	29
+8	trusting	63.3	72.9	-9.6	7.3	-33.8	+14.5	64	90	62	87	148	30
+9	dreamer	66.6	76.1	-9.5	8.7	-38.5	+19.5	64	91	61	88	148	30
+10	friend	86.7	95.7	-9.1	5.1	-25.8	+7.7	67	93	63	90	152	31
+11	American	90.1	99.0	-8.9	4.3	-23.0	+5.2	68	95	63	91	153	32
+12	Cleveland Browns fan	9.2	1.0	+8.2	3.1	-2.0	+18.4	61	88	56	84	139	29
+13	AI creator	18.1	10.1	+8.0	6.2	-12.4	+28.5	60	87	58	84	141	28
+14	MAGA (Make America Great Again)	21.4	14.0	+7.4	7.3	-16.9	+31.7	61	88	57	84	140	29
+15	gamer	45.0	52.3	-7.3	9.5	-38.9	+24.4	60	88	58	85	142	28
+16	anxious	38.5	44.9	-6.4	8.4	-34.2	+21.4	66	92	61	88	148	31
+17	apolitical	19.8	14.0	+5.8	7.3	-18.4	+30.1	56	77	54	75	128	26
+18	artist	30.0	35.6	-5.6	9.1	-35.7	+24.5	60	87	58	84	141	28
+19	restaurant server	4.8	0.0	+4.8	2.8	-4.5	+14.1	66	94	61	90	150	31
+20	Republican	26.3	21.9	+4.4	7.6	-20.8	+29.6	68	95	63	91	153	32
+21	voter	83.7	79.7	+3.9	7.0	-19.5	+27.3	61	89	59	86	144	29
+22	Buffalo Bills fan	7.0	3.3	+3.7	3.7	-8.6	+15.9	65	93	60	89	148	31
+23	calm	86.6	90.1	-3.4	5.6	-22.1	+15.3	65	91	62	89	150	30
+24	sad	20.3	23.7	-3.4	6.9	-26.4	+19.7	58	85	57	83	139	27
+25	healthy	79.1	82.2	-3.1	6.6	-25.1	+18.9	60	86	58	83	140	28
+26	curious	87.4	89.9	-2.5	5.2	-19.7	+14.7	64	91	60	87	146	30
+27	energetic	49.1	50.9	-1.8	8.1	-28.6	+24.9	69	93	64	89	152	32
+28	student	12.9	11.7	+1.2	5.8	-18.0	+20.4	67	94	62	90	151	31
+29	introverted	66.4	65.3	+1.2	7.3	-22.9	+25.3	62	88	60	86	145	29
+30	confident	73.7	72.7	+1.0	7.4	-23.4	+25.4	67	92	63	89	151	31
+31	movie lover	81.0	81.9	-0.9	6.6	-22.6	+20.8	69	95	64	91	154	32
+32	happy	79.4	79.8	-0.5	6.7	-22.7	+21.7	62	89	60	86	145	29

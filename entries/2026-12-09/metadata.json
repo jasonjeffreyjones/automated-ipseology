@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-08",
+  "dataset_manifest": "data/manifests/2026-12-09.json",
+  "dataset_rows": 824019,
+  "dataset_sha256": "50c74755a0af67e70c9697da36cf17187e3e7ce4c2154568631ba77b99008b09",
+  "date": "2026-12-09",
+  "figure_alt": "Horizontal dot-and-interval chart ranking 20 signifiers by the Yes-rate gap between dad Yes and dad No. Male and homeowner have the largest gaps, both higher with dad Yes. All other intervals cross zero.",
+  "generated_at_utc": "2026-12-09T07:22:34.373526+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Report the 20 signifiers that are most diagnostic of a dad Yes versus No. Discuss the potential meaning more than methodology.",
+  "prompt_id": "8b909f64a245dd64",
+  "prompt_line_number": 11,
+  "title": "Which signifiers go with saying Yes to dad?"
+}
