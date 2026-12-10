@@ -1,0 +1,46 @@
+Ipseity Daily | November 2026 election comparison
+Snapshot: 825668 response observations through 2026-12-09
+Election Day excluded: 2026-11-03
+Calendar window length on each side: 35 days (5 weeks)
+Before: 2026-09-29 through 2026-11-02; 35 of 35 survey dates observed; missing dates: none
+After: 2026-11-04 through 2026-12-08; 27 of 35 survey dates observed; missing dates: 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-17, 2026-11-18, 2026-11-19
+
+Republican item alone
+Before: 710 response observations, 710 respondent-days, 534 unique respondents; 179 Yes, 531 No, 35 observed dates
+After: 560 response observations, 560 respondent-days, 474 unique respondents; 123 Yes, 437 No, 27 observed dates
+
+Matched answers across the 4 target signifiers
+Both periods combined: 1196 response observations, 302 respondent-days, 221 unique respondents
+Before: 710 response observations, 179 respondent-days, 138 unique respondents
+After: 486 response observations, 123 respondent-days, 103 unique respondents
+Unique respondents in both periods: 20
+
+Samples by signifier
+happy: 299 response observations, 299 respondent-days, 219 unique respondents
+Before: 178 response observations, 178 respondent-days, 137 unique respondents; 147 Yes, 31 No, 35 observed dates
+After: 121 response observations, 121 respondent-days, 102 unique respondents; 109 Yes, 12 No, 27 observed dates
+Unique respondents in both periods: 20
+sad: 300 response observations, 300 respondent-days, 220 unique respondents
+Before: 178 response observations, 178 respondent-days, 137 unique respondents; 26 Yes, 152 No, 35 observed dates
+After: 122 response observations, 122 respondent-days, 103 unique respondents; 14 Yes, 108 No, 27 observed dates
+Unique respondents in both periods: 20
+trusting: 298 response observations, 298 respondent-days, 220 unique respondents
+Before: 177 response observations, 177 respondent-days, 137 unique respondents; 141 Yes, 36 No, 35 observed dates
+After: 121 response observations, 121 respondent-days, 103 unique respondents; 102 Yes, 19 No, 27 observed dates
+Unique respondents in both periods: 20
+anxious: 299 response observations, 299 respondent-days, 219 unique respondents
+Before: 177 response observations, 177 respondent-days, 136 unique respondents; 63 Yes, 114 No, 35 observed dates
+After: 122 response observations, 122 respondent-days, 103 unique respondents; 40 Yes, 82 No, 27 observed dates
+Unique respondents in both periods: 20
+
+Primary comparison | each completed answer gets equal weight
+happy: before 82.6%; after 90.1%; change +7.5 percentage points (simultaneous 95% CI [-4.2, +19.2]); SE 4.342 points; df 26; Bonferroni-adjusted p 0.3842; variance: respondent + date - respondent-day
+sad: before 14.6%; after 11.5%; change -3.1 percentage points (simultaneous 95% CI [-16.3, +10.1]); SE 4.914 points; df 26; Bonferroni-adjusted p 1.0000; variance: respondent + date - respondent-day
+trusting: before 79.7%; after 84.3%; change +4.6 percentage points (simultaneous 95% CI [-5.2, +14.5]); SE 3.680 points; df 26; Bonferroni-adjusted p 0.8753; variance: respondent + date - respondent-day
+anxious: before 35.6%; after 32.8%; change -2.8 percentage points (simultaneous 95% CI [-18.8, +13.2]); SE 5.957 points; df 26; Bonferroni-adjusted p 1.0000; variance: respondent + date - respondent-day
+
+Sensitivity comparison | each weekday gets equal weight within its period
+happy: before 82.8%; after 90.4%; change +7.6 percentage points (simultaneous 95% CI [-2.9, +18.1]); SE 3.900 points; df 26; Bonferroni-adjusted p 0.2497; variance: respondent + date - respondent-day
+sad: before 14.3%; after 11.0%; change -3.4 percentage points (simultaneous 95% CI [-14.6, +7.9]); SE 4.191 points; df 26; Bonferroni-adjusted p 1.0000; variance: respondent + date - respondent-day
+trusting: before 79.3%; after 83.8%; change +4.5 percentage points (simultaneous 95% CI [-4.3, +13.2]); SE 3.250 points; df 26; Bonferroni-adjusted p 0.7276; variance: respondent + date - respondent-day
+anxious: before 35.0%; after 35.7%; change +0.7 percentage points (simultaneous 95% CI [-13.9, +15.3]); SE 5.446 points; df 26; Bonferroni-adjusted p 1.0000; variance: respondent + date - respondent-day

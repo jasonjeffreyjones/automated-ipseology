@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-09",
+  "dataset_manifest": "data/manifests/2026-12-10.json",
+  "dataset_rows": 825668,
+  "dataset_sha256": "9435ae6afff7fb00be18dec6defbfeef1f7ce326588dc4140217147e0ab9994b",
+  "date": "2026-12-10",
+  "figure_alt": "Horizontal dot-and-whisker chart of changes in Yes rates from before to after the November election among same-day Republican endorsers. Happy and trusting are above zero, and sad and anxious are below zero. All four adjusted 95% confidence intervals cross zero.",
+  "generated_at_utc": "2026-12-10T07:22:55.815804+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "As best as possible, answer the research question: Did endorsement rate for happy, sad, trusting, or anxious change among Republican endorsers after the November 2026 election?",
+  "prompt_id": "d7d89e975f8da6ca",
+  "prompt_line_number": 28,
+  "title": "Did Republican endorsers describe themselves differently after the November 2026 election?"
+}
