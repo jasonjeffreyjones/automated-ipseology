@@ -1,0 +1,35 @@
+Churchgoer Yes versus No: same-day co-endorsement
+Snapshot coverage: 2025-07-08 through 2026-12-10 (503 dates)
+Snapshot: 827301 response observations; 10597 respondent-days; 5656 unique respondents; 707 signifiers
+Churchgoer: 10404 response observations and respondent-days; 5558 unique respondents; 503 dates
+Churchgoer Yes: 2384 respondent-days; 1356 unique respondents
+Churchgoer No: 8020 respondent-days; 4331 unique respondents
+Minimum support per churchgoer group per signifier: 50 response observations and 20 unique respondents
+Eligible signifiers compared: 610 of 706 other signifiers
+Eligible comparisons: 510113 other-signifier response observations; 10404 respondent-days; 5558 unique respondents
+Top 20: 17 positive gaps; 3 negative gaps
+Bonferroni simultaneous 95% intervals exclude zero: 16 of 20 displayed; 66 of 610 eligible
+Rates use the same date weights for both groups. Gap = Yes-group rate minus No-group rate.
+Answers in each group are also that signifier's respondent-day count in the group.
+
+rank	signifier	yes_rate_pct	no_rate_pct	gap_pp	simultaneous_lower_pp	simultaneous_upper_pp	yes_group_answers	no_group_answers	yes_group_people	no_group_people	people_total	dates
+1	Christian	97.5	32.4	+65.1	+54.4	+75.7	308	564	255	501	747	233
+2	🙏	86.2	35.8	+50.4	+18.0	+82.9	54	69	51	69	120	49
+3	spiritual	87.3	42.5	+44.8	+31.7	+57.8	298	516	259	461	716	219
+4	patriotic	79.9	36.0	+43.9	+6.9	+80.9	50	58	49	57	106	44
+5	social conservative	50.5	8.3	+42.2	+11.8	+72.6	64	74	62	74	136	55
+6	agnostic	0.0	41.2	-41.2	-69.8	-12.5	52	56	51	52	103	47
+7	volunteer	63.6	23.2	+40.4	+6.8	+74.0	52	60	52	59	111	46
+8	pro-choice	43.2	83.3	-40.1	-69.3	-10.8	68	78	65	74	139	60
+9	Protestant	51.1	12.4	+38.7	+24.2	+53.2	300	527	254	468	718	224
+10	patriot	70.9	32.6	+38.3	+22.6	+53.9	278	490	238	439	673	213
+11	neighborly	90.9	55.2	+35.8	+6.9	+64.6	53	60	51	60	111	51
+12	blessed	96.2	60.9	+35.3	+23.5	+47.1	277	504	227	443	663	215
+13	conservative	56.0	22.0	+34.0	+18.4	+49.5	285	457	243	404	644	205
+14	right-wing	50.3	17.1	+33.2	-4.4	+70.8	52	75	48	71	119	50
+15	Evangelical	36.2	4.0	+32.3	+18.8	+45.8	291	534	244	474	716	214
+16	Trump supporter	49.9	17.8	+32.0	-4.2	+68.2	55	69	52	68	120	53
+17	leader	61.5	31.0	+30.5	-2.7	+63.8	64	79	61	76	136	60
+18	pretty	66.2	36.1	+30.1	-2.9	+63.1	64	78	62	76	138	52
+19	Republican	47.9	18.1	+29.9	+20.6	+39.1	2314	7896	1320	4258	5452	503
+20	atheist	0.6	30.5	-29.8	-39.5	-20.2	316	558	263	498	757	233

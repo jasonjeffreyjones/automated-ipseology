@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-10",
+  "dataset_manifest": "data/manifests/2026-12-11.json",
+  "dataset_rows": 827301,
+  "dataset_sha256": "f1ceebefc8f75640b3f83dc35c12311a6bbac661109feecb6f595dd4a65f7a9d",
+  "date": "2026-12-11",
+  "figure_alt": "Horizontal dot-and-interval chart of Yes-rate gaps for the 20 signifiers. Christian has the largest gap toward the churchgoer Yes group. The folded hands emoji and spiritual are next. Agnostic, pro-choice, and atheist have higher rates in the churchgoer No group and appear left of zero. Lines show simultaneous 95% confidence intervals.",
+  "generated_at_utc": "2026-12-11T07:22:46.645918+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Report the 20 signifiers that are most diagnostic of a churchgoer Yes versus No endorsement. Discuss the potential meaning more than methodology.",
+  "prompt_id": "d13b31b64780eccb",
+  "prompt_line_number": 31,
+  "title": "Which self-descriptions go with ‘churchgoer’?"
+}
