@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-11",
+  "dataset_manifest": "data/manifests/2026-12-12.json",
+  "dataset_rows": 828922,
+  "dataset_sha256": "f35338936dfd4fa887132bb14517a03982566106fb4fe1848dcdb3becda8e9a7",
+  "date": "2026-12-12",
+  "figure_alt": "Line chart of the estimated share answering Yes to “storyteller,” plotted by the center date of each 121-day window. The curve dips in late 2025, rebounds, rises again in mid-2026, and finishes below the dashed overall share of 36.1%. The first estimate is 35.6% and the last is 30.6%. A broad shaded band shows pointwise 95% intervals.",
+  "generated_at_utc": "2026-12-12T07:23:39.001225+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Choose one signifier at random. Plot a daily prevalence series as best as can be estimated. Discuss.",
+  "prompt_id": "942b53d56fbbc442",
+  "prompt_line_number": 7,
+  "title": "How often did “storyteller” describe survey respondents?"
+}
