@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-12",
+  "dataset_manifest": "data/manifests/2026-12-13.json",
+  "dataset_rows": 830588,
+  "dataset_sha256": "7492a1522f5cd7c15fafeb4a6b452626cf19343b533f66184bc0cb8bad40e486",
+  "date": "2026-12-13",
+  "figure_alt": "Two stacked dot-and-interval plots compare approval-count bands with the lowest band. In the top plot, higher bands give fewer Yes answers to the same signifier on the same date, with the largest gap in the highest band. In the bottom plot, survey duration differences stay near zero and every interval crosses the zero line.",
+  "generated_at_utc": "2026-12-13T07:21:50.702834+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Is prior survey-taking experience, as approximated by approval count, associated with endorsement behavior or response time?",
+  "prompt_id": "3584a9b091870e24",
+  "prompt_line_number": 22,
+  "title": "Do people with more survey approvals answer differently?"
+}

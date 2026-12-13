@@ -1,0 +1,58 @@
+Ipseity Daily: Approval count, endorsement and survey duration
+Observation dates: 2025-07-08 through 2026-12-12
+Signifiers in snapshot: 707
+Respondents observed on multiple dates: 1765
+Respondent-days with missing approval count: 0
+Respondent-days with missing survey time: 5
+Respondent-days with nonmissing but unusable survey time: 0
+
+Analysis samples (only strata with multiple bands contribute to fitted models)
+Sample	Response observations	Respondent-days	Unique respondents	Dates
+Full snapshot	830588	10639	5677	505
+Endorsement model	674220	10639	5677	505
+Timing model	830197	10634	5675	505
+Timing check with the modal answer count	551200	6890	3949	483
+
+Approval bands (quartile boundaries from respondent-days with approval counts)
+Lowest	0–967
+Lower-middle	968–3,089
+Upper-middle	3,090–7,333
+Highest	7,334+
+
+Endorsement model counts by band
+Sample	Response observations	Respondent-days	Unique respondents	Dates
+Lowest	165619	2664	2342	481
+Lower-middle	169336	2656	1882	502
+Upper-middle	169716	2660	1458	504
+Highest	169549	2659	762	499
+
+Timing model counts by band
+Sample	Response observations	Respondent-days	Unique respondents	Dates
+Lowest	208192	2664	2342	481
+Lower-middle	207085	2653	1881	502
+Upper-middle	207688	2659	1457	504
+Highest	207232	2658	762	499
+
+Modal-answer-count timing check counts by band
+Sample	Response observations	Respondent-days	Unique respondents	Dates
+Lowest	131680	1646	1484	428
+Lower-middle	131280	1641	1237	469
+Upper-middle	137840	1723	1057	473
+Highest	150400	1880	604	467
+
+Respondent-clustered intervals: 95% simultaneous confidence across 7 comparisons (Bonferroni)
+Endorsement differences for the same signifier and date (percentage points)
+Approval band vs. Lowest	Estimate	Lower limit	Upper limit
+Lower-middle	-1.5	-2.3	-0.7
+Upper-middle	-1.9	-2.8	-0.9
+Highest	-2.9	-4.3	-1.4
+
+Geometric mean survey duration differences for the same date (percent)
+Approval band vs. Lowest	Estimate	Lower limit	Upper limit
+Lower-middle	0.9	-2.9	4.8
+Upper-middle	-0.6	-5.0	4.1
+Highest	0.8	-5.8	7.8
+
+Geometric mean duration difference at 80 completed answers (percent)
+Approval band vs. Lowest	Estimate	Lower limit	Upper limit
+Highest	2.6	-3.9	9.6
