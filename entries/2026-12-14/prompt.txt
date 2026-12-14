@@ -1,0 +1,1 @@
+Choose any 5 signifiers. Visualize the estimated conditional-probability matrix: given endorsement of a row signifier, what is the estimated probability of each column signifier? Sort the signifiers so that blocks (such as they exist) are salient. Discuss the findings.

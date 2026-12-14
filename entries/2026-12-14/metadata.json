@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-13",
+  "dataset_manifest": "data/manifests/2026-12-14.json",
+  "dataset_rows": 832238,
+  "dataset_sha256": "5992fd7a88ca33e74f9805b3b1559b5069f9f7551acadb64c0a8b27a49b5cf3e",
+  "date": "2026-12-14",
+  "figure_alt": "Five-by-five heatmap of the chance of a Yes to each column word given a Yes to the row word on the same day. Sad and anxious group together, as do calm, happy, and energetic. Anxious is endorsed on 86.6% of sad days, while sad is endorsed on 42.9% of anxious days. Calm is endorsed on 72.7% of anxious days.",
+  "generated_at_utc": "2026-12-14T07:24:07.735367+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Choose any 5 signifiers. Visualize the estimated conditional-probability matrix: given endorsement of a row signifier, what is the estimated probability of each column signifier? Sort the signifiers so that blocks (such as they exist) are salient. Discuss the findings.",
+  "prompt_id": "cfbbd5d313233a76",
+  "prompt_line_number": 26,
+  "title": "How five everyday feelings overlap"
+}
