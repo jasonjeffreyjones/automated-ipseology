@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-14",
+  "dataset_manifest": "data/manifests/2026-12-15.json",
+  "dataset_rows": 833874,
+  "dataset_sha256": "3ca6a05f736b0318997e924270645034b00ee093e9b9f39651694747828c6bf4",
+  "date": "2026-12-15",
+  "figure_alt": "Horizontal dot-and-interval plot of the weekend minus weekday difference in Yes rates for “happy,” in percentage points. The estimate for all answers is slightly below zero and the estimate for the same respondents is slightly above zero. Both 95% confidence intervals cross zero.",
+  "generated_at_utc": "2026-12-15T07:20:39.199815+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Examine weekday versus weekend effects for happy.",
+  "prompt_id": "0e1cb523dc906109",
+  "prompt_line_number": 3,
+  "title": "Does “happy” describe people more often on weekends?"
+}

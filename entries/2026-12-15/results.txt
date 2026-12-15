@@ -1,0 +1,17 @@
+Study: weekday versus weekend answers to happy.
+Source: Ipseity Daily (CC BY 4.0).
+Snapshot: 833874 response observations; 2025-07-08 through 2026-12-14.
+Happy: 10275 answers; 10275 respondent-days; 5585 unique respondents; 507 dates; 76 calendar weeks.
+Day type: weekday is Monday through Friday; weekend is Saturday and Sunday.
+Intervals use 95% confidence and two-way clustering by respondent and Monday-start calendar week.
+
+Overall comparison, weighted equally by answer
+Weekday: 5667 Yes / 7378 answers (76.8%); 7378 respondent-days; 4313 unique respondents; 364 dates.
+Weekend: 2217 Yes / 2897 answers (76.5%); 2897 respondent-days; 2102 unique respondents; 143 dates.
+Weekend minus weekday: -0.3 percentage points (95% CI -2.3 to +1.7).
+
+Paired comparison, weighted equally by respondent
+Paired sample: 3983 answers; 3983 respondent-days; 830 unique respondents.
+Weekday: 2526 answers. Weekend: 1457 answers.
+Person-weighted Yes rates: 76.4% on weekdays and 76.8% on weekends.
+Weekend minus weekday: +0.4 percentage points (95% CI -1.6 to +2.3).
