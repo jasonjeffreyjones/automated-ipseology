@@ -1,0 +1,36 @@
+Snapshot: 835544 answers through 2026-12-15
+Zodiac items: 12 signs, 2025-07-08 through 2026-12-15, 508 distinct observation dates
+All zodiac answers: 6021 answers; 4713 respondent-days; 3113 unique respondents
+Zodiac answers with recorded age and Female or Male sex: 5961 answers; 4670 respondent-days; 3079 unique respondents
+Zodiac answers outside the age-by-sex analysis: 60
+Zodiac answers missing age: 5
+Zodiac answers missing sex: 31
+Zodiac answers with sex recorded as Prefer not to say: 28
+Youngest and oldest included ages: 18 and 84
+Included respondents with answers on multiple dates: 696
+Included respondents with multiple zodiac answers: 1233
+Largest absolute gap between adjusted and raw group rates: 0.4 percentage points
+
+Group rates in percent with respondent-clustered, pointwise 95% confidence intervals
+Age | Sex | Answers | Respondent-days | Unique respondents | Equal-sign rate | Lower | Upper | Raw rate
+18–29 | Female | 489 | 385 | 308 | 10.2 | 7.1 | 13.2 | 9.8
+18–29 | Male | 392 | 315 | 243 | 5.3 | 3.2 | 7.3 | 5.4
+30–44 | Female | 1204 | 940 | 663 | 8.6 | 7.0 | 10.2 | 8.5
+30–44 | Male | 1286 | 1001 | 651 | 6.8 | 5.5 | 8.2 | 7.0
+45–59 | Female | 866 | 673 | 478 | 7.2 | 5.4 | 9.0 | 7.3
+45–59 | Male | 776 | 606 | 340 | 7.4 | 5.5 | 9.3 | 7.6
+60+ | Female | 609 | 476 | 254 | 7.0 | 5.1 | 9.0 | 7.1
+60+ | Male | 339 | 274 | 162 | 6.3 | 3.9 | 8.7 | 6.2
+
+Differences in percentage points with simultaneous 95% confidence intervals (Bonferroni, 10 comparisons)
+Comparison | Difference | Lower | Upper
+18–29 Female minus Male | +4.9 | -0.4 | +10.2
+30–44 Female minus Male | +1.8 | -1.2 | +4.7
+45–59 Female minus Male | -0.2 | -3.9 | +3.6
+60+ Female minus Male | +0.8 | -3.6 | +5.1
+Female 30–44 minus 18–29 | -1.6 | -6.5 | +3.4
+Female 45–59 minus 18–29 | -2.9 | -8.0 | +2.2
+Female 60+ minus 18–29 | -3.1 | -8.3 | +2.0
+Male 30–44 minus 18–29 | +1.6 | -1.9 | +5.0
+Male 45–59 minus 18–29 | +2.1 | -1.9 | +6.2
+Male 60+ minus 18–29 | +1.0 | -3.5 | +5.5

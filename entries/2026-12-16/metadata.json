@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-15",
+  "dataset_manifest": "data/manifests/2026-12-16.json",
+  "dataset_rows": 835544,
+  "dataset_sha256": "39fbd1ce5f05e900fa416f24761bb4da5c332c1029ea52a619325c978ee881e4",
+  "date": "2026-12-16",
+  "figure_alt": "Dot-and-whisker chart of the estimated share of Yes answers to zodiac sign items by age band and reported sex, with each sign weighted equally. Female circles and Male triangles are farthest apart at ages 18–29, where the Female estimate is higher. The estimates are closer in the older bands. Horizontal bars show 95% confidence intervals for each estimate.",
+  "generated_at_utc": "2026-12-16T07:20:39.704674+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Compare the rate of astrological sign signifier endorsement across age and sex.",
+  "prompt_id": "fc644043c70e482e",
+  "prompt_line_number": 36,
+  "title": "Zodiac sign endorsement across age and sex"
+}
