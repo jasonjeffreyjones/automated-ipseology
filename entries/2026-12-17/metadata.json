@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-16",
+  "dataset_manifest": "data/manifests/2026-12-17.json",
+  "dataset_rows": 837191,
+  "dataset_sha256": "3f6bdeaab9f62982ed75e23c7e0b531717715fe9b5c3431985aa596b84870b53",
+  "date": "2026-12-17",
+  "figure_alt": "Horizontal dot-and-interval chart of Male minus Female endorsement rates for the 15 largest gaps. Brother is farthest right, with a higher Male rate, and niece farthest left, with a higher Female rate. Family roles dominate the list. Pretty, homemaker, and Pinterest user also have higher Female rates.",
+  "generated_at_utc": "2026-12-17T07:22:30.144105+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Report the 15 signifiers with the largest Male-Female endorsement rate difference after excluding these: male, female, woman, man, guy, she/her, he/him, daughter, son, girl, boy, sister. Discuss the potential meaning more than methodology.",
+  "prompt_id": "aab2c8eb216478df",
+  "prompt_line_number": 8,
+  "title": "Family roles dominate the largest gaps in self-description"
+}

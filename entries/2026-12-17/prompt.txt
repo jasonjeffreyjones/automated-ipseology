@@ -1,0 +1,1 @@
+Report the 15 signifiers with the largest Male-Female endorsement rate difference after excluding these: male, female, woman, man, guy, she/her, he/him, daughter, son, girl, boy, sister. Discuss the potential meaning more than methodology.
