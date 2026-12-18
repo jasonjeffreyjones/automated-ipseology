@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-17",
+  "dataset_manifest": "data/manifests/2026-12-18.json",
+  "dataset_rows": 838814,
+  "dataset_sha256": "5faa398f13594f0aa2411b943a234683480f5080361180645d1e0c469f5b8906",
+  "date": "2026-12-18",
+  "figure_alt": "Six small line charts show fitted Yes rates by age from 20 to 70, with uncertainty bands and dashed straight-line references. Homeowner rises fastest before 40, student falls sharply from 20 to 30, and gamer falls most from 40 to 60. Anxious declines more gradually, voter rises, and confident dips modestly before rising.",
+  "generated_at_utc": "2026-12-18T07:23:19.232094+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Which common signifiers have the strongest age gradients, and are those relationships approximately linear or concentrated in particular age ranges?",
+  "prompt_id": "2f086a251ae7f217",
+  "prompt_line_number": 17,
+  "title": "Which self-descriptions change most with age?"
+}

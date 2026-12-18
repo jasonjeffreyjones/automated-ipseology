@@ -1,0 +1,16 @@
+{
+  "acquired_at_utc": "2026-12-18T07:15:09.613429+00:00",
+  "columns": 16,
+  "earliest_observation_date": "2025-07-08",
+  "latest_observation_date": "2026-12-17",
+  "local_snapshot_at_acquisition": "data/snapshots/2026-12-18-5faa398f13594f0aa2411b943a234683480f5080361180645d1e0c469f5b8906.csv.gz",
+  "local_snapshot_retention": "latest-only",
+  "publication_date": "2026-12-18",
+  "respondent_days": 10744,
+  "respondents": 5729,
+  "rows": 838814,
+  "sha256": "5faa398f13594f0aa2411b943a234683480f5080361180645d1e0c469f5b8906",
+  "signifiers": 707,
+  "source": "/home/ubuntu/ipseity-daily/data/ipseity.csv.gz",
+  "source_type": "local"
+}
