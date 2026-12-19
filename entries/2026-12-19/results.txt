@@ -1,0 +1,63 @@
+Ipseity Daily | Identity and employment status
+Snapshot first observation: 2025-07-08
+Snapshot last observation: 2026-12-18
+Observation dates in the snapshot: 511
+Identity labels selected: 8
+Employment groups compared: 4
+Included respondents observed on multiple days: 1336
+Selected answers missing employment (%): 22.1
+
+Sample sizes. An individual may appear in more than one scope, group or label.
+scope	responses	respondent_days	unique_respondents
+Full snapshot	840462	10765	5742
+Selected items	48510	10759	5742
+Included	35612	7888	4522
+Missing employment	10743	2389	1272
+Outside comparison groups or missing age	2155	482	299
+
+Included samples by employment group
+employment_group	responses	respondent_days	unique_respondents	median_respondent_day_age
+Full-time	19223	4238	2395	41.0
+Part-time	6064	1338	826	42.0
+Unemployed and seeking work	4661	1052	649	37.0
+Not in paid work	5664	1260	694	58.0
+
+Estimates by identity label and employment group
+Yes rates are percentages. Gaps are percentage points relative to full-time respondents.
+Adjusted rates use each label's pooled age and survey-quarter distribution.
+Adjusted rate intervals are pointwise 95% confidence intervals.
+Adjusted gap intervals have 95% simultaneous coverage by Bonferroni adjustment across 24 contrasts.
+Uncertainty is clustered by respondent.
+signifier	employment_group	responses	respondent_days	unique_respondents	observed_yes_pct	adjusted_yes_pct	adjusted_yes_lower_pct	adjusted_yes_upper_pct	observed_gap_pp	adjusted_gap_pp	adjusted_gap_lower_pp	adjusted_gap_upper_pp
+employed	Full-time	592	592	506	98.5	98.3	97.1	99.4	0.0	0.0	-	-
+employed	Part-time	201	201	172	90.5	90.9	86.7	95.1	-7.9	-7.4	-14.3	-0.5
+employed	Unemployed and seeking work	143	143	126	23.1	21.4	14.5	28.3	-75.4	-76.9	-87.9	-65.9
+employed	Not in paid work	177	177	143	7.3	8.7	3.6	13.8	-91.1	-89.6	-97.9	-81.3
+unemployed	Full-time	632	632	534	1.1	1.0	0.2	1.9	0.0	0.0	-	-
+unemployed	Part-time	165	165	143	2.4	2.8	0.1	5.4	1.3	1.7	-2.6	6.1
+unemployed	Unemployed and seeking work	133	133	113	82.0	82.4	76.0	88.9	80.8	81.4	71.2	91.6
+unemployed	Not in paid work	150	150	128	78.7	81.6	74.6	88.7	77.6	80.6	69.4	91.8
+retired	Full-time	581	581	485	1.2	4.3	1.1	7.4	0.0	0.0	-	-
+retired	Part-time	214	214	184	5.6	5.2	1.8	8.6	4.4	0.9	-7.1	8.9
+retired	Unemployed and seeking work	160	160	139	1.9	6.8	2.3	11.3	0.7	2.5	-5.7	10.8
+retired	Not in paid work	177	177	148	58.8	29.1	23.8	34.4	57.6	24.9	15.8	33.9
+professional	Full-time	568	568	480	81.2	81.4	77.7	85.1	0.0	0.0	-	-
+professional	Part-time	192	192	168	68.8	68.9	61.7	76.1	-12.4	-12.5	-25.3	0.2
+professional	Unemployed and seeking work	159	159	140	44.0	44.5	35.6	53.5	-37.1	-36.9	-52.2	-21.6
+professional	Not in paid work	152	152	132	29.6	27.6	19.3	35.8	-51.6	-53.9	-68.3	-39.4
+student	Full-time	4223	4223	2384	9.4	10.1	8.9	11.2	0.0	0.0	-	-
+student	Part-time	1328	1328	819	15.7	14.0	11.5	16.5	6.2	4.0	-0.4	8.3
+student	Unemployed and seeking work	1040	1040	643	18.5	12.5	9.8	15.2	9.0	2.4	-2.2	7.1
+student	Not in paid work	1257	1257	694	6.4	10.0	7.3	12.7	-3.1	-0.1	-4.8	4.6
+confident	Full-time	4200	4200	2381	72.1	73.9	71.8	76.0	0.0	0.0	-	-
+confident	Part-time	1313	1313	818	69.2	68.7	65.3	72.0	-3.0	-5.2	-11.4	1.0
+confident	Unemployed and seeking work	992	992	638	54.1	57.4	51.8	63.0	-18.0	-16.5	-26.0	-7.0
+confident	Not in paid work	1242	1242	686	71.5	61.5	57.1	65.8	-0.6	-12.4	-20.1	-4.8
+anxious	Full-time	4212	4212	2382	47.0	44.8	42.2	47.4	0.0	0.0	-	-
+anxious	Part-time	1324	1324	820	49.5	49.6	44.2	55.0	2.5	4.8	-4.6	14.2
+anxious	Unemployed and seeking work	1020	1020	643	59.6	54.7	49.7	59.8	12.6	9.9	1.0	18.8
+anxious	Not in paid work	1253	1253	689	42.7	54.7	50.3	59.1	-4.3	9.9	1.6	18.2
+friend	Full-time	4215	4215	2379	93.1	93.5	92.1	94.9	0.0	0.0	-	-
+friend	Part-time	1327	1327	821	90.1	89.9	84.0	95.8	-3.0	-3.6	-13.3	6.1
+friend	Unemployed and seeking work	1014	1014	639	87.1	87.4	84.3	90.5	-6.0	-6.1	-11.5	-0.7
+friend	Not in paid work	1256	1256	690	91.6	89.4	86.0	92.9	-1.5	-4.1	-10.0	1.8

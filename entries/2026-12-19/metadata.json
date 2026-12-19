@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-18",
+  "dataset_manifest": "data/manifests/2026-12-19.json",
+  "dataset_rows": 840462,
+  "dataset_sha256": "9bd19468ea05528e1576c6c901197462e39e5adf160dedf1aa2c0bb5553824a4",
+  "date": "2026-12-19",
+  "figure_alt": "Horizontal dot-and-whisker chart of age- and quarter-adjusted differences from full-time workers for eight identity labels. Part-time workers, unemployed job seekers, and people outside paid work are shown with distinct shapes. The largest gaps are for employed and unemployed. Job seekers and people outside paid work were also less likely to say confident and more likely to say anxious.",
+  "generated_at_utc": "2026-12-19T07:21:22.784527+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Address the question: How does identity vary by employment status?",
+  "prompt_id": "542b316ffff9b961",
+  "prompt_line_number": 40,
+  "title": "How identity varies by employment status"
+}
