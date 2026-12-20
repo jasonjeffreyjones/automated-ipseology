@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-19",
+  "dataset_manifest": "data/manifests/2026-12-20.json",
+  "dataset_rows": 842129,
+  "dataset_sha256": "9638b03525d6d8d0dfded5663b237a490d122fbc4597571622e820309f623a54",
+  "date": "2026-12-20",
+  "figure_alt": "Dot-and-whisker chart of the strongest positive and negative correlations between same-day Yes or No answers. Dad and father match perfectly, male and man are nearly as positive, and male and woman are the most negative. Open diamonds for date-centered estimates lie close to the filled circles for pooled estimates. The perfect match has an undefined interval.",
+  "generated_at_utc": "2026-12-20T07:23:11.408205+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Which pairs of signifiers are most strongly associated when they are presented to the same respondent on the same date, and which associations remain reliable after excluding sparse pairs?",
+  "prompt_id": "4b5e0855a5c8f4ca",
+  "prompt_line_number": 23,
+  "title": "Which signifiers are most strongly associated on the same day?"
+}
