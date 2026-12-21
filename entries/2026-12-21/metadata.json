@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-20",
+  "dataset_manifest": "data/manifests/2026-12-21.json",
+  "dataset_rows": 843858,
+  "dataset_sha256": "379dc795132ab2713a12bae65fa4248791bd5770fa58e9273ca8137923f67c85",
+  "date": "2026-12-21",
+  "figure_alt": "Dot-and-interval chart of month-standardized Yes percentages for students, employed non-students, and other non-students. Students have the highest overall rates and are the most likely group to endorse gamer. Both non-student groups endorse homeowner more often than students. Calm rates are close across groups.",
+  "generated_at_utc": "2026-12-21T07:24:24.344027+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "How do students, employed non-students, and participants in other employment situations differ in the proportion and types of signifiers they endorse?",
+  "prompt_id": "016bb054884bcc92",
+  "prompt_line_number": 20,
+  "title": "How students and non-students describe themselves"
+}

@@ -1,0 +1,357 @@
+Ipseity Daily endorsement by student and employment status
+Observation dates: 2025-07-08 to 2026-12-20
+Observed dates: 513
+Survey months used for standardization: 18
+Distinct signifiers in snapshot: 707
+Unclassified respondent-days (percent): 24.7
+Respondent-days with missing student status: 2268
+Non-student respondent-days with missing employment: 402
+Student respondent-days also reporting full- or part-time work: 518
+Unique respondents observed in more than one group: 41
+Common item coverage threshold in every group (percent): 90.0
+Common signifiers: 32
+Common signifiers except student: 31
+Confidence level (percent): 95.0
+Primary composite pairwise comparisons: 3
+Item-level pairwise comparisons: 96
+Group rates and secondary contrasts have pointwise intervals.
+Primary composite and item-level contrast intervals are Bonferroni-adjusted within their respective families.
+All standard errors use respondent-clustered contributions and fixed pooled month weights.
+Numeric values are rounded for display. Whether intervals exclude zero is based on unrounded limits.
+
+Sample sizes (unique respondents may occur in multiple groups)
+sample	response_observations	respondent_days	unique_respondents
+Canonical snapshot	843858	10808	5763
+Classified	638186	8138	4689
+Unclassified	205672	2670	1412
+Students	60548	779	564
+Employed non-students	380524	4833	2749
+Other non-students	197114	2526	1417
+
+Completed answers on the common items
+group	response_observations	respondent_days	unique_respondents
+All classified groups	254180	8138	4689
+Students	24105	779	564
+Employed non-students	151548	4833	2749
+Other non-students	78527	2526	1417
+
+Standardized endorsement rates and pointwise intervals (percent)
+measure	group	yes_pct	ci_low_pct	ci_high_pct
+All answered items	Students	38.2	37.0	39.3
+All answered items	Employed non-students	35.3	34.8	35.8
+All answered items	Other non-students	33.6	32.7	34.4
+Common items	Students	51.7	50.6	52.8
+Common items	Employed non-students	47.8	47.1	48.5
+Common items	Other non-students	45.6	44.8	46.4
+Common items except student	Students	50.7	49.6	51.9
+Common items except student	Employed non-students	49.2	48.5	49.9
+Common items except student	Other non-students	46.9	46.1	47.8
+AI creator	Students	15.6	12.3	18.9
+AI creator	Employed non-students	12.3	10.8	13.7
+AI creator	Other non-students	9.5	7.6	11.4
+American	Students	97.2	95.9	98.4
+American	Employed non-students	98.1	97.5	98.6
+American	Other non-students	96.0	92.9	99.1
+Buffalo Bills fan	Students	7.7	4.3	11.0
+Buffalo Bills fan	Employed non-students	5.7	4.6	6.9
+Buffalo Bills fan	Other non-students	6.8	3.0	10.6
+Cleveland Browns fan	Students	6.1	4.1	8.1
+Cleveland Browns fan	Employed non-students	4.4	3.1	5.7
+Cleveland Browns fan	Other non-students	3.2	2.3	4.2
+Democrat	Students	49.4	44.6	54.2
+Democrat	Employed non-students	49.8	46.8	52.8
+Democrat	Other non-students	42.3	38.1	46.4
+MAGA (Make America Great Again)	Students	18.7	15.0	22.4
+MAGA (Make America Great Again)	Employed non-students	16.4	14.3	18.5
+MAGA (Make America Great Again)	Other non-students	17.4	13.8	20.9
+Republican	Students	25.1	20.8	29.4
+Republican	Employed non-students	26.0	23.1	29.0
+Republican	Other non-students	24.6	20.5	28.7
+anxious	Students	57.0	52.4	61.6
+anxious	Employed non-students	47.3	44.6	50.0
+anxious	Other non-students	49.6	46.1	53.2
+apolitical	Students	19.9	16.7	23.2
+apolitical	Employed non-students	14.6	12.9	16.3
+apolitical	Other non-students	17.8	14.8	20.8
+artist	Students	41.1	36.5	45.7
+artist	Employed non-students	28.8	26.6	31.1
+artist	Other non-students	31.2	28.2	34.2
+beer lover	Students	30.4	26.1	34.7
+beer lover	Employed non-students	33.6	30.9	36.4
+beer lover	Other non-students	24.8	20.7	29.0
+calm	Students	84.7	81.3	88.1
+calm	Employed non-students	85.4	84.0	86.9
+calm	Other non-students	84.9	82.9	86.9
+churchgoer	Students	25.2	21.1	29.3
+churchgoer	Employed non-students	22.8	20.4	25.3
+churchgoer	Other non-students	21.8	18.4	25.2
+confident	Students	67.6	63.0	72.2
+confident	Employed non-students	71.3	69.2	73.5
+confident	Other non-students	65.8	61.8	69.8
+curious	Students	92.3	90.4	94.2
+curious	Employed non-students	86.4	84.2	88.6
+curious	Other non-students	88.0	84.6	91.3
+dreamer	Students	81.0	77.2	84.7
+dreamer	Employed non-students	66.8	64.1	69.5
+dreamer	Other non-students	69.8	66.0	73.6
+energetic	Students	57.1	52.5	61.6
+energetic	Employed non-students	55.4	52.7	58.1
+energetic	Other non-students	46.5	42.6	50.4
+friend	Students	93.2	91.0	95.4
+friend	Employed non-students	92.0	89.9	94.0
+friend	Other non-students	89.9	87.9	91.9
+gamer	Students	62.4	57.4	67.4
+gamer	Employed non-students	47.8	44.9	50.7
+gamer	Other non-students	43.6	39.6	47.6
+happy	Students	76.4	72.2	80.7
+happy	Employed non-students	77.9	75.3	80.6
+happy	Other non-students	76.9	74.2	79.5
+healthy	Students	80.4	76.9	83.8
+healthy	Employed non-students	79.3	77.0	81.7
+healthy	Other non-students	73.0	70.1	75.8
+homeowner	Students	26.4	22.2	30.7
+homeowner	Employed non-students	54.8	51.9	57.7
+homeowner	Other non-students	46.4	41.9	50.9
+introverted	Students	64.7	60.2	69.3
+introverted	Employed non-students	65.3	62.7	68.0
+introverted	Other non-students	70.9	67.1	74.6
+investor	Students	42.1	37.0	47.2
+investor	Employed non-students	49.7	46.9	52.5
+investor	Other non-students	33.7	29.8	37.7
+male	Students	45.4	40.3	50.5
+male	Employed non-students	47.9	44.8	50.9
+male	Other non-students	37.0	32.7	41.2
+movie lover	Students	81.6	78.2	85.1
+movie lover	Employed non-students	76.0	73.5	78.5
+movie lover	Other non-students	78.7	75.7	81.6
+restaurant server	Students	5.3	3.4	7.2
+restaurant server	Employed non-students	2.9	2.2	3.6
+restaurant server	Other non-students	1.7	0.8	2.6
+sad	Students	25.1	21.3	28.8
+sad	Employed non-students	21.4	19.3	23.5
+sad	Other non-students	25.4	22.7	28.0
+science nerd	Students	45.7	41.2	50.2
+science nerd	Employed non-students	33.8	31.5	36.1
+science nerd	Other non-students	32.2	28.6	35.8
+student	Students	82.0	78.6	85.4
+student	Employed non-students	3.8	3.2	4.4
+student	Other non-students	5.1	4.0	6.2
+trusting	Students	71.4	67.2	75.7
+trusting	Employed non-students	68.5	65.7	71.3
+trusting	Other non-students	70.6	67.5	73.7
+voter	Students	76.8	72.5	81.2
+voter	Employed non-students	83.4	81.1	85.6
+voter	Other non-students	75.3	70.7	80.0
+
+Standardized pairwise contrasts and intervals (percentage points)
+measure	comparison	difference_pp	ci_low_pp	ci_high_pp	comparisons	excludes_zero
+All answered items	Students minus employed non-students	2.9	1.6	4.1	1	TRUE
+All answered items	Students minus other non-students	4.6	3.2	6.0	1	TRUE
+All answered items	Employed minus other non-students	1.7	0.7	2.7	1	TRUE
+Common items	Students minus employed non-students	3.9	2.3	5.5	3	TRUE
+Common items	Students minus other non-students	6.1	4.4	7.8	3	TRUE
+Common items	Employed minus other non-students	2.2	0.9	3.5	3	TRUE
+Common items except student	Students minus employed non-students	1.5	0.2	2.9	1	TRUE
+Common items except student	Students minus other non-students	3.8	2.4	5.2	1	TRUE
+Common items except student	Employed minus other non-students	2.3	1.2	3.4	1	TRUE
+AI creator	Students minus employed non-students	3.3	-3.0	9.7	96	FALSE
+AI creator	Students minus other non-students	6.1	-0.6	12.8	96	FALSE
+AI creator	Employed minus other non-students	2.8	-1.4	7.0	96	FALSE
+American	Students minus employed non-students	-0.9	-3.3	1.5	96	FALSE
+American	Students minus other non-students	1.2	-4.7	7.0	96	FALSE
+American	Employed minus other non-students	2.1	-3.5	7.6	96	FALSE
+Buffalo Bills fan	Students minus employed non-students	2.0	-4.3	8.2	96	FALSE
+Buffalo Bills fan	Students minus other non-students	0.9	-8.1	9.9	96	FALSE
+Buffalo Bills fan	Employed minus other non-students	-1.1	-8.1	6.0	96	FALSE
+Cleveland Browns fan	Students minus employed non-students	1.7	-2.5	5.9	96	FALSE
+Cleveland Browns fan	Students minus other non-students	2.9	-1.0	6.8	96	FALSE
+Cleveland Browns fan	Employed minus other non-students	1.2	-1.7	4.0	96	FALSE
+Democrat	Students minus employed non-students	-0.4	-10.4	9.5	96	FALSE
+Democrat	Students minus other non-students	7.1	-4.1	18.4	96	FALSE
+Democrat	Employed minus other non-students	7.5	-1.5	16.5	96	FALSE
+MAGA (Make America Great Again)	Students minus employed non-students	2.3	-5.2	9.9	96	FALSE
+MAGA (Make America Great Again)	Students minus other non-students	1.4	-7.7	10.4	96	FALSE
+MAGA (Make America Great Again)	Employed minus other non-students	-1.0	-8.3	6.3	96	FALSE
+Republican	Students minus employed non-students	-0.9	-10.2	8.3	96	FALSE
+Republican	Students minus other non-students	0.5	-10.0	11.0	96	FALSE
+Republican	Employed minus other non-students	1.4	-7.5	10.3	96	FALSE
+anxious	Students minus employed non-students	9.7	0.4	19.0	96	TRUE
+anxious	Students minus other non-students	7.4	-2.9	17.6	96	FALSE
+anxious	Employed minus other non-students	-2.4	-10.3	5.6	96	FALSE
+apolitical	Students minus employed non-students	5.3	-1.2	11.9	96	FALSE
+apolitical	Students minus other non-students	2.1	-5.7	10.0	96	FALSE
+apolitical	Employed minus other non-students	-3.2	-9.3	2.9	96	FALSE
+artist	Students minus employed non-students	12.3	3.3	21.3	96	TRUE
+artist	Students minus other non-students	9.9	0.1	19.6	96	TRUE
+artist	Employed minus other non-students	-2.4	-9.1	4.3	96	FALSE
+beer lover	Students minus employed non-students	-3.2	-12.2	5.8	96	FALSE
+beer lover	Students minus other non-students	5.5	-5.0	16.1	96	FALSE
+beer lover	Employed minus other non-students	8.8	0.0	17.5	96	TRUE
+calm	Students minus employed non-students	-0.7	-7.3	5.8	96	FALSE
+calm	Students minus other non-students	-0.2	-7.2	6.7	96	FALSE
+calm	Employed minus other non-students	0.5	-3.8	4.8	96	FALSE
+churchgoer	Students minus employed non-students	2.4	-6.0	10.7	96	FALSE
+churchgoer	Students minus other non-students	3.4	-6.0	12.8	96	FALSE
+churchgoer	Employed minus other non-students	1.1	-6.4	8.5	96	FALSE
+confident	Students minus employed non-students	-3.8	-12.7	5.2	96	FALSE
+confident	Students minus other non-students	1.8	-9.0	12.5	96	FALSE
+confident	Employed minus other non-students	5.5	-2.5	13.5	96	FALSE
+curious	Students minus employed non-students	5.9	0.7	11.1	96	TRUE
+curious	Students minus other non-students	4.3	-2.5	11.2	96	FALSE
+curious	Employed minus other non-students	-1.5	-8.6	5.5	96	FALSE
+dreamer	Students minus employed non-students	14.1	6.0	22.3	96	TRUE
+dreamer	Students minus other non-students	11.1	1.7	20.5	96	TRUE
+dreamer	Employed minus other non-students	-3.0	-11.2	5.2	96	FALSE
+energetic	Students minus employed non-students	1.7	-7.7	11.1	96	FALSE
+energetic	Students minus other non-students	10.6	-0.0	21.1	96	FALSE
+energetic	Employed minus other non-students	8.9	0.6	17.2	96	TRUE
+friend	Students minus employed non-students	1.2	-4.1	6.6	96	FALSE
+friend	Students minus other non-students	3.3	-2.0	8.6	96	FALSE
+friend	Employed minus other non-students	2.1	-3.0	7.2	96	FALSE
+gamer	Students minus employed non-students	14.6	4.5	24.7	96	TRUE
+gamer	Students minus other non-students	18.8	7.5	30.1	96	TRUE
+gamer	Employed minus other non-students	4.2	-4.6	12.9	96	FALSE
+happy	Students minus employed non-students	-1.5	-10.3	7.4	96	FALSE
+happy	Students minus other non-students	-0.4	-9.3	8.4	96	FALSE
+happy	Employed minus other non-students	1.1	-5.6	7.7	96	FALSE
+healthy	Students minus employed non-students	1.1	-6.3	8.4	96	FALSE
+healthy	Students minus other non-students	7.4	-0.5	15.3	96	FALSE
+healthy	Employed minus other non-students	6.4	-0.1	12.9	96	FALSE
+homeowner	Students minus employed non-students	-28.4	-37.5	-19.2	96	TRUE
+homeowner	Students minus other non-students	-20.0	-31.0	-9.0	96	TRUE
+homeowner	Employed minus other non-students	8.4	-1.1	17.8	96	FALSE
+introverted	Students minus employed non-students	-0.6	-9.9	8.7	96	FALSE
+introverted	Students minus other non-students	-6.1	-16.5	4.3	96	FALSE
+introverted	Employed minus other non-students	-5.6	-13.6	2.5	96	FALSE
+investor	Students minus employed non-students	-7.6	-17.8	2.5	96	FALSE
+investor	Students minus other non-students	8.3	-3.0	19.7	96	FALSE
+investor	Employed minus other non-students	16.0	7.5	24.5	96	TRUE
+male	Students minus employed non-students	-2.5	-12.9	7.9	96	FALSE
+male	Students minus other non-students	8.4	-3.3	20.2	96	FALSE
+male	Employed minus other non-students	10.9	1.6	20.2	96	TRUE
+movie lover	Students minus employed non-students	5.6	-1.8	13.1	96	FALSE
+movie lover	Students minus other non-students	2.9	-5.1	10.9	96	FALSE
+movie lover	Employed minus other non-students	-2.7	-9.4	4.1	96	FALSE
+restaurant server	Students minus employed non-students	2.4	-1.1	6.0	96	FALSE
+restaurant server	Students minus other non-students	3.6	-0.2	7.3	96	FALSE
+restaurant server	Employed minus other non-students	1.2	-0.9	3.3	96	FALSE
+sad	Students minus employed non-students	3.7	-4.0	11.3	96	FALSE
+sad	Students minus other non-students	-0.3	-8.5	7.8	96	FALSE
+sad	Employed minus other non-students	-4.0	-9.9	1.9	96	FALSE
+science nerd	Students minus employed non-students	11.9	3.0	20.9	96	TRUE
+science nerd	Students minus other non-students	13.5	3.2	23.7	96	TRUE
+science nerd	Employed minus other non-students	1.6	-6.0	9.1	96	FALSE
+student	Students minus employed non-students	78.2	72.0	84.3	96	TRUE
+student	Students minus other non-students	76.9	70.6	83.3	96	TRUE
+student	Employed minus other non-students	-1.3	-3.5	0.9	96	FALSE
+trusting	Students minus employed non-students	2.9	-6.1	12.0	96	FALSE
+trusting	Students minus other non-students	0.8	-8.5	10.1	96	FALSE
+trusting	Employed minus other non-students	-2.1	-9.5	5.2	96	FALSE
+voter	Students minus employed non-students	-6.5	-15.2	2.2	96	FALSE
+voter	Students minus other non-students	1.5	-9.8	12.8	96	FALSE
+voter	Employed minus other non-students	8.0	-1.1	17.2	96	FALSE
+
+Common item contrasts with adjusted intervals excluding zero
+pair	compared	higher	lower	intervals_excluding_zero
+Students minus employed non-students	32	7	1	8
+Students minus other non-students	32	5	1	6
+Employed minus other non-students	32	4	0	4
+
+Completed answers, unique respondents, and coverage for each common signifier
+signifier	group	response_observations	respondent_days	unique_respondents	coverage_pct
+AI creator	Students	731	731	531	93.8
+AI creator	Employed non-students	4638	4638	2651	96.0
+AI creator	Other non-students	2454	2454	1398	97.1
+American	Students	765	765	557	98.2
+American	Employed non-students	4772	4772	2722	98.7
+American	Other non-students	2492	2492	1404	98.7
+Buffalo Bills fan	Students	733	733	530	94.1
+Buffalo Bills fan	Employed non-students	4646	4646	2649	96.1
+Buffalo Bills fan	Other non-students	2464	2464	1396	97.5
+Cleveland Browns fan	Students	758	758	552	97.3
+Cleveland Browns fan	Employed non-students	4784	4784	2722	99.0
+Cleveland Browns fan	Other non-students	2502	2502	1405	99.0
+Democrat	Students	750	750	552	96.3
+Democrat	Employed non-students	4717	4717	2680	97.6
+Democrat	Other non-students	2400	2400	1368	95.0
+MAGA (Make America Great Again)	Students	753	753	549	96.7
+MAGA (Make America Great Again)	Employed non-students	4677	4677	2653	96.8
+MAGA (Make America Great Again)	Other non-students	2432	2432	1375	96.3
+Republican	Students	762	762	552	97.8
+Republican	Employed non-students	4747	4747	2692	98.2
+Republican	Other non-students	2438	2438	1375	96.5
+anxious	Students	766	766	557	98.3
+anxious	Employed non-students	4807	4807	2736	99.5
+anxious	Other non-students	2485	2485	1407	98.4
+apolitical	Students	740	740	540	95.0
+apolitical	Employed non-students	4588	4588	2622	94.9
+apolitical	Other non-students	2306	2306	1325	91.3
+artist	Students	744	744	540	95.5
+artist	Employed non-students	4649	4649	2657	96.2
+artist	Other non-students	2430	2430	1397	96.2
+beer lover	Students	725	725	530	93.1
+beer lover	Employed non-students	4626	4626	2650	95.7
+beer lover	Other non-students	2451	2451	1392	97.0
+calm	Students	764	764	561	98.1
+calm	Employed non-students	4797	4797	2738	99.3
+calm	Other non-students	2454	2454	1409	97.1
+churchgoer	Students	756	756	550	97.0
+churchgoer	Employed non-students	4756	4756	2702	98.4
+churchgoer	Other non-students	2476	2476	1399	98.0
+confident	Students	764	764	560	98.1
+confident	Employed non-students	4780	4780	2729	98.9
+confident	Other non-students	2443	2443	1398	96.7
+curious	Students	771	771	563	99.0
+curious	Employed non-students	4823	4823	2742	99.8
+curious	Other non-students	2492	2492	1411	98.7
+dreamer	Students	761	761	560	97.7
+dreamer	Employed non-students	4787	4787	2731	99.0
+dreamer	Other non-students	2446	2446	1404	96.8
+energetic	Students	766	766	563	98.3
+energetic	Employed non-students	4795	4795	2733	99.2
+energetic	Other non-students	2455	2455	1400	97.2
+friend	Students	767	767	559	98.5
+friend	Employed non-students	4808	4808	2732	99.5
+friend	Other non-students	2474	2474	1403	97.9
+gamer	Students	738	738	537	94.7
+gamer	Employed non-students	4639	4639	2652	96.0
+gamer	Other non-students	2445	2445	1396	96.8
+happy	Students	750	750	555	96.3
+happy	Employed non-students	4739	4739	2703	98.1
+happy	Other non-students	2400	2400	1383	95.0
+healthy	Students	748	748	556	96.0
+healthy	Employed non-students	4741	4741	2715	98.1
+healthy	Other non-students	2390	2390	1381	94.6
+homeowner	Students	771	771	560	99.0
+homeowner	Employed non-students	4797	4797	2724	99.3
+homeowner	Other non-students	2508	2508	1413	99.3
+introverted	Students	750	750	553	96.3
+introverted	Employed non-students	4780	4780	2722	98.9
+introverted	Other non-students	2491	2491	1401	98.6
+investor	Students	737	737	536	94.6
+investor	Employed non-students	4631	4631	2653	95.8
+investor	Other non-students	2439	2439	1398	96.6
+male	Students	770	770	558	98.8
+male	Employed non-students	4813	4813	2738	99.6
+male	Other non-students	2473	2473	1407	97.9
+movie lover	Students	768	768	563	98.6
+movie lover	Employed non-students	4793	4793	2733	99.2
+movie lover	Other non-students	2475	2475	1398	98.0
+restaurant server	Students	735	735	532	94.4
+restaurant server	Employed non-students	4656	4656	2662	96.3
+restaurant server	Other non-students	2474	2474	1403	97.9
+sad	Students	754	754	559	96.8
+sad	Employed non-students	4790	4790	2732	99.1
+sad	Other non-students	2452	2452	1401	97.1
+science nerd	Students	752	752	551	96.5
+science nerd	Employed non-students	4782	4782	2722	98.9
+science nerd	Other non-students	2489	2489	1406	98.5
+student	Students	772	772	559	99.1
+student	Employed non-students	4812	4812	2734	99.6
+student	Other non-students	2511	2511	1411	99.4
+trusting	Students	757	757	554	97.2
+trusting	Employed non-students	4755	4755	2721	98.4
+trusting	Other non-students	2465	2465	1402	97.6
+voter	Students	727	727	527	93.3
+voter	Employed non-students	4623	4623	2646	95.7
+voter	Other non-students	2421	2421	1381	95.8
