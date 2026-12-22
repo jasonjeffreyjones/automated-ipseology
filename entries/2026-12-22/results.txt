@@ -1,0 +1,127 @@
+Snapshot: 2025-07-08 through 2026-12-21
+Full snapshot: answers=845529; respondent-days=10829; unique respondents=5771; signifiers=707
+Fixed panel: answers=295547; respondent-days=9418; unique respondents=5128; signifiers=32
+Aug–Oct 2025 answers=60888; respondent-days=1934; unique respondents=1325; signifiers=32
+Aug–Oct 2026 answers=56428; respondent-days=1805; unique respondents=1218; signifiers=32
+Fixed panel restricted to 15 well-covered months, 2025-08 through 2026-10.
+Coverage rule: elapsed month with records on at least 90% of dates.
+Per signifier-month minimums: 200 answers, 100 people, 15 observation dates.
+Observed per-cell minimums: 523 answers, 425 people, 27 observation dates.
+Panel answers with demographics status other than available: 77549.
+
+Month coverage
+2025-07: 24 of 31 dates observed; partial calendar month
+2025-08: 31 of 31 dates observed; included
+2025-09: 30 of 30 dates observed; included
+2025-10: 31 of 31 dates observed; included
+2025-11: 30 of 30 dates observed; included
+2025-12: 30 of 31 dates observed; included
+2026-01: 30 of 31 dates observed; included
+2026-02: 28 of 28 dates observed; included
+2026-03: 30 of 31 dates observed; included
+2026-04: 29 of 30 dates observed; included
+2026-05: 31 of 31 dates observed; included
+2026-06: 30 of 30 dates observed; included
+2026-07: 31 of 31 dates observed; included
+2026-08: 28 of 31 dates observed; included
+2026-09: 27 of 30 dates observed; included
+2026-10: 31 of 31 dates observed; included
+2026-11: 22 of 30 dates observed; low coverage
+2026-12: 21 of 31 dates observed; partial calendar month
+
+Adjacent month pairs: 14
+Spearman scale: 1 is the same ordering; 0 is no rank correlation; -1 is the reverse ordering.
+Median adjacent rank correlation: 0.994
+Observed range: 0.988 to 0.997
+Median absolute rank move across signifier-pairs: 0.0 places
+Rank unchanged: 53.6% of signifier-pairs; unchanged or within one place: 84.6%.
+Central 95% of 3000 respondent-resampled median correlations: 0.987 to 0.992
+2025-08 to 2025-09: 0.992
+2025-09 to 2025-10: 0.996
+2025-10 to 2025-11: 0.995
+2025-11 to 2025-12: 0.993
+2025-12 to 2026-01: 0.991
+2026-01 to 2026-02: 0.992
+2026-02 to 2026-03: 0.988
+2026-03 to 2026-04: 0.997
+2026-04 to 2026-05: 0.991
+2026-05 to 2026-06: 0.995
+2026-06 to 2026-07: 0.996
+2026-07 to 2026-08: 0.994
+2026-08 to 2026-09: 0.994
+2026-09 to 2026-10: 0.994
+
+Change contrasts: mean of 3 months (Aug–Oct 2026) versus same months one year earlier (Aug–Oct 2025).
+Simultaneous 95% intervals across all 32 Yes-rate changes.
+Sustained: simultaneous interval excludes zero and all 3 paired rate changes agree in direction.
+Intervals excluding zero: 1; sustained increases: 0; sustained decreases: 1.
+Same rate-change direction in every paired month: 12.
+Ranks use season-average rates. A positive rank move is a rise. Move ranges are central resample ranges.
+Signifier | Early Yes % | Late Yes % | Change pp | CI low | CI high | Early rank | Late rank | Rank move | Move low | Move high | All rate directions match | All rank directions match | CI excludes zero | Sustained
+male | 47.4 | 40.4 | -7.0 | -13.0 | -1.0 | 17.0 | 19.0 | -2.0 | -4.0 | 1.0 | TRUE | TRUE | TRUE | TRUE
+investor | 46.6 | 41.8 | -4.8 | -10.6 | 0.9 | 19.0 | 18.0 | 1.0 | -3.0 | 1.0 | TRUE | FALSE | FALSE | FALSE
+gamer | 50.4 | 45.9 | -4.5 | -10.5 | 1.6 | 15.0 | 17.0 | -2.0 | -4.0 | 0.0 | TRUE | TRUE | FALSE | FALSE
+trusting | 64.4 | 68.2 | 3.8 | -1.9 | 9.4 | 12.0 | 11.0 | 1.0 | -1.0 | 3.0 | TRUE | FALSE | FALSE | FALSE
+MAGA (Make America Great Again) | 18.5 | 15.0 | -3.5 | -8.2 | 1.1 | 26.0 | 27.0 | -1.0 | -2.0 | 0.0 | TRUE | FALSE | FALSE | FALSE
+artist | 30.0 | 33.4 | 3.4 | -2.1 | 9.0 | 22.0 | 20.0 | 2.0 | 0.0 | 2.0 | TRUE | TRUE | FALSE | FALSE
+dreamer | 67.4 | 70.8 | 3.4 | -2.3 | 9.0 | 10.0 | 9.0 | 1.0 | -1.0 | 3.0 | TRUE | FALSE | FALSE | FALSE
+energetic | 50.4 | 53.7 | 3.2 | -2.5 | 9.0 | 14.0 | 13.0 | 1.0 | 0.0 | 4.0 | TRUE | FALSE | FALSE | FALSE
+AI creator | 10.4 | 13.2 | 2.9 | -1.0 | 6.7 | 28.0 | 28.0 | 0.0 | 0.0 | 2.0 | TRUE | FALSE | FALSE | FALSE
+homeowner | 51.5 | 48.6 | -2.9 | -9.0 | 3.2 | 13.0 | 15.0 | -2.0 | -4.0 | 1.0 | FALSE | FALSE | FALSE | FALSE
+anxious | 47.3 | 49.6 | 2.4 | -3.5 | 8.2 | 18.0 | 14.0 | 4.0 | 0.0 | 5.0 | TRUE | TRUE | FALSE | FALSE
+beer lover | 30.9 | 28.7 | -2.2 | -7.6 | 3.3 | 21.0 | 22.0 | -1.0 | -2.0 | 0.0 | FALSE | TRUE | FALSE | FALSE
+voter | 82.0 | 80.5 | -1.5 | -6.1 | 3.1 | 5.0 | 5.0 | 0.0 | -1.0 | 0.0 | FALSE | FALSE | FALSE | FALSE
+happy | 74.8 | 76.2 | 1.4 | -3.6 | 6.4 | 8.0 | 8.0 | 0.0 | -1.0 | 2.0 | FALSE | FALSE | FALSE | FALSE
+science nerd | 34.0 | 32.9 | -1.1 | -6.7 | 4.4 | 20.0 | 21.0 | -1.0 | -1.0 | 0.0 | FALSE | FALSE | FALSE | FALSE
+movie lover | 77.7 | 78.6 | 0.9 | -4.1 | 5.9 | 6.0 | 6.0 | 0.0 | -2.0 | 2.0 | TRUE | FALSE | FALSE | FALSE
+American | 97.9 | 97.1 | -0.9 | -2.7 | 1.0 | 1.0 | 1.0 | 0.0 | 0.0 | 0.0 | TRUE | FALSE | FALSE | FALSE
+Republican | 25.0 | 24.1 | -0.8 | -6.1 | 4.4 | 23.0 | 24.0 | -1.0 | -2.0 | 1.0 | FALSE | FALSE | FALSE | FALSE
+confident | 67.5 | 68.3 | 0.8 | -4.7 | 6.3 | 9.0 | 10.0 | -1.0 | -3.0 | 1.0 | FALSE | FALSE | FALSE | FALSE
+apolitical | 15.1 | 15.9 | 0.8 | -3.6 | 5.2 | 27.0 | 26.0 | 1.0 | 0.0 | 1.0 | FALSE | FALSE | FALSE | FALSE
+Buffalo Bills fan | 4.7 | 5.4 | 0.7 | -1.8 | 3.2 | 30.0 | 30.0 | 0.0 | 0.0 | 1.0 | FALSE | FALSE | FALSE | FALSE
+churchgoer | 22.5 | 23.0 | 0.5 | -4.6 | 5.6 | 25.0 | 25.0 | 0.0 | -1.0 | 2.0 | FALSE | FALSE | FALSE | FALSE
+student | 10.3 | 9.9 | -0.4 | -4.0 | 3.2 | 29.0 | 29.0 | 0.0 | -1.0 | 0.0 | FALSE | FALSE | FALSE | FALSE
+curious | 87.8 | 88.2 | 0.4 | -3.2 | 4.0 | 3.0 | 3.0 | 0.0 | 0.0 | 0.0 | FALSE | FALSE | FALSE | FALSE
+sad | 24.5 | 24.2 | -0.3 | -5.3 | 4.7 | 24.0 | 23.0 | 1.0 | -2.0 | 2.0 | FALSE | FALSE | FALSE | FALSE
+Cleveland Browns fan | 3.8 | 3.6 | -0.3 | -2.5 | 1.9 | 31.0 | 31.0 | 0.0 | -1.0 | 1.0 | FALSE | FALSE | FALSE | FALSE
+healthy | 76.9 | 77.2 | 0.2 | -4.6 | 5.1 | 7.0 | 7.0 | 0.0 | -2.0 | 1.0 | FALSE | FALSE | FALSE | FALSE
+calm | 84.3 | 84.5 | 0.2 | -4.0 | 4.4 | 4.0 | 4.0 | 0.0 | 0.0 | 1.0 | FALSE | FALSE | FALSE | FALSE
+Democrat | 48.0 | 48.1 | 0.1 | -6.0 | 6.2 | 16.0 | 16.0 | 0.0 | -2.0 | 4.0 | FALSE | FALSE | FALSE | FALSE
+restaurant server | 2.6 | 2.7 | 0.1 | -1.7 | 2.0 | 32.0 | 32.0 | 0.0 | 0.0 | 1.0 | FALSE | FALSE | FALSE | FALSE
+friend | 91.1 | 91.1 | 0.1 | -3.3 | 3.4 | 2.0 | 2.0 | 0.0 | 0.0 | 0.0 | FALSE | FALSE | FALSE | FALSE
+introverted | 66.8 | 66.8 | 0.0 | -5.7 | 5.7 | 11.0 | 12.0 | -1.0 | -3.0 | 1.0 | FALSE | FALSE | FALSE | FALSE
+
+Same-calendar-month differences, in chronological order
+Signifier | Yes-rate differences in percentage points | Rank moves in places
+male | -7.8, -8.9, -4.2 | -1.0, -1.0, -2.0
+investor | -3.2, -6.3, -5.0 | 1.0, -2.0, -2.0
+gamer | -5.8, -3.6, -4.0 | -3.0, -2.0, -2.0
+trusting | 0.7, 5.8, 4.8 | -1.0, 0.0, 2.0
+MAGA (Make America Great Again) | -5.4, -1.3, -3.9 | -1.0, 0.0, -1.0
+artist | 3.1, 1.6, 5.6 | 1.0, 2.0, 2.0
+dreamer | 5.7, 1.8, 2.7 | 2.0, 0.0, 0.0
+energetic | 2.0, 4.9, 2.9 | 1.0, 2.0, 0.0
+AI creator | 0.8, 4.6, 3.2 | 1.0, 1.0, 0.0
+homeowner | -3.6, -7.5, 2.5 | -2.0, -2.0, 0.0
+anxious | 2.7, 3.2, 1.2 | 3.0, 5.0, 2.0
+beer lover | -3.7, -4.1, 1.4 | -1.0, -2.0, -1.0
+voter | -5.0, 1.1, -0.6 | -2.0, 0.0, 0.0
+happy | 3.3, -1.3, 2.1 | 0.0, 0.0, 0.0
+science nerd | 0.3, 0.1, -3.9 | 0.0, 0.0, -1.0
+movie lover | 0.4, 1.9, 0.3 | 0.0, 1.0, 0.0
+American | -1.0, -1.4, -0.2 | 0.0, 0.0, 0.0
+Republican | -4.3, 1.7, 0.1 | -2.0, 0.0, 0.0
+confident | -3.0, 0.6, 4.8 | 0.0, 0.0, 0.0
+apolitical | -0.9, -0.5, 3.8 | 1.0, 0.0, 1.0
+Buffalo Bills fan | 1.2, -0.3, 1.2 | 1.0, 0.0, 0.0
+churchgoer | -0.7, 1.0, 1.1 | 1.0, 0.0, 1.0
+student | 0.2, -0.4, -1.0 | -1.0, -1.0, 0.0
+curious | 0.9, 0.9, -0.6 | 0.0, 0.0, 0.0
+sad | 0.3, 1.5, -2.8 | 1.0, 0.0, -1.0
+Cleveland Browns fan | 0.2, -0.6, -0.5 | -1.0, -1.0, 0.0
+healthy | 2.5, -2.6, 0.7 | 2.0, -1.0, 0.0
+calm | -0.2, 0.9, 0.0 | 0.0, 0.0, 0.0
+Democrat | 0.3, -3.1, 3.3 | 1.0, 0.0, 4.0
+restaurant server | 0.0, 0.2, 0.2 | 0.0, 1.0, 0.0
+friend | 1.3, -1.4, 0.3 | 0.0, 0.0, 0.0
+introverted | -0.5, 2.5, -1.9 | -1.0, 0.0, -2.0
