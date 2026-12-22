@@ -5,7 +5,7 @@ Examine weekday versus weekend difference for tired.
 Report the 10 signifiers with the largest Male-Female endorsement rate difference.
 Report the 10 signifiers with the largest Older-Younger endorsement rate difference; use over 40 years old as Older.
 Choose one signifier at random. Plot a daily prevalence series as best as can be estimated. Discuss.
-Report the 15 signifiers with the largest Male-Female endorsement rate difference after excluding these: male, female, woman, man, guy, she/her, he/him, daughter, son, girl, boy, sister. Discuss the potential meaning more than methodology.
+Report the 15 signifiers with the largest Male-Female endorsement rate difference after excluding all family role signifiers.
 Report the 20 signifiers that are most diagnostic of a Republican Yes versus No. Discuss the potential meaning more than methodology.
 Report the 20 signifiers that are most diagnostic of a Democrat Yes versus No. Discuss the potential meaning more than methodology.
 Report the 20 signifiers that are most diagnostic of a dad Yes versus No. Discuss the potential meaning more than methodology.
@@ -38,4 +38,6 @@ Address the question: Has the rate of endorsement for Bitcoin trader decreased o
 Address the question: Has the rate of endorsement for app developer increased over time?
 Summarize the co-endorsement probabilities of diet-related signifiers. Explain the results.
 Address the question: How does identity vary by employment status?
-
+Address the question: Which other signifiers most distinguish a beer lover from a wine lover.
+Address the question: Which other signifiers most distinguish an aspiring author from an author.
+How many repeating respondents changed their artist response from No to Yes? How many Yes to No? Which signifiers predict a change to Yes? A change to No?
