@@ -1,0 +1,70 @@
+Dataset coverage
+First observation date: 2025-07-08
+Last observation date: 2026-12-22
+Response observations: 847197
+Respondent-days: 10850
+Unique respondents: 5781
+Repeat respondents across all signifiers: 1804
+Signifiers in dataset: 707
+
+Coverage after signifier and repeat-pair selection
+Minimum completed answers per signifier: 10000
+Minimum repeat pairs per signifier: 200
+Minimum distinct dates per pair: 2
+Dates used per pair in first-two check: 2
+Selected signifiers: 32
+Eligible pairs: 55954
+Response observations: 211609
+Respondent-days: 6873
+Unique respondents: 1804
+Median answered dates per eligible pair: 2
+Pairs with more than two dates (%): 48.3
+Median days between first two answers across eligible pairs: 41
+Range of median first gaps across signifiers (days): 39 to 42
+
+Respondent bootstrap draws: 4000
+Simultaneous confidence level (%): 95
+Signifier estimates, in descending order of switching across all recorded answers
+signifier	all_answers	repeat_answers	repeat_pairs	switched_pairs	switching_pct	stable_pct	always_yes_pct	always_no_pct	simultaneous_lower_pct	simultaneous_upper_pct	first_two_switching_pct	median_first_gap_days
+anxious	10731	6777	1787	515	28.8	71.2	32.1	39.1	25.3	32.3	21.2	41
+energetic	10685	6724	1776	504	28.4	71.6	37.6	34.0	24.9	31.9	20.9	41
+dreamer	10648	6691	1773	503	28.4	71.6	54.2	17.4	24.9	31.8	19.7	41
+trusting	10542	6595	1755	417	23.8	76.2	54.1	22.1	20.5	27.0	17.4	42
+confident	10630	6677	1765	381	21.6	78.4	56.9	21.5	18.4	24.8	15.0	41
+sad	10586	6628	1770	375	21.2	78.8	13.7	65.1	18.1	24.3	14.7	41
+investor	10210	6370	1704	357	21.0	79.0	35.7	43.4	17.8	24.1	15.2	40
+science nerd	10616	6672	1773	369	20.8	79.2	24.6	54.5	17.7	23.9	15.3	42
+curious	10775	6798	1789	357	20.0	80.0	76.4	3.7	16.9	23.0	14.0	41
+calm	10672	6707	1780	330	18.5	81.5	74.4	7.1	15.6	21.4	12.9	42
+artist	10236	6384	1707	314	18.4	81.6	22.5	59.1	15.4	21.4	12.9	39
+healthy	10427	6484	1737	316	18.2	81.8	68.2	13.6	15.2	21.2	13.0	41
+happy	10441	6517	1742	309	17.7	82.3	66.9	15.3	14.8	20.7	11.2	41
+beer lover	10276	6435	1693	285	16.8	83.2	22.4	60.7	13.9	19.7	11.2	40
+movie lover	10695	6739	1779	296	16.6	83.4	68.2	15.1	13.9	19.4	11.1	41
+apolitical	10130	6302	1662	264	15.9	84.1	9.0	75.2	13.0	18.8	10.9	42
+gamer	10234	6396	1710	269	15.7	84.3	38.7	45.6	12.9	18.6	11.1	40
+introverted	10621	6683	1774	269	15.2	84.8	59.0	25.9	12.4	17.9	10.9	41.5
+voter	10172	6356	1694	239	14.1	85.9	73.1	12.8	11.5	16.8	9.6	40
+AI creator	10242	6404	1705	230	13.5	86.5	6.1	80.4	10.9	16.1	9.6	40
+friend	10728	6773	1782	218	12.2	87.8	84.2	3.6	9.8	14.7	8.2	41
+student	10766	6806	1791	140	7.8	92.2	6.9	85.3	5.8	9.8	5.4	42
+churchgoer	10648	6723	1755	135	7.7	92.3	18.9	73.4	5.7	9.7	5.9	42
+Democrat	10489	6599	1730	131	7.6	92.4	44.4	48.0	5.5	9.6	5.4	42
+homeowner	10668	6718	1781	133	7.5	92.5	48.0	44.5	5.5	9.4	4.8	41
+MAGA (Make America Great Again)	10471	6597	1725	111	6.4	93.6	13.2	80.4	4.6	8.3	4.3	42
+Buffalo Bills fan	10351	6514	1710	81	4.7	95.3	4.2	91.1	3.1	6.4	3.2	40
+Republican	10590	6689	1750	69	3.9	96.1	21.5	74.6	2.5	5.4	2.9	42
+American	10710	6758	1775	67	3.8	96.2	95.5	0.7	2.3	5.2	2.7	41
+Cleveland Browns fan	10726	6783	1777	57	3.2	96.8	2.1	94.7	1.9	4.5	2.3	41
+restaurant server	10364	6516	1715	50	2.9	97.1	0.8	96.3	1.6	4.2	2.1	40
+male	10756	6794	1788	19	1.1	98.9	45.3	53.6	0.3	1.8	0.5	41
+
+Highest switching using first two dates: anxious
+Lowest switching using first two dates: male
+
+Gaps between selected ranks, with intervals adjusted across all pairwise gaps
+higher_switching_signifier	lower_switching_signifier	difference_points	simultaneous_lower_points	simultaneous_upper_points
+anxious	energetic	0.4	-4.9	5.8
+anxious	dreamer	0.4	-5.2	6.1
+anxious	male	27.8	23.6	32.0
+restaurant server	male	1.9	0.1	3.6

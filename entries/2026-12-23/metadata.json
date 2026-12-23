@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-22",
+  "dataset_manifest": "data/manifests/2026-12-23.json",
+  "dataset_rows": 847197,
+  "dataset_sha256": "f524abc5a51ca27473765976657d4ef2f93d6671862fd646a4c2042c19cef57e",
+  "date": "2026-12-23",
+  "figure_alt": "Horizontal dot-and-interval chart showing the share of repeat respondent–signifier pairs with both a Yes and a No on different dates. Anxious, energetic, and dreamer cluster at the highest switching shares, around 28%, with overlapping intervals. Male has the lowest switching share at 1.1%, followed by restaurant server and Cleveland Browns fan.",
+  "generated_at_utc": "2026-12-23T07:23:37.352852+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Among repeat participants, which frequently asked signifiers show the greatest within-person stability, and which show the most switching, counting only respondent–signifier pairs observed on multiple dates?",
+  "prompt_id": "bab18c76a6973682",
+  "prompt_line_number": 12,
+  "title": "Which self-descriptions stay stable across survey visits?"
+}

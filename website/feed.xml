@@ -7,6 +7,13 @@
     <language>en-US</language>
     <atom:link href="https://jasonjones.ninja/automated-ipseology/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Which self-descriptions stay stable across survey visits?</title>
+      <link>https://jasonjones.ninja/automated-ipseology/2026-12-23/</link>
+      <guid isPermaLink="true">https://jasonjones.ninja/automated-ipseology/2026-12-23/</guid>
+      <pubDate>Wed, 23 Dec 2026 07:23:37 GMT</pubDate>
+      <description>Among repeat participants in Ipseity Daily, male drew the most consistent answers. Anxious, energetic, and dreamer saw the most switching. The survey asks whether a word or phrase, called a signifier, describes someone “today.” Repeat visits let us see how often the same person answers that question differently for…</description>
+    </item>
+    <item>
       <title>Signifier rankings stayed steady from month to month</title>
       <link>https://jasonjones.ninja/automated-ipseology/2026-12-22/</link>
       <guid isPermaLink="true">https://jasonjones.ninja/automated-ipseology/2026-12-22/</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://jasonjones.ninja/automated-ipseology/2026-11-24/</guid>
       <pubDate>Tue, 24 Nov 2026 07:23:46 GMT</pubDate>
       <description>Ipseity Daily asks adults whether words or phrases such as “trusting” describe them today. Do people who take longer to finish say Yes more often? A session could take longer because it contains more questions, and some signifiers may invite more Yes answers than others. In the survey records, longer sessions had a…</description>
-    </item>
-    <item>
-      <title>Which signifiers best distinguish smoker Yes from No?</title>
-      <link>https://jasonjones.ninja/automated-ipseology/2026-11-23/</link>
-      <guid isPermaLink="true">https://jasonjones.ninja/automated-ipseology/2026-11-23/</guid>
-      <pubDate>Mon, 23 Nov 2026 07:22:42 GMT</pubDate>
-      <description>Which words best distinguish people who say smoker describes them today from people who answer No? In Ipseity Daily, the widest gap was for gamer. On a common mix of survey dates, 63.9% of the smoker Yes group said gamer fit them, compared with 44.8% of the smoker No group. The estimated gap was 19.0 percentage…</description>
     </item>
   </channel>
 </rss>
