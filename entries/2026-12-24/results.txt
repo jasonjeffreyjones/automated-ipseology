@@ -1,0 +1,26 @@
+Source: Ipseity Daily, CC BY 4.0.
+Snapshot: 848,845 response observations from 2025-07-08 through 2026-12-23.
+Unit: first Yes with a recorded age per respondent per signifier.
+
+Student all answered: 10,787 response observations; 10,787 respondent-days; 5,763 unique respondents.
+Student Yes: 1,167 response observations; 1,167 respondent-days; 905 unique respondents.
+Student Yes with age: 1,166 response observations; 1,166 respondent-days; 904 unique respondents.
+Student retained age observations: 904 response observations; 904 respondent-days; 904 unique respondents.
+Student Yes answers missing age: 1.
+Student age in years (n = 904): mean 34.4; SD 12.7; median 32; Q1 24; Q3 42.
+Homeowner all answered: 10,689 response observations; 10,689 respondent-days; 5,743 unique respondents.
+Homeowner Yes: 5,327 response observations; 5,327 respondent-days; 2,786 unique respondents.
+Homeowner Yes with age: 5,324 response observations; 5,324 respondent-days; 2,785 unique respondents.
+Homeowner retained age observations: 2,785 response observations; 2,785 respondent-days; 2,785 unique respondents.
+Homeowner Yes answers missing age: 3.
+Homeowner age in years (n = 2,785): mean 46.2; SD 12.4; median 45; Q1 37; Q3 55.
+
+Either signifier, Yes with age: 6,490 response observations; 6,132 respondent-days; 3,404 unique respondents.
+Either signifier, retained age observations: 3,689 response observations; 3,444 respondent-days; 3,404 unique respondents.
+Respondents with a retained age in both groups: 285.
+
+9,999 respondent bootstrap replicates; 95% confidence intervals; 3 tests with Holm adjustment.
+Mean difference (homeowner minus student): 11.8 years (95% CI 10.9 to 12.7); p = 0.0001; adjusted p = 0.0003.
+Probability that a randomly drawn homeowner endorser is older than a randomly drawn student endorser, with ties counting half: 75.6% (95% CI 73.8% to 77.4%); null 50%; p = 0.0001; adjusted p = 0.0003.
+Largest absolute cumulative gap: 38.9 percentage points (95% CI 34.6 to 43.2), at age 32. At or below this age: 51.7% of student endorsers and 12.8% of homeowner endorsers. Omnibus p = 0.0001; adjusted p = 0.0003.
+Bootstrap replicates at least as extreme as observed: mean 0; rank 0; cumulative gap 0.

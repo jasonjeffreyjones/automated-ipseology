@@ -1,0 +1,1 @@
+In the same plot, show the Age distribution for student endorsers and homeowner endorsers. Report summary statistics and the results of multiple ways of testing for differences between these distributions.

@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-23",
+  "dataset_manifest": "data/manifests/2026-12-24.json",
+  "dataset_rows": 848845,
+  "dataset_sha256": "baae1a5d9d095a859020388358b8306e235aa3559209fa45f84243293bc94239",
+  "date": "2026-12-24",
+  "figure_alt": "Cumulative step chart of age in years. The solid student line rises at younger ages than the dashed homeowner line. The largest gap is at age 32, where 51.7% of student endorsers and 12.8% of homeowner endorsers are that age or younger.",
+  "generated_at_utc": "2026-12-24T07:20:23.168371+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "In the same plot, show the Age distribution for student endorsers and homeowner endorsers. Report summary statistics and the results of multiple ways of testing for differences between these distributions.",
+  "prompt_id": "2f64fb61b31e207f",
+  "prompt_line_number": 30,
+  "title": "How old are student and homeowner endorsers?"
+}

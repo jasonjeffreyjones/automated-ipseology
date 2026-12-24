@@ -7,6 +7,13 @@
     <language>en-US</language>
     <atom:link href="https://jasonjones.ninja/automated-ipseology/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>How old are student and homeowner endorsers?</title>
+      <link>https://jasonjones.ninja/automated-ipseology/2026-12-24/</link>
+      <guid isPermaLink="true">https://jasonjones.ninja/automated-ipseology/2026-12-24/</guid>
+      <pubDate>Thu, 24 Dec 2026 07:20:23 GMT</pubDate>
+      <description>In Ipseity Daily, people who said “Yes” to student tended to be younger than people who said “Yes” to homeowner. The average age was 34.4 years for student endorsers and 46.2 years for homeowner endorsers. The two age distributions still overlapped. Putting them on the same chart shows where they differed most and how…</description>
+    </item>
+    <item>
       <title>Which self-descriptions stay stable across survey visits?</title>
       <link>https://jasonjones.ninja/automated-ipseology/2026-12-23/</link>
       <guid isPermaLink="true">https://jasonjones.ninja/automated-ipseology/2026-12-23/</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://jasonjones.ninja/automated-ipseology/2026-11-25/</guid>
       <pubDate>Wed, 25 Nov 2026 07:24:21 GMT</pubDate>
       <description>The clearest clue that someone called themselves a movie lover in Ipseity Daily was that they also called themselves a film lover. After balancing the survey dates, 94.0% of the movie-lover Yes group said Yes to “film lover,” compared with 3.8% of the No group. The overlap makes sense for near synonyms. Seeing both…</description>
-    </item>
-    <item>
-      <title>Did longer survey sessions have a higher share of Yes answers?</title>
-      <link>https://jasonjones.ninja/automated-ipseology/2026-11-24/</link>
-      <guid isPermaLink="true">https://jasonjones.ninja/automated-ipseology/2026-11-24/</guid>
-      <pubDate>Tue, 24 Nov 2026 07:23:46 GMT</pubDate>
-      <description>Ipseity Daily asks adults whether words or phrases such as “trusting” describe them today. Do people who take longer to finish say Yes more often? A session could take longer because it contains more questions, and some signifiers may invite more Yes answers than others. In the survey records, longer sessions had a…</description>
     </item>
   </channel>
 </rss>
