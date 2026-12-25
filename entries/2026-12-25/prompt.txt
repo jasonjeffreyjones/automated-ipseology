@@ -1,0 +1,1 @@
+Determine what effects if any the November 3, 2026 election had on voter endorsement rate. Acknowledge that some days are completely missing data. These are due to code errors within Ipseity Daily that were subsequently fixed.

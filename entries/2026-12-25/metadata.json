@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-24",
+  "dataset_manifest": "data/manifests/2026-12-25.json",
+  "dataset_rows": 850446,
+  "dataset_sha256": "dcae0e194e6776505d20c0a87dee7e7e88c66ec92d00efd0fdcd317248a60fcc",
+  "date": "2026-12-25",
+  "figure_alt": "Dot chart of weekly Yes rates for the voter survey item before and after November 3, 2026. Rates cluster near 80% on both sides, and the first post-election dot is lower and covers only three recorded days. A dashed line marks Election Day, and shaded bands show two gaps with no survey records.",
+  "generated_at_utc": "2026-12-25T07:20:32.419290+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Determine what effects if any the November 3, 2026 election had on voter endorsement rate. Acknowledge that some days are completely missing data. These are due to code errors within Ipseity Daily that were subsequently fixed.",
+  "prompt_id": "e4f0e2268777770f",
+  "prompt_line_number": 34,
+  "title": "Did voter self-identification change after the November 2026 election?"
+}

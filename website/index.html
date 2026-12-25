@@ -9,9 +9,9 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jasonjones.ninja/automated-ipseology/">
   <meta property="og:site_name" content="Ipseological Analyses">
-  <meta property="og:image" content="https://jasonjones.ninja/automated-ipseology/2026-12-24/visualization.png">
+  <meta property="og:image" content="https://jasonjones.ninja/automated-ipseology/2026-12-25/visualization.png">
   
-  <title>How old are student and homeowner endorsers? · Ipseological Analyses</title>
+  <title>Did voter self-identification change after the November 2026 election? · Ipseological Analyses</title>
   <link rel="canonical" href="https://jasonjones.ninja/automated-ipseology/">
   <link rel="alternate" type="application/rss+xml" title="Ipseological Analyses RSS feed" href="https://jasonjones.ninja/automated-ipseology/feed.xml">
   <link rel="stylesheet" href="style.css">
@@ -26,7 +26,7 @@
     </div>
     <nav class="entry-nav" aria-label="Entry navigation">
       <a class="nav-button" href="2026-11-18/">First</a>
-<a class="nav-button" href="2026-12-23/">Previous</a>
+<a class="nav-button" href="2026-12-24/">Previous</a>
 <span class="nav-button disabled" aria-disabled="true">Next</span>
 <span class="nav-button disabled" aria-disabled="true">Last</span>
     </nav>
@@ -36,298 +36,352 @@
     <article class="entry">
       <header class="article-header">
         <p class="kicker">A daily study of the self</p>
-        <h1>How old are student and homeowner endorsers?</h1>
+        <h1>Did voter self-identification change after the November 2026 election?</h1>
       </header>
 
       <figure class="hero-figure">
-        <img class="visualization" src="2026-12-24/visualization.png" alt="Cumulative step chart of age in years. The solid student line rises at younger ages than the dashed homeowner line. The largest gap is at age 32, where 51.7% of student endorsers and 12.8% of homeowner endorsers are that age or younger." width="1440" height="919">
-        <figcaption>Cumulative step chart of age in years. The solid student line rises at younger ages than the dashed homeowner line. The largest gap is at age 32, where 51.7% of student endorsers and 12.8% of homeowner endorsers are that age or younger.</figcaption>
+        <img class="visualization" src="2026-12-25/visualization.png" alt="Dot chart of weekly Yes rates for the voter survey item before and after November 3, 2026. Rates cluster near 80% on both sides, and the first post-election dot is lower and covers only three recorded days. A dashed line marks Election Day, and shaded bands show two gaps with no survey records." width="1440" height="998">
+        <figcaption>Dot chart of weekly Yes rates for the voter survey item before and after November 3, 2026. Rates cluster near 80% on both sides, and the first post-election dot is lower and covers only three recorded days. A dashed line marks Election Day, and shaded bands show two gaps with no survey records.</figcaption>
       </figure>
 
       <div class="article-body">
-        <p>In Ipseity Daily, people who said “Yes” to <em>student</em> tended to be younger than people who said “Yes” to <em>homeowner</em>. The average age was 34.4 years for student endorsers and 46.2 years for homeowner endorsers. The two age distributions still overlapped. Putting them on the same chart shows where they differed most and how much the answer depends on which ages you compare.</p>
-<h2>Whose ages went into the comparison</h2>
-<p>Ipseity Daily asks American adults whether words or phrases describe them on the day they take the survey. This analysis uses its CC BY 4.0 snapshot of 848,845 signifier answers from July 8, 2025, through December 23, 2026. The two groups come from Yes answers to the survey items <em>student</em> and <em>homeowner</em>. In particular, student endorsement is a response to the self-description question. Signifiers are assigned in sets, and people can skip items, so each group was built from recorded Yes answers to its own item.</p>
-<p>There were 1,167 student Yes answers and 5,327 homeowner Yes answers. Age was missing from 1 student Yes and 3 homeowner Yes answers. Together, the two items supplied 6,490 Yes answers with an age, spanning 6,132 respondent-days and 3,404 distinct respondents. A respondent-day counts a person once on a survey date, even if they answered both items that day.</p>
-<p>Some people took the survey repeatedly. To give each person the same weight within a group, I kept their first Yes answer with a recorded age for that item. That yielded 904 student endorsers and 2,785 homeowner endorsers. Among them, 285 contributed to both groups, each with an age from the date of their first eligible Yes for that item.</p>
-<h2>Reading the two age distributions</h2>
-<p>The chart uses cumulative shares. Pick an age on the horizontal axis and read up to either line. Its height tells you what share of that group was that age or younger. The student line rises earlier, so it reaches the halfway mark at a younger age. The median was 32 for student endorsers and 45 for homeowner endorsers.</p>
-<p>The middle half of student ages ran from 24 to 42 years, compared with 37 to 55 years among homeowner endorsers. Their standard deviations, which describe how spread out the ages are around each average, were similar at 12.7 and 12.4 years, respectively. The overlap in the middle ranges shows that knowing someone’s group gives only a rough guide to their age.</p>
-<h2>Three ways to test for a difference</h2>
-<p>I used 9,999 bootstrap samples to estimate how much each comparison might vary. Each sample drew respondents with replacement from the combined group. When a person belonged to both groups, their ages traveled together whenever they were drawn. The tests use the variation in these resampled differences to judge how unusual the observed differences would be under their respective null hypotheses.</p>
-<ul>
-<li><strong>Compare the averages.</strong> Homeowner endorsers were 11.8 years older on average, with a 95% confidence interval of 10.9 to 12.7 years. This test asks whether the two groups could have the same mean age.</li>
-<li><strong>Compare age ranks.</strong> Draw a recorded age at random from each group and give ties half credit. The estimated chance that the homeowner age was higher was 75.6%, with a 95% confidence interval of 73.8% to 77.4%. This test uses the order of the ages and compares that chance with 50%.</li>
-<li><strong>Compare the full curves.</strong> This test looks for the widest vertical separation anywhere on the chart. The observed gap was largest at age 32, where 51.7% of student endorsers and 12.8% of homeowner endorsers were that age or younger. The gap was 38.9 percentage points, with a 95% confidence interval of 34.6 to 43.2 points for the largest gap across ages.</li>
-</ul>
-<p>All three comparisons yielded a p-value of 0.0003 after the Holm adjustment, which accounts for running several tests. That was the smallest adjusted value the resampling procedure could report with this many draws. The intervals show the size of the differences that the data support under the respondent resampling design.</p>
-<h2>What the comparison covers</h2>
-<p>People who took the survey more often had more chances to endorse an item, even though each person counted once per group. Who was offered each item and when could also affect the age profiles. The curves pool ages recorded at endorsement across the full date range.</p>
-<p>The results describe the adults who took part and endorsed these items. They show how age and self-description went together in this survey. Estimating the age distributions of all U.S. students or homeowners would require a sample designed to represent those populations.</p>
+        <p>About four in five answers to the Ipseity Daily item “voter” were Yes, both before and after the November 3, 2026 election. The observed rate was 81.2% before the election and 80.5% afterward. The full comparison offers little evidence of a sustained shift. The first post-election week had the lowest plotted rate and also had the largest gap in survey coverage.</p>
+<h2>What counted as an answer</h2>
+<p>Ipseity Daily asks American adults whether particular words or phrases describe them that day. Here, endorsement means answering Yes to “voter.” People can describe themselves as voters even in elections they sit out. Establishing turnout would require information about who cast a ballot. The analysis includes only recorded answers to “voter,” since people can receive different sets of items or skip an item.</p>
+<p>I compared the seven weeks before Election Day, September 15 through November 2, with the seven weeks after it, November 4 through December 22. Election Day itself had 20 “voter” answers. I left it out because the start date is the finest timing information available, and the answers could have come before or after the results.</p>
+<p>Each answer came from one respondent on one date, so the 1,836 answers were also 1,836 respondent-days. The earlier period contributed 997 answers from 723 respondents and the later period contributed 839 answers from 713 respondents. Across both periods there were 1,288 distinct respondents, including 148 who answered in both. The percentages describe the share of Yes answers across those respondent-days. In estimating uncertainty, I accounted for answers from the same person on different dates and for answers from different people on the same date.</p>
+<h2>The first week was only partly observed</h2>
+<p>In the figure, each dot pools the recorded answers in a seven-day block. The shaded bands mark November 7–11 and November 17–19, when the dataset contains no survey records at all. These eight missing dates resulted from code errors in Ipseity Daily that were subsequently fixed. The analysis leaves those dates blank. There were 49 observed dates before the election and 41 afterward.</p>
+<p>The first dot after Election Day is based on 62 answers from the three observed dates that week. On those dates, 72.6% of answers were Yes. The next weekly dot, based on the next available dates, was 82.4%, within the range seen before the election. The lower first reading could reflect a brief change in self-description or differences in who answered on the observed dates. The gap makes it difficult to tell whether the lower rate persisted into the missing dates.</p>
+<h2>How much change is consistent with the data?</h2>
+<p>The missing dates left a different mix of weekdays in the two periods. After adjusting for the day of the week, I estimated that the endorsement rate was 0.7 percentage points lower after Election Day. The 95% confidence interval ran from a decline of 4.4 percentage points to an increase of 3.0 points. The data are compatible with a decline, little change, or a modest increase across the period.</p>
+<p>An average over several weeks can obscure a short-lived change. To look for a change at the election boundary, I also fit a straight-line trend on each side and compared where those lines met the election date. The estimated change was an increase of 0.5 percentage points, with a 95% confidence interval from a decline of 9.0 points to an increase of 10.1 points. This estimate depends on how well straight lines describe the weeks on either side. Its wider interval leaves room for a meaningful change near Election Day in either direction.</p>
+<p>The set of people answering “voter” could change from date to date as different people participated or received the item. Some people answered repeatedly, and their eligible answers each contribute to the rate. A difference across periods can reflect the mix of people who answered as well as changes in how people described themselves. Generalizing to all U.S. adults would require knowing how well the people surveyed represent that population.</p>
+<p>The election provides a clear date for the comparison. To attribute any difference to the election itself would require a credible estimate of what the same group would have reported over those weeks without the election. Here, the average rate among observed answers stayed near its pre-election level. The lower reading immediately afterward describes the days the survey captured, while the gaps leave open what happened during the rest of that week.</p>
       </div>
 
       <details class="analysis-code">
         <summary>Read the complete R analysis</summary>
         <div class="code-tools">
-          <a class="download-link" href="2026-12-24/analysis.R" download>Download analysis.R</a>
+          <a class="download-link" href="2026-12-25/analysis.R" download>Download analysis.R</a>
         </div>
-        <pre><code>suppressPackageStartupMessages(library(tidyverse))
+        <pre><code>library(tidyverse)
+library(sandwich)
+
+Sys.setenv(TZ = &quot;UTC&quot;)
 
 data_path &lt;- Sys.getenv(&quot;IPSEITY_DATA_PATH&quot;, &quot;data/ipseity.csv.gz&quot;)
+election_date &lt;- as.Date(&quot;2026-11-03&quot;)
+window_days &lt;- 49L
+confidence &lt;- 0.95
+min_responses &lt;- 50L
+min_respondents &lt;- 20L
+
 responses &lt;- read_csv(
   data_path,
   col_types = cols_only(
     endorsed = col_integer(),
     signifier = col_character(),
-    observation_date = col_date(),
-    hashed_respondent_id = col_character(),
-    age = col_double()
+    observation_date = col_date(&quot;%Y-%m-%d&quot;),
+    hashed_respondent_id = col_character()
   ),
   progress = FALSE
 )
-stopifnot(nrow(problems(responses)) == 0L)
 
-signifiers &lt;- c(&quot;student&quot;, &quot;homeowner&quot;)
-answered &lt;- responses |&gt; filter(signifier %in% signifiers)
-yes_answers &lt;- answered |&gt; filter(endorsed == 1L)
-aged_yes &lt;- yes_answers |&gt; filter(!is.na(age))
-
-count_units &lt;- function(data) {
-  tibble(
-    observations = nrow(data),
-    respondent_days = n_distinct(data$hashed_respondent_id, data$observation_date),
-    respondents = n_distinct(data$hashed_respondent_id)
-  )
-}
-
-# Use the first age recorded at a Yes answer within each respondent and signifier.
-first_ages &lt;- aged_yes |&gt;
-  arrange(observation_date) |&gt;
-  distinct(hashed_respondent_id, signifier, .keep_all = TRUE)
-
-# Keep both ages on the same row when a respondent belongs to both groups.
-respondent_ages &lt;- first_ages |&gt;
-  select(hashed_respondent_id, signifier, age) |&gt;
-  pivot_wider(names_from = signifier, values_from = age) |&gt;
-  arrange(hashed_respondent_id)
-overlap &lt;- sum(!is.na(respondent_ages$student) &amp; !is.na(respondent_ages$homeowner))
-
-age_summary &lt;- first_ages |&gt;
-  group_by(signifier) |&gt;
-  summarize(
-    respondents = n(),
-    mean = mean(age),
-    sd = sd(age),
-    median = median(age),
-    q1 = quantile(age, 0.25),
-    q3 = quantile(age, 0.75),
-    .groups = &quot;drop&quot;
-  )
-
-age_grid &lt;- sort(unique(first_ages$age))
-student_index &lt;- match(respondent_ages$student, age_grid, nomatch = 0L)
-homeowner_index &lt;- match(respondent_ages$homeowner, age_grid, nomatch = 0L)
-
-compare_ages &lt;- function(student_indices, homeowner_indices) {
-  # tabulate() ignores zeros, which represent respondents absent from a group.
-  student_counts &lt;- tabulate(student_indices, nbins = length(age_grid))
-  homeowner_counts &lt;- tabulate(homeowner_indices, nbins = length(age_grid))
-  student_share &lt;- student_counts / sum(student_counts)
-  homeowner_share &lt;- homeowner_counts / sum(homeowner_counts)
-  student_cdf &lt;- cumsum(student_share)
-  homeowner_cdf &lt;- cumsum(homeowner_share)
-
-  list(
-    mean_difference = sum(age_grid * (homeowner_share - student_share)),
-    # The homeowner is older than a random student, with half credit for ties.
-    rank_probability = sum(homeowner_share * (student_cdf - student_share / 2)),
-    cdf_difference = student_cdf - homeowner_cdf,
-    student_cdf = student_cdf,
-    homeowner_cdf = homeowner_cdf
-  )
-}
-
-observed &lt;- compare_ages(student_index, homeowner_index)
-gap_index &lt;- which.max(abs(observed$cdf_difference))
-observed_gap &lt;- abs(observed$cdf_difference[gap_index])
-
-# Resample respondents from the union of the two groups. Center the bootstrap
-# differences at the observed values to estimate the null variation for each test.
-set.seed(20261224, kind = &quot;Mersenne-Twister&quot;, normal.kind = &quot;Inversion&quot;, sample.kind = &quot;Rejection&quot;)
-replicates &lt;- 9999L
-respondents &lt;- nrow(respondent_ages)
-bootstrap_errors &lt;- replicate(replicates, {
-  sampled &lt;- sample.int(respondents, size = respondents, replace = TRUE)
-  estimate &lt;- compare_ages(student_index[sampled], homeowner_index[sampled])
-  c(
-    mean = estimate$mean_difference - observed$mean_difference,
-    rank = estimate$rank_probability - observed$rank_probability,
-    gap = max(abs(estimate$cdf_difference - observed$cdf_difference))
-  )
-})
-
-confidence &lt;- 0.95
-tail_probability &lt;- (1 - confidence) / 2
-basic_interval &lt;- function(estimate, errors) {
-  estimate - quantile(errors, c(1 - tail_probability, tail_probability), names = FALSE)
-}
-
-mean_ci &lt;- basic_interval(observed$mean_difference, bootstrap_errors[&quot;mean&quot;, ])
-rank_ci &lt;- basic_interval(observed$rank_probability, bootstrap_errors[&quot;rank&quot;, ])
-gap_radius &lt;- quantile(bootstrap_errors[&quot;gap&quot;, ], confidence, names = FALSE)
-# A simultaneous band for the CDF difference also bounds its maximum absolute gap.
-gap_ci &lt;- c(max(0, observed_gap - gap_radius), min(1, observed_gap + gap_radius))
-
-null_thresholds &lt;- c(
-  mean = abs(observed$mean_difference),
-  rank = abs(observed$rank_probability - 0.5),
-  gap = observed_gap
-)
-exceedances &lt;- rowSums(sweep(abs(bootstrap_errors), 1L, null_thresholds, FUN = &quot;&gt;=&quot;))
-p_values &lt;- (exceedances + 1) / (replicates + 1)
-adjusted &lt;- p.adjust(p_values, method = &quot;holm&quot;)
-
-format_count &lt;- function(x) {
-  format(x, big.mark = &quot;,&quot;, trim = TRUE, scientific = FALSE)
-}
-
-coverage_line &lt;- function(label, data) {
-  units &lt;- count_units(data)
-  sprintf(
-    &quot;%s: %s response observations; %s respondent-days; %s unique respondents.&quot;,
-    label, format_count(units$observations), format_count(units$respondent_days),
-    format_count(units$respondents)
-  )
-}
-
-group_lines &lt;- vapply(signifiers, function(item) {
-  all_item &lt;- answered |&gt; filter(signifier == item)
-  yes_item &lt;- yes_answers |&gt; filter(signifier == item)
-  aged_item &lt;- aged_yes |&gt; filter(signifier == item)
-  retained_item &lt;- first_ages |&gt; filter(signifier == item)
-  summary &lt;- age_summary |&gt; filter(signifier == item)
-  label &lt;- str_to_sentence(item)
-  paste(
-    coverage_line(paste(label, &quot;all answered&quot;), all_item),
-    coverage_line(paste(label, &quot;Yes&quot;), yes_item),
-    coverage_line(paste(label, &quot;Yes with age&quot;), aged_item),
-    coverage_line(paste(label, &quot;retained age observations&quot;), retained_item),
-    sprintf(&quot;%s Yes answers missing age: %s.&quot;, label, format_count(nrow(yes_item) - nrow(aged_item))),
-    sprintf(
-      &quot;%s age in years (n = %s): mean %.1f; SD %.1f; median %g; Q1 %g; Q3 %g.&quot;,
-      label, format_count(summary$respondents), summary$mean, summary$sd,
-      summary$median, summary$q1, summary$q3
-    ),
-    sep = &quot;\n&quot;
-  )
-}, character(1))
-
-results &lt;- c(
-  &quot;Source: Ipseity Daily, CC BY 4.0.&quot;,
-  sprintf(
-    &quot;Snapshot: %s response observations from %s through %s.&quot;,
-    format_count(nrow(responses)), min(responses$observation_date), max(responses$observation_date)
-  ),
-  &quot;Unit: first Yes with a recorded age per respondent per signifier.&quot;,
-  &quot;&quot;,
-  group_lines,
-  &quot;&quot;,
-  coverage_line(&quot;Either signifier, Yes with age&quot;, aged_yes),
-  coverage_line(&quot;Either signifier, retained age observations&quot;, first_ages),
-  sprintf(&quot;Respondents with a retained age in both groups: %s.&quot;, format_count(overlap)),
-  &quot;&quot;,
-  sprintf(
-    &quot;%s respondent bootstrap replicates; %.0f%% confidence intervals; %s tests with Holm adjustment.&quot;,
-    format_count(replicates), 100 * confidence, length(p_values)
-  ),
-  sprintf(
-    &quot;Mean difference (homeowner minus student): %.1f years (%.0f%% CI %.1f to %.1f); p = %.4f; adjusted p = %.4f.&quot;,
-    observed$mean_difference, 100 * confidence, mean_ci[1], mean_ci[2], p_values[&quot;mean&quot;], adjusted[&quot;mean&quot;]
-  ),
-  sprintf(
-    paste(
-      &quot;Probability that a randomly drawn homeowner endorser is older than a randomly drawn student&quot;,
-      &quot;endorser, with ties counting half: %.1f%% (%.0f%% CI %.1f%% to %.1f%%);&quot;,
-      &quot;null 50%%; p = %.4f; adjusted p = %.4f.&quot;
-    ),
-    100 * observed$rank_probability, 100 * confidence, 100 * rank_ci[1], 100 * rank_ci[2],
-    p_values[&quot;rank&quot;], adjusted[&quot;rank&quot;]
-  ),
-  sprintf(
-    paste(
-      &quot;Largest absolute cumulative gap: %.1f percentage points (%.0f%% CI %.1f to %.1f), at age %g.&quot;,
-      &quot;At or below this age: %.1f%% of student endorsers and %.1f%% of homeowner endorsers.&quot;,
-      &quot;Omnibus p = %.4f; adjusted p = %.4f.&quot;
-    ),
-    100 * observed_gap, 100 * confidence, 100 * gap_ci[1], 100 * gap_ci[2], age_grid[gap_index],
-    100 * observed$student_cdf[gap_index], 100 * observed$homeowner_cdf[gap_index],
-    p_values[&quot;gap&quot;], adjusted[&quot;gap&quot;]
-  ),
-  sprintf(
-    &quot;Bootstrap replicates at least as extreme as observed: mean %s; rank %s; cumulative gap %s.&quot;,
-    format_count(exceedances[&quot;mean&quot;]), format_count(exceedances[&quot;rank&quot;]), format_count(exceedances[&quot;gap&quot;])
-  )
+stopifnot(
+  nrow(problems(responses)) == 0L,
+  nrow(responses) == 850446L,
+  !anyNA(responses$observation_date),
+  max(responses$observation_date) == as.Date(&quot;2026-12-24&quot;)
 )
 
-plot_ages &lt;- c(min(age_grid) - 1, age_grid, max(age_grid) + 1)
-plot_data &lt;- bind_rows(
-  tibble(age = plot_ages, cumulative_share = c(0, observed$student_cdf, 1), group = &quot;Student&quot;),
-  tibble(age = plot_ages, cumulative_share = c(0, observed$homeowner_cdf, 1), group = &quot;Homeowner&quot;)
+calendar &lt;- tibble(
+  days_from_election = seq.int(-window_days, window_days),
+  observation_date = election_date + days_from_election
 ) |&gt;
-  mutate(group = factor(group, levels = c(&quot;Student&quot;, &quot;Homeowner&quot;)))
+  mutate(
+    post = as.integer(days_from_election &gt; 0L),
+    weeks_from_election = days_from_election / 7,
+    weekday = factor(format(observation_date, &quot;%u&quot;), levels = 1:7),
+    week = sign(days_from_election) * ceiling(abs(weeks_from_election)),
+    survey_present = observation_date %in% responses$observation_date,
+    gap_id = cumsum(survey_present)
+  )
 
-figure &lt;- ggplot(plot_data, aes(age, cumulative_share, colour = group, linetype = group)) +
-  geom_step(linewidth = 1.05) +
-  scale_colour_manual(values = c(Student = &quot;#08747C&quot;, Homeowner = &quot;#A74419&quot;)) +
-  scale_linetype_manual(values = c(Student = &quot;solid&quot;, Homeowner = &quot;dashed&quot;)) +
-  scale_x_continuous(breaks = scales::breaks_width(10), expand = expansion(mult = 0.015)) +
+voter &lt;- responses |&gt;
+  filter(signifier == &quot;voter&quot;) |&gt;
+  inner_join(calendar, by = &quot;observation_date&quot;)
+
+# The canonical key gives one voter answer per responding person and date.
+stopifnot(
+  all(voter$endorsed %in% 0:1),
+  !anyNA(voter$hashed_respondent_id),
+  anyDuplicated(voter[c(&quot;hashed_respondent_id&quot;, &quot;observation_date&quot;)]) == 0L
+)
+
+comparison &lt;- voter |&gt;
+  filter(days_from_election != 0L)
+
+summarize_answers &lt;- function(data) {
+  data |&gt;
+    summarize(
+      responses = n(),
+      respondents = n_distinct(hashed_respondent_id),
+      dates = n_distinct(observation_date),
+      yes = sum(endorsed),
+      rate = mean(endorsed),
+      .groups = &quot;drop&quot;
+    )
+}
+
+periods &lt;- comparison |&gt;
+  group_by(post) |&gt;
+  summarize_answers()
+
+stopifnot(
+  identical(periods$post, 0:1),
+  all(periods$responses &gt;= min_responses),
+  all(periods$respondents &gt;= min_respondents)
+)
+
+coverage &lt;- calendar |&gt;
+  filter(days_from_election != 0L) |&gt;
+  group_by(post) |&gt;
+  summarize(
+    start = min(observation_date),
+    end = max(observation_date),
+    survey_dates = sum(survey_present),
+    no_survey = sum(!survey_present),
+    .groups = &quot;drop&quot;
+  ) |&gt;
+  left_join(select(periods, post, dates), by = &quot;post&quot;) |&gt;
+  mutate(no_voter_with_survey = survey_dates - dates)
+
+gaps &lt;- calendar |&gt;
+  filter(!survey_present) |&gt;
+  group_by(gap_id) |&gt;
+  summarize(start = min(observation_date), end = max(observation_date),
+            .groups = &quot;drop&quot;)
+
+on_election_day &lt;- voter |&gt;
+  filter(days_from_election == 0L)
+
+repeats &lt;- comparison |&gt;
+  group_by(hashed_respondent_id) |&gt;
+  summarize(answer_dates = n(), both_periods = n_distinct(post) == 2L,
+            .groups = &quot;drop&quot;)
+
+# A linear probability model expresses the contrast in percentage points.
+# Two-way clustering allows dependence within a respondent and within a date.
+# Respondent-date intersections are singletons for this signifier.
+estimate_change &lt;- function(formula, data, confidence) {
+  model &lt;- lm(formula, data = data, na.action = na.fail)
+  variance &lt;- vcovCL(
+    model,
+    cluster = data[c(&quot;hashed_respondent_id&quot;, &quot;observation_date&quot;)],
+    type = &quot;HC1&quot;,
+    multi0 = TRUE
+  )
+  df &lt;- min(n_distinct(data$hashed_respondent_id),
+            n_distinct(data$observation_date)) - 1L
+  estimate &lt;- unname(coef(model)[&quot;post&quot;])
+  standard_error &lt;- unname(sqrt(variance[&quot;post&quot;, &quot;post&quot;]))
+  stopifnot(is.finite(estimate), is.finite(standard_error))
+  margin &lt;- qt((1 + confidence) / 2, df) * standard_error
+
+  tibble(
+    estimate = estimate,
+    lower = estimate - margin,
+    upper = estimate + margin,
+    df = df
+  )
+}
+
+period_change &lt;- estimate_change(
+  endorsed ~ post + weekday, comparison, confidence
+)
+
+# Separate straight-line trends let the estimated level change at the
+# election differ from the average difference between the two periods.
+level_change &lt;- estimate_change(
+  endorsed ~ post * weeks_from_election + weekday, comparison, confidence
+)
+
+weekly &lt;- comparison |&gt;
+  group_by(week, post) |&gt;
+  summarize(
+    date = as.Date(mean(as.numeric(observation_date)), origin = &quot;1970-01-01&quot;),
+    responses = n(),
+    respondents = n_distinct(hashed_respondent_id),
+    dates = n_distinct(observation_date),
+    rate = mean(endorsed),
+    .groups = &quot;drop&quot;
+  ) |&gt;
+  mutate(
+    week_start = election_date + if_else(
+      week &lt; 0, 7 * week, 7 * (week - 1) + 1
+    ),
+    week_end = week_start + 6,
+    period = factor(post, levels = 0:1, labels = c(&quot;Before&quot;, &quot;After&quot;))
+  ) |&gt;
+  filter(responses &gt;= min_responses, respondents &gt;= min_respondents)
+
+pct &lt;- function(x) sprintf(&quot;%.1f%%&quot;, 100 * x)
+pp &lt;- function(x) sprintf(&quot;%+.1f&quot;, 100 * x)
+
+describe_change &lt;- function(label, estimate) {
+  sprintf(
+    &quot;%s: %s percentage points (%s CI %s to %s; t df = %d)&quot;,
+    label, pp(estimate$estimate), pct(confidence),
+    pp(estimate$lower), pp(estimate$upper), estimate$df
+  )
+}
+
+describe_period &lt;- function(index, label) {
+  row &lt;- periods[index, ]
+  period_dates &lt;- coverage[index, ]
+  sprintf(
+    paste0(
+      &quot;%s (%s to %s): %d calendar dates, %d survey dates, %d voter dates, &quot;,
+      &quot;%d dates with no survey records, %d survey dates without voter answers; &quot;,
+      &quot;%d Yes, %d voter answers, %d respondent-days, %d unique respondents; &quot;,
+      &quot;%s Yes&quot;
+    ),
+    label, format(period_dates$start), format(period_dates$end), window_days,
+    period_dates$survey_dates, row$dates, period_dates$no_survey,
+    period_dates$no_voter_with_survey, row$yes, row$responses,
+    row$responses, row$respondents, pct(row$rate)
+  )
+}
+
+writeLines(
+  c(
+    &quot;Voter self-identification around the 2026 election&quot;,
+    sprintf(
+      &quot;Canonical snapshot: %d response observations across all signifiers, through %s&quot;,
+      nrow(responses), format(max(responses$observation_date))
+    ),
+    sprintf(&quot;Election date: %s&quot;, format(election_date)),
+    sprintf(&quot;Calendar window on each side: %d days (%d weeks)&quot;,
+            window_days, window_days / 7),
+    sprintf(&quot;Minimum for interpreting a weekly rate: %d answers and %d respondents&quot;,
+            min_responses, min_respondents),
+    sprintf(
+      &quot;Election Day (excluded): %d voter answers, %d respondent-days, %d unique respondents&quot;,
+      nrow(on_election_day), nrow(on_election_day),
+      n_distinct(on_election_day$hashed_respondent_id)
+    ),
+    describe_period(1L, &quot;Before&quot;),
+    describe_period(2L, &quot;After&quot;),
+    sprintf(
+      paste0(
+        &quot;Combined comparison: %d voter answers, %d respondent-days, &quot;,
+        &quot;%d unique respondents across %d voter dates&quot;
+      ),
+      nrow(comparison), nrow(comparison), nrow(repeats), sum(periods$dates)
+    ),
+    sprintf(
+      &quot;Repeat participation: %d respondents answered on multiple dates; %d answered in both periods&quot;,
+      sum(repeats$answer_dates &gt; 1L), sum(repeats$both_periods)
+    ),
+    sprintf(&quot;Dates with no survey records in the comparison: %d&quot;,
+            sum(coverage$no_survey)),
+    sprintf(&quot;Gaps without any survey records: %s to %s inclusive&quot;,
+            format(gaps$start), format(gaps$end)),
+    describe_change(&quot;Weekday-adjusted period difference (after minus before)&quot;,
+                    period_change),
+    describe_change(&quot;Weekday-adjusted level change at election with separate linear trends&quot;,
+                    level_change),
+    &quot;&quot;,
+    &quot;Weekly rates plotted (calendar start to end, observed dates, answers, respondents, Yes rate):&quot;,
+    sprintf(
+      &quot;%s to %s | %d dates | %d answers | %d respondents | %s&quot;,
+      format(weekly$week_start), format(weekly$week_end), weekly$dates,
+      weekly$responses, weekly$respondents, pct(weekly$rate)
+    )
+  ),
+  &quot;results.txt&quot;
+)
+
+ink &lt;- &quot;#19283C&quot;
+muted &lt;- &quot;#45556B&quot;
+before_color &lt;- &quot;#1B5F89&quot;
+after_color &lt;- &quot;#9C4926&quot;
+
+chart &lt;- ggplot(weekly, aes(date, rate)) +
+  geom_rect(
+    data = gaps, inherit.aes = FALSE,
+    aes(xmin = start - 0.5, xmax = end + 0.5, ymin = -Inf, ymax = Inf),
+    fill = &quot;#E5E8EF&quot;
+  ) +
+  geom_vline(xintercept = election_date, color = muted,
+             linewidth = 0.55, linetype = &quot;22&quot;) +
+  geom_point(aes(color = period, shape = period), size = 3.6) +
+  annotate(
+    &quot;text&quot;, x = election_date - 24, y = 0.96, label = &quot;Before election&quot;,
+    size = 4.15, color = before_color, fontface = &quot;bold&quot;
+  ) +
+  annotate(
+    &quot;text&quot;, x = election_date + 30, y = 0.96, label = &quot;After election&quot;,
+    size = 4.15, color = after_color, fontface = &quot;bold&quot;
+  ) +
+  scale_color_manual(values = c(Before = before_color, After = after_color)) +
+  scale_shape_manual(values = c(Before = 16, After = 18)) +
+  scale_x_date(
+    limits = range(calendar$observation_date),
+    breaks = election_date + c(-49, -28, 0, 21, 49),
+    date_labels = &quot;%b %d&quot;,
+    expand = expansion(add = 2)
+  ) +
   scale_y_continuous(
-    breaks = seq(0, 1, by = 0.25),
-    labels = scales::label_percent(),
-    expand = expansion(mult = c(0.025, 0.04))
+    breaks = seq(0.6, 1, 0.1),
+    labels = scales::label_percent(accuracy = 1),
+    expand = expansion(mult = c(0, 0.035))
   ) +
+  coord_cartesian(ylim = c(0.6, 1)) +
   labs(
-    title = &quot;Age of student and homeowner endorsers&quot;,
-    subtitle = &quot;Share of each group at or below a given age&quot;,
-    x = &quot;Age (years)&quot;,
-    y = &quot;Cumulative share&quot;,
-    colour = NULL,
-    linetype = NULL
+    title = &quot;Who said “voter” described them?&quot;,
+    subtitle = paste(
+      &quot;Dots show the share of Yes answers in each week.&quot;,
+      &quot;Shaded dates have no survey records.&quot;, sep = &quot;\n&quot;
+    ),
+    x = &quot;Survey date in 2026&quot;,
+    y = &quot;Share answering Yes&quot;,
+    caption = &quot;The dashed line marks Election Day, which is excluded from the weekly rates.&quot;
   ) +
-  theme_minimal(base_size = 14, base_family = &quot;sans&quot;) +
+  theme_minimal(base_size = 13) +
   theme(
-    plot.title = element_text(face = &quot;bold&quot;, size = 19, colour = &quot;#14252B&quot;),
-    plot.subtitle = element_text(size = 14, colour = &quot;#394950&quot;, margin = margin(t = 5)),
-    plot.title.position = &quot;plot&quot;,
-    plot.margin = margin(14, 19, 12, 14),
-    legend.position = &quot;top&quot;,
-    legend.justification = &quot;left&quot;,
-    legend.key.width = grid::unit(34, &quot;pt&quot;),
-    legend.margin = margin(t = 5, b = 4),
-    axis.title.x = element_text(margin = margin(t = 8)),
-    axis.title.y = element_text(margin = margin(r = 8)),
-    axis.text = element_text(colour = &quot;#394950&quot;),
+    legend.position = &quot;none&quot;,
     panel.grid.minor = element_blank(),
     panel.grid.major.x = element_blank(),
-    panel.grid.major.y = element_line(colour = &quot;#DEE5E7&quot;, linewidth = 0.4)
+    panel.grid.major.y = element_line(color = &quot;#DCE2EA&quot;, linewidth = 0.4),
+    axis.text = element_text(color = muted, size = 12),
+    axis.title = element_text(color = ink, face = &quot;bold&quot;, size = 12),
+    axis.title.x = element_text(margin = margin(t = 11)),
+    axis.title.y = element_text(margin = margin(r = 11)),
+    plot.title.position = &quot;plot&quot;,
+    plot.title = element_text(color = ink, face = &quot;bold&quot;, size = 23),
+    plot.subtitle = element_text(color = muted, size = 13, margin = margin(b = 14),
+                                 lineheight = 1.15),
+    plot.caption.position = &quot;plot&quot;,
+    plot.caption = element_text(color = muted, size = 10.5, hjust = 0,
+                                margin = margin(t = 13)),
+    plot.margin = margin(20, 22, 16, 20)
   )
 
-ggsave(
-  &quot;visualization.png&quot;, plot = figure, device = grDevices::png, type = &quot;cairo&quot;,
-  width = 7.2, height = 4.6, units = &quot;in&quot;, dpi = 200, bg = &quot;white&quot;
-)
-writeLines(results, &quot;results.txt&quot;)
+ggsave(&quot;visualization.png&quot;, chart, width = 7.5, height = 5.2, dpi = 192,
+       bg = &quot;white&quot;)
 </code></pre>
       </details>
 
-      <p class="byline">Written by <span>gpt-6.2-sol</span> on <time datetime="2026-12-24">2026-12-24</time></p>
+      <p class="byline">Written by <span>gpt-6.2-sol</span> on <time datetime="2026-12-25">2026-12-25</time></p>
 
       <section class="research-prompt" aria-labelledby="prompt-heading">
         <h2 id="prompt-heading">Original research prompt</h2>
-        <p>In the same plot, show the Age distribution for student endorsers and homeowner endorsers. Report summary statistics and the results of multiple ways of testing for differences between these distributions.</p>
+        <p>Determine what effects if any the November 3, 2026 election had on voter endorsement rate. Acknowledge that some days are completely missing data. These are due to code errors within Ipseity Daily that were subsequently fixed.</p>
       </section>
 
-      <p class="dataset-note">Dataset SHA-256: <code>baae1a5d9d095a859020388358b8306e235aa3559209fa45f84243293bc94239</code></p>
+      <p class="dataset-note">Dataset SHA-256: <code>dcae0e194e6776505d20c0a87dee7e7e88c66ec92d00efd0fdcd317248a60fcc</code></p>
     </article>
   </main>
 

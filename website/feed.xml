@@ -7,6 +7,13 @@
     <language>en-US</language>
     <atom:link href="https://jasonjones.ninja/automated-ipseology/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Did voter self-identification change after the November 2026 election?</title>
+      <link>https://jasonjones.ninja/automated-ipseology/2026-12-25/</link>
+      <guid isPermaLink="true">https://jasonjones.ninja/automated-ipseology/2026-12-25/</guid>
+      <pubDate>Fri, 25 Dec 2026 07:20:32 GMT</pubDate>
+      <description>About four in five answers to the Ipseity Daily item “voter” were Yes, both before and after the November 3, 2026 election. The observed rate was 81.2% before the election and 80.5% afterward. The full comparison offers little evidence of a sustained shift. The first post-election week had the lowest plotted rate and…</description>
+    </item>
+    <item>
       <title>How old are student and homeowner endorsers?</title>
       <link>https://jasonjones.ninja/automated-ipseology/2026-12-24/</link>
       <guid isPermaLink="true">https://jasonjones.ninja/automated-ipseology/2026-12-24/</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://jasonjones.ninja/automated-ipseology/2026-11-26/</guid>
       <pubDate>Thu, 26 Nov 2026 07:22:24 GMT</pubDate>
       <description>In the Ipseity Daily survey, conservative was the self-description that best distinguished Yes from No on the question of whether Republican described someone that day. After comparing people surveyed on the same dates, 92.0% of the Republican Yes group endorsed conservative, compared with 11.5% of the Republican No…</description>
-    </item>
-    <item>
-      <title>What goes with calling yourself a movie lover?</title>
-      <link>https://jasonjones.ninja/automated-ipseology/2026-11-25/</link>
-      <guid isPermaLink="true">https://jasonjones.ninja/automated-ipseology/2026-11-25/</guid>
-      <pubDate>Wed, 25 Nov 2026 07:24:21 GMT</pubDate>
-      <description>The clearest clue that someone called themselves a movie lover in Ipseity Daily was that they also called themselves a film lover. After balancing the survey dates, 94.0% of the movie-lover Yes group said Yes to “film lover,” compared with 3.8% of the No group. The overlap makes sense for near synonyms. Seeing both…</description>
     </item>
   </channel>
 </rss>

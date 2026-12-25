@@ -1,0 +1,31 @@
+Voter self-identification around the 2026 election
+Canonical snapshot: 850446 response observations across all signifiers, through 2026-12-24
+Election date: 2026-11-03
+Calendar window on each side: 49 days (7 weeks)
+Minimum for interpreting a weekly rate: 50 answers and 20 respondents
+Election Day (excluded): 20 voter answers, 20 respondent-days, 20 unique respondents
+Before (2026-09-15 to 2026-11-02): 49 calendar dates, 49 survey dates, 49 voter dates, 0 dates with no survey records, 0 survey dates without voter answers; 810 Yes, 997 voter answers, 997 respondent-days, 723 unique respondents; 81.2% Yes
+After (2026-11-04 to 2026-12-22): 49 calendar dates, 41 survey dates, 41 voter dates, 8 dates with no survey records, 0 survey dates without voter answers; 675 Yes, 839 voter answers, 839 respondent-days, 713 unique respondents; 80.5% Yes
+Combined comparison: 1836 voter answers, 1836 respondent-days, 1288 unique respondents across 90 voter dates
+Repeat participation: 256 respondents answered on multiple dates; 148 answered in both periods
+Dates with no survey records in the comparison: 8
+Gaps without any survey records: 2026-11-07 to 2026-11-11 inclusive
+Gaps without any survey records: 2026-11-17 to 2026-11-19 inclusive
+Weekday-adjusted period difference (after minus before): -0.7 percentage points (95.0% CI -4.4 to +3.0; t df = 89)
+Weekday-adjusted level change at election with separate linear trends: +0.5 percentage points (95.0% CI -9.0 to +10.1; t df = 89)
+
+Weekly rates plotted (calendar start to end, observed dates, answers, respondents, Yes rate):
+2026-09-15 to 2026-09-21 | 7 dates | 143 answers | 133 respondents | 81.1%
+2026-09-22 to 2026-09-28 | 7 dates | 144 answers | 134 respondents | 79.2%
+2026-09-29 to 2026-10-05 | 7 dates | 141 answers | 132 respondents | 80.1%
+2026-10-06 to 2026-10-12 | 7 dates | 139 answers | 132 respondents | 84.2%
+2026-10-13 to 2026-10-19 | 7 dates | 145 answers | 136 respondents | 80.7%
+2026-10-20 to 2026-10-26 | 7 dates | 143 answers | 131 respondents | 83.9%
+2026-10-27 to 2026-11-02 | 7 dates | 142 answers | 126 respondents | 79.6%
+2026-11-04 to 2026-11-10 | 3 dates | 62 answers | 61 respondents | 72.6%
+2026-11-11 to 2026-11-17 | 5 dates | 102 answers | 100 respondents | 82.4%
+2026-11-18 to 2026-11-24 | 5 dates | 100 answers | 92 respondents | 83.0%
+2026-11-25 to 2026-12-01 | 7 dates | 139 answers | 132 respondents | 84.2%
+2026-12-02 to 2026-12-08 | 7 dates | 145 answers | 145 respondents | 82.8%
+2026-12-09 to 2026-12-15 | 7 dates | 146 answers | 146 respondents | 76.0%
+2026-12-16 to 2026-12-22 | 7 dates | 145 answers | 145 respondents | 79.3%
