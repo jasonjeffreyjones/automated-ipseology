@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-25",
+  "dataset_manifest": "data/manifests/2026-12-26.json",
+  "dataset_rows": 852089,
+  "dataset_sha256": "7f7527292336e2c6791b0be19a7ce780241b6ed0a4c0e8970177c6be292f0feb",
+  "date": "2026-12-26",
+  "figure_alt": "Horizontal dot-and-whisker chart of the share answering Yes to both diet labels. Circles and lines show the observed shares and confidence intervals, and hollow diamonds show expected shares under independence. Vegan with vegetarian has the largest observed share and the largest gap above its expected share. Other observed shares are close to zero, with intervals extending several percentage points higher.",
+  "generated_at_utc": "2026-12-26T07:22:18.022091+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Summarize the co-endorsement probabilities of diet-related signifiers. Explain the results.",
+  "prompt_id": "6a281f2275ef2eab",
+  "prompt_line_number": 39,
+  "title": "Which diet labels do people endorse together?"
+}

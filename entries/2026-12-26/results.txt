@@ -1,0 +1,29 @@
+Co-endorsement of diet signifiers
+Snapshot dates: 2025-07-08 through 2026-12-25
+Full snapshot: 852,089 response observations, 10,913 respondent-days, 5,807 unique respondents
+Selected diet items: 4,521 response observations, 3,868 respondent-days, 2,693 unique respondents
+5 selected signifiers: gluten-free, keto, paleo, vegan, vegetarian
+10 possible pairs; 7 estimated; 3 below threshold
+Pair eligibility: at least 50 paired respondent-days and 20 respondents
+
+Pair availability across all dates (two answers per paired day):
+gluten-free + keto: 46 response observations, 23 paired days, 23 respondents (below threshold)
+gluten-free + paleo: 34 response observations, 17 paired days, 16 respondents (below threshold)
+gluten-free + vegan: 160 response observations, 80 paired days, 76 respondents
+gluten-free + vegetarian: 152 response observations, 76 paired days, 75 respondents
+keto + paleo: 58 response observations, 29 paired days, 29 respondents (below threshold)
+keto + vegan: 148 response observations, 74 paired days, 71 respondents
+keto + vegetarian: 136 response observations, 68 paired days, 68 respondents
+paleo + vegan: 144 response observations, 72 paired days, 71 respondents
+paleo + vegetarian: 132 response observations, 66 paired days, 66 respondents
+vegan + vegetarian: 388 response observations, 194 paired days, 188 respondents
+
+Estimates using one jointly answered day per respondent per pair (the earliest):
+Joint probabilities use exact binomial intervals. Fisher tests are two-sided and adjusted across the 6 testable pairs.
+gluten-free + vegan: n=76 respondents; both Yes 0.0% (95% CI 0.0% to 4.7%); same-sample Yes rates 7.9% and 3.9%; expected under independence 0.3%; Fisher p=1.00, Holm-adjusted p=1.00
+gluten-free + vegetarian: n=75 respondents; both Yes 1.3% (95% CI 0.0% to 7.2%); same-sample Yes rates 8.0% and 5.3%; expected under independence 0.4%; Fisher p=0.289, Holm-adjusted p=0.736
+keto + vegan: n=71 respondents; both Yes 1.4% (95% CI 0.0% to 7.6%); same-sample Yes rates 4.2% and 5.6%; expected under independence 0.2%; Fisher p=0.162, Holm-adjusted p=0.647
+keto + vegetarian: n=68 respondents; both Yes 1.5% (95% CI 0.0% to 7.9%); same-sample Yes rates 8.8% and 4.4%; expected under independence 0.4%; Fisher p=0.245, Holm-adjusted p=0.736
+paleo + vegan: n=71 respondents; both Yes 1.4% (95% CI 0.0% to 7.6%); same-sample Yes rates 4.2% and 4.2%; expected under independence 0.2%; Fisher p=0.123, Holm-adjusted p=0.616
+paleo + vegetarian: n=66 respondents; both Yes 0.0% (95% CI 0.0% to 5.4%); same-sample Yes rates 0.0% and 9.1%; expected under independence 0.0%; association test unavailable (an item had no variation)
+vegan + vegetarian: n=188 respondents; both Yes 3.2% (95% CI 1.2% to 6.8%); same-sample Yes rates 4.3% and 6.4%; expected under independence 0.3%; Fisher p=4.32e-07, Holm-adjusted p=2.59e-06
