@@ -7,6 +7,13 @@
     <language>en-US</language>
     <atom:link href="https://jasonjones.ninja/automated-ipseology/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Which signifiers distinguish beer lovers from wine lovers?</title>
+      <link>https://jasonjones.ninja/automated-ipseology/2026-12-27/</link>
+      <guid isPermaLink="true">https://jasonjones.ninja/automated-ipseology/2026-12-27/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:21:53 GMT</pubDate>
+      <description>The clearest distinction between beer lovers and wine lovers in these surveys was the self-description “male.” Among people who endorsed exactly one of the two drink labels on the same survey day, 73.7% of the beer-only group endorsed “male,” compared with 20.4% of the wine-only group, after accounting for the months…</description>
+    </item>
+    <item>
       <title>Which diet labels do people endorse together?</title>
       <link>https://jasonjones.ninja/automated-ipseology/2026-12-26/</link>
       <guid isPermaLink="true">https://jasonjones.ninja/automated-ipseology/2026-12-26/</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://jasonjones.ninja/automated-ipseology/2026-11-28/</guid>
       <pubDate>Sat, 28 Nov 2026 07:21:09 GMT</pubDate>
       <description>The share of Yes answers fell modestly at later visits when the analysis accounted for how often each signifier was endorsed across respondents. The decline was smaller and less clear when the analysis compared the very same signifiers within each person. That distinction matters for Ipseity Daily. A person can say…</description>
-    </item>
-    <item>
-      <title>Answers changed more often after longer gaps</title>
-      <link>https://jasonjones.ninja/automated-ipseology/2026-11-27/</link>
-      <guid isPermaLink="true">https://jasonjones.ninja/automated-ipseology/2026-11-27/</guid>
-      <pubDate>Fri, 27 Nov 2026 07:21:46 GMT</pubDate>
-      <description>When people answered the same survey question again, their answers changed slightly more often after longer gaps. In Ipseity Daily, 6.4% of comparisons made 1–7 days apart showed a change, compared with 8.8% of those made 181 days or more apart. A similar pattern appeared when comparing shorter and longer gaps for the…</description>
     </item>
   </channel>
 </rss>

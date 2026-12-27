@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-26",
+  "dataset_manifest": "data/manifests/2026-12-27.json",
+  "dataset_rows": 853746,
+  "dataset_sha256": "61ba3aabab9fd628ef4d60f5cef544341c69584c8c5fe98f7a826fc98ed4ea69",
+  "date": "2026-12-27",
+  "figure_alt": "Horizontal dot-and-interval chart of the ten largest month-adjusted gaps in signifier endorsement, measured in percentage points. Positive gaps mean higher endorsement in the beer-only group and negative gaps mean higher endorsement in the wine-only group. The gap for male is farthest from zero and its confidence interval is the only one that excludes zero. Gamer leans toward the beer-only group, while Democrat and artist lean toward the wine-only group, with intervals spanning zero.",
+  "generated_at_utc": "2026-12-27T07:21:53.339474+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Address the question: Which other signifiers most distinguish a beer lover from a wine lover.",
+  "prompt_id": "1adf9c7110785243",
+  "prompt_line_number": 41,
+  "title": "Which signifiers distinguish beer lovers from wine lovers?"
+}
