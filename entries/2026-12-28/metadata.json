@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-26",
+  "dataset_manifest": "data/manifests/2026-12-28.json",
+  "dataset_rows": 853746,
+  "dataset_sha256": "61ba3aabab9fd628ef4d60f5cef544341c69584c8c5fe98f7a826fc98ed4ea69",
+  "date": "2026-12-28",
+  "figure_alt": "Two curves show the estimated difference in the share of Yes answers relative to the median completion time. The dashed unadjusted curve and the solid curve adjusted for answer count, survey date, and signifiers both rise from shorter to longer sessions. The adjusted curve is slightly lower at longer durations. Shaded bands show pointwise confidence intervals.",
+  "generated_at_utc": "2026-12-28T07:21:23.665655+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Is time spent completing a session associated with the proportion of presented signifiers endorsed, and does the relationship persist after accounting for the number and composition of questions asked?",
+  "prompt_id": "8fb829a502dd7651",
+  "prompt_line_number": 21,
+  "title": "Do longer Ipseity Daily sessions have a higher share of Yes answers?"
+}

@@ -7,6 +7,13 @@
     <language>en-US</language>
     <atom:link href="https://jasonjones.ninja/automated-ipseology/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Do longer Ipseity Daily sessions have a higher share of Yes answers?</title>
+      <link>https://jasonjones.ninja/automated-ipseology/2026-12-28/</link>
+      <guid isPermaLink="true">https://jasonjones.ninja/automated-ipseology/2026-12-28/</guid>
+      <pubDate>Mon, 28 Dec 2026 07:21:23 GMT</pubDate>
+      <description>Longer Ipseity Daily sessions tended to have a higher share of Yes answers. Comparing the 25th and 75th percentiles of recorded completion time, the estimated Yes share was 1.59 percentage points higher at the longer duration after accounting for how many signifiers people answered, which signifiers they answered, and…</description>
+    </item>
+    <item>
       <title>Which signifiers distinguish beer lovers from wine lovers?</title>
       <link>https://jasonjones.ninja/automated-ipseology/2026-12-27/</link>
       <guid isPermaLink="true">https://jasonjones.ninja/automated-ipseology/2026-12-27/</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://jasonjones.ninja/automated-ipseology/2026-11-29/</guid>
       <pubDate>Sun, 29 Nov 2026 07:22:49 GMT</pubDate>
       <description>Among surveyed U.S. residents, people born in the United States were more likely to say that “American” described them than people born elsewhere. Both groups endorsed the label at high rates. Of the 200 words and phrases with enough responses to compare, “American” was the only one whose confidence interval stayed…</description>
-    </item>
-    <item>
-      <title>Do repeat survey participants say Yes to fewer signifiers?</title>
-      <link>https://jasonjones.ninja/automated-ipseology/2026-11-28/</link>
-      <guid isPermaLink="true">https://jasonjones.ninja/automated-ipseology/2026-11-28/</guid>
-      <pubDate>Sat, 28 Nov 2026 07:21:09 GMT</pubDate>
-      <description>The share of Yes answers fell modestly at later visits when the analysis accounted for how often each signifier was endorsed across respondents. The decline was smaller and less clear when the analysis compared the very same signifiers within each person. That distinction matters for Ipseity Daily. A person can say…</description>
     </item>
   </channel>
 </rss>

@@ -1,0 +1,46 @@
+Session completion time and signifier endorsement
+Snapshot: 853746 response observations, 10934 respondent-days, 5820 unique respondents
+Observation dates: 2025-07-08 through 2026-12-26 (519 dates)
+Timed analysis: 853355 response observations, 10929 respondent-days, 5818 unique respondents
+Excluded sessions: 5 missing duration, 0 non-finite or nonpositive duration
+Timed respondents observed on multiple dates: 1814
+Distinct signifiers in timed sessions: 707
+Median answered signifiers per timed session: 80
+Mean timed session endorsement share: 34.87%
+Timed sessions with a repeated exact answered set: 0
+Duration percentiles (1%): recorded value 98.00, 0.53x median
+Duration percentiles (5%): recorded value 115.00, 0.62x median
+Duration percentiles (25%): recorded value 148.00, 0.80x median
+Duration percentiles (50%): recorded value 186.00, 1.00x median
+Duration percentiles (75%): recorded value 251.00, 1.35x median
+Duration percentiles (95%): recorded value 454.00, 2.44x median
+Duration percentiles (99%): recorded value 799.72, 4.30x median
+Central duration analysis (1% to 99% duration quantiles, inclusive): 837146 response observations, 10722 respondent-days, 5738 unique respondents
+Unadjusted
+  25th to 75th percentile: +1.79 pp (95% CI +1.06 to +2.51)
+  25th percentile to median: +0.50 pp (95% CI -0.13 to +1.13)
+  median to 75th percentile: +1.29 pp (95% CI +0.87 to +1.70)
+  median to 95th percentile: +2.99 pp (95% CI +2.10 to +3.88)
+  5th percentile to median: +2.29 pp (95% CI +1.43 to +3.15)
+  Overall duration association: F(4, 5817) = 26.8545, p = 4.144e-22
+Adjusted for answer count and survey date
+  25th to 75th percentile: +1.70 pp (95% CI +1.06 to +2.34)
+  25th percentile to median: +0.48 pp (95% CI -0.09 to +1.05)
+  median to 75th percentile: +1.22 pp (95% CI +0.84 to +1.60)
+  median to 95th percentile: +2.82 pp (95% CI +2.00 to +3.63)
+  5th percentile to median: +2.38 pp (95% CI +1.58 to +3.18)
+  Overall duration association: F(4, 5817) = 30.1759, p = 6.868e-25
+Adjusted for answer count, survey date, and signifier
+  25th to 75th percentile: +1.59 pp (95% CI +0.98 to +2.21)
+  25th percentile to median: +0.45 pp (95% CI -0.08 to +0.98)
+  median to 75th percentile: +1.14 pp (95% CI +0.78 to +1.51)
+  median to 95th percentile: +2.68 pp (95% CI +1.92 to +3.43)
+  5th percentile to median: +2.39 pp (95% CI +1.63 to +3.16)
+  Overall duration association: F(4, 5817) = 30.3598, p = 4.819e-25
+Fully adjusted, excluding the duration tails
+  25th to 75th percentile: +1.22 pp (95% CI +0.58 to +1.86)
+  25th percentile to median: +0.66 pp (95% CI +0.14 to +1.19)
+  median to 75th percentile: +0.56 pp (95% CI +0.11 to +1.00)
+  median to 95th percentile: +2.91 pp (95% CI +2.14 to +3.67)
+  5th percentile to median: +2.82 pp (95% CI +2.11 to +3.52)
+  Overall duration association: F(4, 5737) = 40.7807, p = 9.492e-34
