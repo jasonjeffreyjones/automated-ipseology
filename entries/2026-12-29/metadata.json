@@ -1,0 +1,14 @@
+{
+  "dataset_latest_observation_date": "2026-12-26",
+  "dataset_manifest": "data/manifests/2026-12-29.json",
+  "dataset_rows": 853746,
+  "dataset_sha256": "61ba3aabab9fd628ef4d60f5cef544341c69584c8c5fe98f7a826fc98ed4ea69",
+  "date": "2026-12-29",
+  "figure_alt": "Horizontal dot-and-interval plot of 20 signifiers ordered by the size of the date-adjusted Yes-rate gap between the Democrat Yes and No groups. Points to the right of zero favor Democrat Yes, and points to the left favor Democrat No. Liberal has the largest gap at about 77 percentage points to the right. Trump supporter has the largest gap to the left, followed by Republican and conservative. All intervals stay on one side of zero.",
+  "generated_at_utc": "2026-12-29T07:21:36.021626+00:00",
+  "model": "gpt-6.2-sol",
+  "prompt": "Report the 20 signifiers that are most diagnostic of a Democrat Yes versus No. Discuss the potential meaning more than methodology.",
+  "prompt_id": "9f91008e3c6a80b4",
+  "prompt_line_number": 10,
+  "title": "The 20 signifiers that most distinguish Democrat Yes from No"
+}

@@ -1,0 +1,58 @@
+Same-day signifiers ranked by the absolute Democrat Yes minus No gap
+Rates are overlap-weighted across days with both groups represented for the item.
+Intervals are respondent-clustered and Bonferroni-adjusted across eligible items.
+
+Snapshot first date: 2025-07-08
+Snapshot last date: 2026-12-26
+Snapshot observation dates: 519
+Snapshot signifiers: 707
+Snapshot response observations: 853746
+Snapshot respondent-days: 10934
+Snapshot unique respondents: 5820
+Democrat observation dates: 519
+Democrat response observations: 10570
+Democrat respondent-days: 10570
+Democrat unique respondents: 5657
+Democrat Yes response observations: 5109
+Democrat Yes respondent-days: 5109
+Democrat Yes unique respondents: 2779
+Democrat No response observations: 5461
+Democrat No respondent-days: 5461
+Democrat No unique respondents: 3010
+Respondents recorded in both Democrat groups: 132
+Other signifiers paired on the same respondent-day: 706
+Eligible comparisons (other item) response observations: 600881
+Eligible comparisons (other item) respondent-days: 10570
+Eligible comparisons (other item) unique respondents: 5657
+Minimum paired observations per group: 50
+Minimum unique respondents per group: 20
+Eligible comparisons: 703
+Ranked signifiers reported: 20
+Simultaneous confidence level (percent): 95
+Eligible comparisons with zero estimated variance: 10
+Eligible comparisons with intervals excluding zero: 42
+Reported comparisons with intervals excluding zero: 20
+Reported gaps favoring Democrat Yes: 12
+Reported gaps favoring Democrat No: 8
+
+Rank	Signifier	Democrat Yes rate (%)	Democrat No rate (%)	Gap (pp)	Lower (pp)	Upper (pp)	Paired answers	Unique respondents	Dates	Democrat Yes answers	Democrat No answers	Democrat Yes unique respondents	Democrat No unique respondents
+1	liberal	90.2	13.4	+76.7	+68.2	+85.2	1122	924	308	526	596	438	493
+2	Never-Trumper	79.3	18.6	+60.7	+34.6	+86.8	172	165	72	83	89	78	87
+3	social liberal	76.5	19.3	+57.2	+32.8	+81.7	182	176	76	88	94	85	91
+4	anti-Trump	91.7	34.7	+57.0	+45.9	+68.0	1084	933	292	537	547	449	485
+5	Democratic Socialist	59.9	5.6	+54.3	+28.6	+80.0	183	176	74	96	87	93	83
+6	Progressive	80.8	28.1	+52.7	+40.6	+64.8	1107	919	311	537	570	454	470
+7	Trump supporter	0.0	52.0	-52.0	-74.6	-29.5	178	173	71	88	90	86	88
+8	progressive	81.8	32.0	+49.8	+26.3	+73.2	229	218	94	117	112	111	107
+9	Republican	0.8	47.9	-47.1	-53.5	-40.6	10522	5634	519	5100	5422	2773	2993
+10	conservative	5.1	52.1	-47.0	-58.4	-35.6	1052	889	296	508	544	432	462
+11	leftist	58.5	11.8	+46.7	+17.8	+75.5	151	150	60	75	76	74	76
+12	right-wing	2.2	44.2	-41.9	-63.7	-20.1	191	186	76	90	101	88	99
+13	traditional	29.6	71.3	-41.7	-68.3	-15.1	197	187	80	97	100	93	95
+14	pro-life	13.2	54.8	-41.6	-70.8	-12.5	162	151	66	81	81	72	79
+15	far-left	48.3	7.2	+41.0	+12.2	+69.9	156	152	63	77	79	75	77
+16	social conservative	2.2	43.3	-41.0	-63.0	-19.1	190	185	75	96	94	94	91
+17	feminist	65.1	25.7	+39.4	+9.2	+69.6	164	159	70	80	84	78	81
+18	fiscal conservative	13.9	52.9	-39.0	-65.8	-12.2	222	212	88	107	115	103	110
+19	pro-choice	93.3	60.2	+33.1	+8.1	+58.0	179	172	74	84	95	82	91
+20	environmentalist	58.3	28.7	+29.6	+3.6	+55.6	224	222	91	114	110	112	110
